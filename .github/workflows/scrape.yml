@@ -7,7 +7,7 @@ on:
     - cron: '20 0 * * *' # 中国时间 08:30 (UTC 00:30)
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout 仓库
