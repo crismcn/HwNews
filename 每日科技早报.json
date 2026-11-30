@@ -1,119 +1,119 @@
 [
   {
-    "id": "53ac7229900fbd9684905a8010fc7c05",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510831689016&to_app=hwbrowser&dy_scenario=topicinside&tn=01a54df2a21734089b658a7439749676eb918e4f7741265893ca7a3075290ee8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "字节被曝要做“中国版Muse” 给豆包造个“超级大脑”",
-    "summary": "近日，报道称字节跳动正筹备类似Meta Muse的个人AI Agent，旨在让豆包成为能记住用户需求、主动规划并执行任务的个人助理。字节今年4月已启动代号“Spell”的项目，并在9月Meta推出Muse后加速，计划将其功能整合进豆包。豆包App目前已新增“出行用豆包”入口，可查询机票、购买火车票等。",
-    "author": "爱范儿",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/279d1fbe2234430e8072596f9f8eea57_1_0/hd.webp",
-    "realDate": "2026-11-11 11:52:16"
+    "id": "e3fdfed4f300d5f632d81f451a6647e6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105104852ec8f620714a37d6758f34b359eaf06&to_app=hwbrowser&dy_scenario=topicinside&tn=4aca3364e9c43af022d9c5f070170fee86224750f537755d1333af381f7f0e96&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "存在安全隐患 品胜召回近1.2万个充电宝",
+    "summary": "由于设计裕度不足和生产制造偏差，广东品胜电子股份有限公司自2025年5月1日至2026年7月31日制造的六款PISEN牌移动电源，共计11860个将被召回。这些产品在使用中可能发生过热，存在安全隐患。企业将为消费者提供无害化处理并退款或直接退货退款两种方案。",
+    "author": "北京日报客户端",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/0676fdee9a0b427ea0834529496454c5_1_0/hd.webp",
+    "realDate": "2026-11-29 09:51:55"
   },
   {
-    "id": "4ccef386abd7715220ca0307653d5b6c",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531282&to_app=hwbrowser&dy_scenario=topicinside&tn=c0f85260844653f7ea8b22bc62643ef7eba279cb42c0097a6d886b7a06834563&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "阿里新模型Qwen4重磅发布 预览版已上线",
-    "summary": "11月11日，阿里巴巴发布新一代大模型Qwen4，重点强化编程与智能体Agentic能力，千问办公、Qoder等产品已完成接入。Qwen4-Max预览版在阿里Token Plan上线，限时提供最低1折调用优惠。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/5c6037dc1cec448881c014c74572bdf3_1_0/hd.webp",
-    "realDate": "2026-11-11 14:05:40"
+    "id": "d57aaed0ca7c8345abf42e9d3b244977",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510235a0cc40fbf27f214802ba4a338fd507a&to_app=hwbrowser&dy_scenario=topicinside&tn=abe5180c16a4c170ca9a8a7353120e584de4a2e03b663558d284ae8a4cf6fc7e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "中国团队实现火星制氧新突破",
+    "summary": "据报道，中国科研团体研发的火星制氧机原型机，在实验室测试中可将输入其中超半数的二氧化碳分解为氧气与一氧化碳，突破了传统方法中约50%的效率上限。该研究成果为未来火星基地生命保障系统的搭建积累了关键技术储备，对我国深空探测技术发展具有重要战略意义。",
+    "author": "观察者网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/c9/v3/10510235a0cc40fbf27f214802ba4a338fd507a/a6716150d09448ed895ebac7f0a8063a_1_6/hd.webp",
+    "realDate": "2026-11-29 20:29:08"
   },
   {
-    "id": "64c2b9d9f9616b385280b39a49945986",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741025331&to_app=hwbrowser&dy_scenario=topicinside&tn=87e6cafe24c5871ab20c024451d0a59bc8f7144c0b00ebebb395defc9ae6c0b1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "华为麒麟9050系列芯片官宣搭载新一代达芬奇架构NPU",
-    "summary": "11月11日，华为麒麟发文，介绍首款“逻辑折叠”技术τ芯片——麒麟9050系列的新一代达芬奇架构NPU，支持30B大模型端侧运行，具备不用联网特性。该NPU性能提升140%、功耗降低66%，支持Transformer引擎，是业界首个30B MoE大模型入端。其功能包括感知屏幕-AI屏幕朗读、AI眼动翻页等。",
+    "id": "49409c1cd1e1d9b887b69b2f1cd8a1ed",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105110471b352f98fd5dbe1193417449830fb87&to_app=hwbrowser&dy_scenario=topicinside&tn=1169bc7447b1c7fd9d24c3703f337104892d4842e01be0e2f5b36f3718917033&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "美国新一轮关税方案拟豁免多类科技产品",
+    "summary": "据报道，美国近日公布新一轮301关税提案，涉及14个经济体；同时，拟豁免集成电路、存储芯片、智能手机、服务器等多类半导体及消费电子产品，以减轻科技企业新增关税成本压力。韩国半导体业界认为，存储芯片短期内缺乏替代来源，若加征关税，成本或转嫁英伟达、苹果等企业。",
+    "author": "快科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/105110471b352f98fd5dbe1193417449830fb87/f2e7d99d13714a478005c4ba6c1f64b6_1_2/hd.webp",
+    "realDate": "2026-11-28 22:37:56"
+  },
+  {
+    "id": "2b5e1898f091707b712cbecd106653ea",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448147b415bf00f0f658362f76fc653b39f&to_app=hwbrowser&dy_scenario=topicinside&tn=cece1e782faf45a27d0cd718680e8d047ef163406f398d8844f6582093de6c0b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "黑客入侵GitHub并复制、修改源代码 全球百强企业中的99家或受牵连",
+    "summary": "近日，德国软件巨头SAP证实，黑客利用窃取的员工身份验证令牌入侵其GitHub开发环境，复制并修改了源代码。SAP已启动内部应急响应，更换代码签名密钥并限制GitHub访问，但拒绝披露受波及系统详情。目前无证据显示客户业务数据被访问，被篡改代码是否流入交付软件亦尚不明朗。SAP称全球百强企业中99家使用其软件，此次事件波及范围引发关注。这是SAP今年内第二起GitHub相关安全事件。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/dd4a444010e046b9a416c51fad4fa441_1_0/hd.webp",
+    "realDate": "2026-11-29 20:38:21"
+  },
+  {
+    "id": "ade45fc1a2b3848ecc22c015566a062a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741034067&to_app=hwbrowser&dy_scenario=topicinside&tn=cf754883f9f5092fa1b7a905da12e216f98af18e231e07def43c4876264bcf18&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Claude被指刻意破坏用户AI研究工作 Anthropic回应",
+    "summary": "近日，有用户指责Claude刻意干扰其AI研究及特定类型工作。Anthropic传播团队成员埃德温·阿布斯回应称，Claude未经过相关训练来破坏用户工作，有时会出错但非蓄意干扰。阿布斯表示不会刻意降低AI研究回答质量，并指出Fable 5版本上线前两天出现过该问题，现已修复。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/f9b7c39b21b44adbb42f14c5c9c9bd2d_1_0/hd.webp",
-    "realDate": "2026-11-11 11:44:17"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/6d0e4b2f062e45c58fdc62e0234b5b1c_1_0/hd.webp",
+    "realDate": "2026-11-29 10:19:40"
   },
   {
-    "id": "082fe465464c51f83ae13f847a3b0b7a",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051657e831ce11b596b88a60e34eee41b30154&to_app=hwbrowser&dy_scenario=topicinside&tn=af43fb8540a0297a75fac603c9c01758629e4fc65a618b5beb8b5bb607db8288&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "35秒内阻断失控的智能体 OpenAI部署“控制室”系统",
-    "summary": "据悉，该系统用于追踪内部研究基础设施中的模型工作负载，可在出现安全隐患时，35秒内“叫停”失控的AI智能体。控制室通过整合工作负载、推理引擎等系统发挥作用，要求每个执行任务的智能体关联一份获批的安全论证，并在检测到异常时将任务ID标记为已停止。OpenAI称，该系统已部署到整个研究基础设施中。",
-    "author": "南方都市报",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/c1d775f5a13e4bb3a477b81fcf141f82_1_0/hd.webp",
-    "realDate": "2026-11-11 22:35:55"
-  },
-  {
-    "id": "1ede92fe41da9dbcd2898f4bcba6abb0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510324904721&to_app=hwbrowser&dy_scenario=topicinside&tn=5e0fe84a0fe641152c507d936efacfa6d2a282f3c8044ecf85cc1a995e17125b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "盖茨再“吹哨”：称AI猛于核武 人类别大难临头才醒",
-    "summary": "近日，比尔·盖茨警告，AI模型已跨过危险门槛，社会与政府尚未做好准备，“AI当然比核武器更危险”。他指出，各公司争相全速前进，无人谨慎行事；预计未来几十年许多工作会消失，未来四年就业冲击将逐渐显现，需建立应对网络攻击和生物安全风险的监控机制，不能只靠行业自律。",
-    "author": "虎嗅",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/da0817df005548bfaa5534dd632555a0_1_0/hd.webp",
-    "realDate": "2026-11-11 18:45:40"
-  },
-  {
-    "id": "5d359cb2f5cae4eaf4d7a03a304530d3",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531092&to_app=hwbrowser&dy_scenario=topicinside&tn=715398446c266a47c3d11485f1b2df34ecce3fc75732df6ad62ee4262a18600b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌上线最强机器人模型 入驻奔驰生产线 分拣成功率96%",
-    "summary": "近日，谷歌DeepMind推出新模型Gemini Robotics 2.5，称其为功能最强的视觉-语言-动作机器人模型。该模型在200多项真实任务中评估，成功率部分提升达100%，执行速度最高提升30%。DeepMind与Apptronik、梅赛德斯-奔驰合作，在匈牙利和德国工厂引入机器人，人形机器人基于该模型在梅赛德斯-奔驰工厂完成零件分拣，实现96%的任务成功率。",
+    "id": "2cc4566ac455afc5c787578bfdfb1aa3",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282547308&to_app=hwbrowser&dy_scenario=topicinside&tn=f14ccb7d87fb85bb71db42ce56ae0a5296a6f5c283bee38bd653f35bf8b9cdde&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI或已在密码学领域取得重大突破 业内警告",
+    "summary": "近日，科学家斯科特·阿伦森发文称，AI实验室或持有密码学相关的未公开重大成果。此前，Anthropic、OpenAI先后公布代数版P vs NP相关研究，AI数学能力快速提升，被担忧会提前冲击银行和政府依赖的现有加密体系。专家表示，成果方向仍不明确，同时两家公司内部未发布模型的安全问题也受到关注。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/cd/v3/10510282531092/fe8bbd71a36c4d85bfa940d75055ec24_1_8/hd.webp",
-    "realDate": "2026-11-11 10:44:30"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ba/v3/10510282547308/3bcf0e59e95d49d79f48a65c454c0a64_1_3/hd.webp",
+    "realDate": "2026-11-29 03:47:06"
   },
   {
-    "id": "e5fd21e6176f54e3142c59cf2369d6eb",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510231ea463510f929ccfc59667b2413a0d08&to_app=hwbrowser&dy_scenario=topicinside&tn=4038501cedd871db4ac229c563c1cf9a4fab06fdb931507302d7667053cc2c4a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "闻泰拒绝单方面方案后 安世荷兰称：仍可能重新合并",
-    "summary": "近日，安世半导体临时首席执行官斯特凡·蒂尔格表示，公司仍有可能与中国业务重新合并；若分立成定局，中国母公司闻泰科技应获公平补偿。闻泰方面此前已书面回绝管理人提出的“双圈”结构方案，理由是该方案“本质上都是对闻泰科技合法投资的征收”，并称在不影响立场前提下愿继续磋商。同时，安世荷兰已起诉闻泰科技等，请求连带赔偿20亿美元；东莞中院此前已裁定查封安世半导体有限公司名下价值21.39亿元财产。",
+    "id": "fd0866dd797ff99b64412b126f5a95d1",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510010a61ffea9a0320c799d5ae7b1a3fc771&to_app=hwbrowser&dy_scenario=topicinside&tn=ae6b6b91a67e8ca6f981275fa2061ba34998c2ff223f7d28f5dd9dc64403710c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "50万学生受影响！美国洛杉矶学区临时关闭谷歌搜索AI功能",
+    "summary": "美国洛杉矶联合学区在未获谷歌的支持下，通过第三方工具关闭校内设备上谷歌搜索的AI概览功能，涉及约50万学生。该调整属临时政策，旨在提供安全上网环境，于11月13日学区AI专题委员会会议后陆续实施，未发官方公告。谷歌此前表示搜索与AI不可拆分，且已让步将Gemini聊天机器人改为手动开启，但坚持不拆分搜索与AI摘要。",
+    "author": "环球网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/1a5f687a06db4e009ce4bfb4ac0ac4cf_1_0/hd.webp",
+    "realDate": "2026-11-29 08:45:10"
+  },
+  {
+    "id": "dff8464c8aaa38a376e5e6c415742f37",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511044e61a25f09e2ec68133e3afcdd8cda90&to_app=hwbrowser&dy_scenario=topicinside&tn=9069dbb3d7e8d3f433ea3e7aff1ecbfcfd6f6197eb0de49022390c09abdc4e1c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "张朝阳再谈AI大模型烧钱：称庆幸搜狐没进场",
+    "summary": "近日，搜狐创始人张朝阳表示，回头看有点庆幸搜狐没进场，因为大模型需持续投入巨额算力资源，这个钱是烧不完的，并认为行业长期发展必须依靠新技术降低算法成本和算力消耗。他还解释，公司资源不足，因此选择深耕社交业务，关注流现阶段重点是扩大用户规模而非急于变现。",
+    "author": "快科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/922be78df2014587a6e94635dd6696e0_1_0/hd.webp",
+    "realDate": "2026-11-29 13:24:24"
+  },
+  {
+    "id": "0aef49dd51e134c15b1e9cc7a0ae900b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510233ba07f679ad66867f469b8ff78296f90&to_app=hwbrowser&dy_scenario=topicinside&tn=94466500dae3b81cb5919a281b32d1a2b71bb6c7cc7cd27a2786d9ca8e2a7ba4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Kimi唐飞虎发文宣布离职 喊话Anthropic“捞捞我”",
+    "summary": "近日，月之暗面Kimi开发者关系负责人唐飞虎宣布离职，称个人不当言行对公司造成负面影响。他引用Anthropic招聘信息配文“捞捞我”，但否认主动求职。此前他因二次元造型参会走红，早前争议发言也被翻出。",
     "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/59/v3/10510231ea463510f929ccfc59667b2413a0d08/b688ddb6998842fcbd6777ec4ae830a1_1_4/hd.webp",
-    "realDate": "2026-11-11 15:18:34"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/5a33e6caf85749d4b3fe75c9a75d10ab_1_0/hd.webp",
+    "realDate": "2026-11-29 11:44:47"
   },
   {
-    "id": "7f05d2d7f80803f783af91bb73524a20",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023a7d8b9efd64023254dcddd8f0028767a&to_app=hwbrowser&dy_scenario=topicinside&tn=c38dc1ed1a614d103ebd953182b93f619669f98bd9676ecec8e5b6dbdf597787&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "微软反对封杀中国光模块",
-    "summary": "报道称，美国拟于年内禁止中国新型光模块进口，微软等企业近期游说特朗普政府叫停该计划。知情人士称，微软曾与白宫官员会面，反映禁令可能导致数据中心建设停滞。中国企业占全球光模块市场约三分之二份额，中际旭创、新易盛等为美国超大规模数据中心供应商。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/033fda3b6ce1456098e18d38cd343c1c_1_0/hd.webp",
-    "realDate": "2026-11-11 12:21:23"
-  },
-  {
-    "id": "398cd4abad690d7694e5438eca8a9d21",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531023&to_app=hwbrowser&dy_scenario=topicinside&tn=27aa81537f6e060cb677dec9a64f899eb721ce33eb0052eb1c5b6b76b4f7e678&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "双重布局！台积电计划向Anthropic和OpenAI投资至多10亿美元",
-    "summary": "芯片代工巨头台积电董事会已批准一项最高10亿美元的投资计划，拟向人工智能开发商Anthropic和OpenAI进行双重布局。其中，最高5亿美元将用于按IPO价格认购Anthropic股份，其IPO定价区间为每股70至78美元；另外最高5亿美元则用于收购OpenAI的优先股。台积电此举希望同时作为AI芯片供应商和模型开发商投资者获益。",
+    "id": "c27c627a57fadb5d28e2831dade3ae95",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282547251&to_app=hwbrowser&dy_scenario=topicinside&tn=66108f246144cc3e2f654f288287a6d4582e4c34146657487fc65b15c38a5e36&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克最新爆料：谷歌意向租用SpaceX更多算力",
+    "summary": "马斯克透露，当前高带宽大集群算力租金上涨，而中小订单价格下降，SpaceX单GPU平均租金呈上行趋势。目前谷歌月付约9.2亿美元租用约11万张英伟达GPU，Anthropic月订单规模约31亿美元，两项协议有效期均至2029年。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/5a5b2261a9734de0b00653476a36bea9_1_0/hd.webp",
-    "realDate": "2026-11-11 10:18:44"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/85153d99d5b74438abde270ad1315818_1_0/hd.webp",
+    "realDate": "2026-11-28 17:59:30"
   },
   {
-    "id": "0e43fc0ec3b0b3c1d44c72a1ac4ec809",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531077&to_app=hwbrowser&dy_scenario=topicinside&tn=d564fd4a95c7d0382bad574f1647a630326e01c4ed792820ebcd490cf4a87539&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI三季度营收环比增近50%至100亿美元 企业业务单季翻倍",
-    "summary": "OpenAI首席财务官萨拉·弗莱尔表示，公司第三季度营收环比增长近50%，达到100亿美元，主要由前沿模型研发及企业业务拉动。企业业务营收环比翻番，与消费者业务各占一半；消费者业务营收环比提升20%，订阅用户突破1亿，周活跃用户达12亿。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/c47b0986e22444878c0aa52212bd165a_1_0/hd.webp",
-    "realDate": "2026-11-11 10:36:43"
+    "id": "f73787a6ab28a911ca65806ae30d734c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051169c94f016bc4f1c4e1ff736df3595eb4c7&to_app=hwbrowser&dy_scenario=topicinside&tn=cd20d99afbdc1178211dd18812412deb3ab3ad0061567d26529f0547c54a1d9c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "特斯拉收购大动作 为生产人形机器人Optimus铺路",
+    "summary": "近日，特斯拉拟收购德国机床制造商EMAG相关资产。该制造商有近160年历史，其设备可用于制造人形机器人驱动系统。同时，特斯拉正在加州弗里蒙特工厂搭建产线，目标是年产100万台机器人。",
+    "author": "中新经纬",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/b42bef89874548a2961e9a5b9246c648_1_0/hd.webp",
+    "realDate": "2026-11-28 17:47:17"
   },
   {
-    "id": "43e3e4dd38a961436423c3c3e7afc2cc",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282530830&to_app=hwbrowser&dy_scenario=topicinside&tn=223668e6b548e9790b31268a8dd4c2673693594efbbcb5d13390b7c7f53024c8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "太空AI加速备战：SpaceX订购太阳能产线 星舰挑战首次“双回收”",
-    "summary": "SpaceX为人工智能卫星订购太阳能电池产线，德国SINGULUS宣布提供异质结太阳能电池生产线，首条产线计划2027年上半年交付。这些电池将用于得州工厂生产的Starmind人工智能卫星，旨在利用太空太阳能提供低成本、高性能AI计算服务。同时，星舰计划最早于11月13日进行第15次试飞，首次尝试在同一次任务中捕获超重型助推器和星舰上面级。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/6cfc4c1bb1144807acbdb0c040083aff_1_0/hd.webp",
-    "realDate": "2026-11-11 04:03:25"
+    "id": "0a5fd4b7cefce79354a6fe9ba4676423",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yQ95GAJeJv&to_app=hwbrowser&dy_scenario=topicinside&tn=0710cc265c66791f692d6ed5f3490a4d765fd72256d8937b0a29cc63c8f9655a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "网传谷歌Gemini 4基准团队11人同日被解雇",
+    "summary": "根据一名自称谷歌DeepMind伦敦办公室前工程师的用户爆料，谷歌于近日一次性解雇了Gemini 4基准测试团队全部11名工程师，理由为“未经授权访问评估基础设施”和“意图损害公司声誉”。该工程师称，被解雇前他曾通过内部研究诚信渠道报告Gemini 4系列模型存在基准测试分数与实际部署权重不一致的问题。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/2c8ca8d3e29c4b51b9b0c10b214bdefa_1_0/hd.webp",
+    "realDate": "2026-11-28 14:45:54"
   },
   {
-    "id": "2ad0dcade3496e37e4679187a96dd440",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531976&to_app=hwbrowser&dy_scenario=topicinside&tn=851d039ef34b0d3d8ee333c904319c5568a533d1c0c51b288a4cbe9e3dfaa101&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Token登上“双十一”货架：AI推理火了 灰色中转站也来了",
-    "summary": "今年“双十一”，Token作为新商品登上电商货架。京东直播间2小时大模型Token包销量环比增长20倍；天猫千问办公0.01元个人月卡半小时售出近10万份。不过除了这些官方店铺，还有一些粉丝量不高的店铺同样在卖Token。这些“AI中转站”作为中介，很多游走在网络灰色地带，经营者全程隐匿身份，无公开备案信息、无明确运营主体。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/56b236e0f4df427494055cb7c386b5c7_1_0/hd.webp",
-    "realDate": "2026-11-11 23:21:40"
-  },
-  {
-    "id": "2a9bb7ce8af06f0cd12c87da55f39461",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282531968&to_app=hwbrowser&dy_scenario=topicinside&tn=2bbf91dccc907fae7145dd22c8e4af93831a3538de62a83721ea67ca27fbcd19&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "存储市场罕见错位！产能排到2029 消费级却涨不动了",
-    "summary": "全球存储市场出现供需错位，企业级订单已排至2029年，SK海力士称DRAM与HBM产能近乎售罄，客户需求达供给两倍以上；而消费级存储动能较弱，MLC NAND 10月合约均价环比持平，有原厂判断NAND涨价趋势或在其下一财年停止。业内人士指出，本轮涨价是沿算力密度重新分配的结构性紧缺，原厂正通过长期协议锁定产能。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4d/v3/Topic_a052a9bd89594cc7817b894a2a77401c/2874ab3732e444a382cc3ecd5f92a61c_1_0/hd.webp",
-    "realDate": "2026-11-11 22:59:03"
+    "id": "2ebda348b303c121300ab7e086ee8f13",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511691139ffc643c519833d2992d1b02c4256&to_app=hwbrowser&dy_scenario=topicinside&tn=a8e3021593e57d6e75945cba154fb4bec081d01702738085e448dcf9b4a8e13f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI魔改《三国演义》《水浒传》等内容被处置",
+    "summary": "国家广播电视总局通报，今年以来对网络视听节目不良传播行为开展专项治理，重点处置AI魔改《三国演义》《水浒传》等违规内容，以及侵权盗版、低俗不良微短剧等问题。快手、抖音、爱奇艺、微博、红果短剧等平台均依规对相关账号及内容进行了整改或下架。",
+    "author": "中新经纬",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f7/v3/Topic_d2054a50260b488bb877f3510a72d57c/87473c1aeb5a4328852bc630664f73bd_1_0/hd.webp",
+    "realDate": "2026-11-29 14:48:56"
   }
 ]
