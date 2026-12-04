@@ -1,65 +1,110 @@
 [
   {
-    "id": "420e0761a31f89762ba9254a190064ec",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100122ea8b80f61ab45706f15837d6fb7485&to_app=hwbrowser&dy_scenario=topicinside&tn=482a80c84deae46fe113ebda08b855a5e5de8cf3f6f5fc2d71335d9866289147&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "SpaceX与特斯拉被曝接近达成合并协议",
-    "summary": "据报道，SpaceX与特斯拉正就全股票合并方案进行谈判，有望在年底前达成协议，这将是史上规模最大的企业合并案。知情人士称，马斯克认为两家公司在人工智能、芯片设计等领域业务重叠增多，合并将带来协同效应。他此前透露，双方已成立特别委员会探讨此事，分析师普遍预计交易可能达成，但投资者对其收益存疑。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/bf/v3/Topic_2819649467a543ab8b88bbe0fbc3230a/c5ef94e9c3084fd08625dcf16c00169f_1_0/hd.webp",
-    "realDate": "2026-11-30 15:01:58"
+    "id": "1945e49b13b37068e3087ead615697a0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615404562&to_app=hwbrowser&dy_scenario=topicinside&tn=45d79d6103c21ef2a4455fd290476b670f697ce94d17691071b1de974bb6aeef&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "安克充电宝3C认证被暂停 客服回应",
+    "summary": "近日，针对安克充电宝3C认证被暂停的传闻，安克创新回应称，涉事型号A110W、A110Y的3C证书自2026年11月30日起暂停，已及时暂停相关产品销售，原因是机身字符与编码映射规则一致性调整，属标识印刷问题，不涉及硬件安全。同时，证书暂停为可恢复状态，企业整改通过复核即可恢复。",
+    "author": "界面新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/1d60c9a1a696480dbf109d1b4a650066_1_0/hd.webp",
+    "realDate": "2026-12-03 14:32:04"
   },
   {
-    "id": "ddbc89bf189a37778e1e32369bfe01f8",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511049d49ac225b30a9e170b4c490ab52c6f8&to_app=hwbrowser&dy_scenario=topicinside&tn=9168247a460b7ed701cab388ec4a3645ef84f3fc065135eb9cdc11706a246466&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "华为阔家族出货量突破500万台",
-    "summary": "据第三方统计数据显示，截至11月29日，华为“阔家族”系列手机全型号累计出货量突破500万台。其中折叠屏产品Pura X Max与Pura X合计售出350万台，占总出货量七成；无折痕直板机型Pura X View销量从84万增至150万，成为增长最快的产品。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/10/v3/10511049d49ac225b30a9e170b4c490ab52c6f8/cae4a4dc3ad449dc80bfd12798e1fdf2_1_4/hd.webp",
-    "realDate": "2026-11-30 15:07:53"
-  },
-  {
-    "id": "6074cb7de5a60f0d5045b9e245472016",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282547672&to_app=hwbrowser&dy_scenario=topicinside&tn=5b1be52e817449ae65fcfd46e7a368af453f666019a55e250f6a341467bc1847&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "特朗普透露英伟达将推出两款全新芯片",
-    "summary": "近日，美国总统特朗普透露，英伟达即将发布两款性能超越其顶级产品Blackwell的全新AI芯片，但他未提及产品名称和发布时间。此外，黄仁勋将于周四出席美国参议院银行委员会听证会，主题涉及AI竞争优势与出口管制。",
+    "id": "36edcf73d2451892935426a904c0b09b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282551870&to_app=hwbrowser&dy_scenario=topicinside&tn=a17cbc9b7365a5cf2823467dbe2cf52edc97f0ca68b7499c11c4d64dd533d4ec&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "八家科技巨头罕见联合发声 事关后量子密码",
+    "summary": "12月3日，亚马逊、微软、Anthropic、OpenAI等八家科技巨头联合发声，敦促全球机构尽快过渡到后量子密码学。声明支持美国政府指导意见，要求采用美国国家标准与技术研究院PQC标准加快迁移。Anthropic研究揭示“格密码”加密技术存在理论弱点。此前美国国家安全局称AI对部分加密系统构成“重大威胁”。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/bf/v3/Topic_2819649467a543ab8b88bbe0fbc3230a/cabe8b5d72754f898c926ea6a60d73f5_1_0/hd.webp",
-    "realDate": "2026-11-30 09:20:51"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/132a3c8ff55941f6a9c33f1244635e5d_1_0/hd.webp",
+    "realDate": "2026-12-03 15:16:35"
   },
   {
-    "id": "22af8094d4a9847a84b565443209afa4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511043cd7498f937c6dd5aaab3e80b8c428d9&to_app=hwbrowser&dy_scenario=topicinside&tn=9090de9ee0b619d6cd7e83f4c83f801c00caa3f106654ebfdb2be7b30e4c2f14&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "最长6分钟、支持30种语言！字节音频模型Seed Audio 1.5发布",
-    "summary": "该模型新增视频参考能力，单次音频生成时长从约2分钟提升至最长6分钟，支持6个声音参考。模型可根据画面中人物动作、场景及节奏生成音频，并支持通过时间戳控制语音、音乐、音效。此外，模型支持30个语种视频翻译及配音，翻配时保留说话人音色、情绪等特征。目前该模型已登陆即梦、剪映等应用。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/bf/v3/Topic_2819649467a543ab8b88bbe0fbc3230a/7299ee4bc87e4ef1b135ef6d3904aa2d_1_0/hd.webp",
-    "realDate": "2026-12-01 06:44:45"
-  },
-  {
-    "id": "0eb61b103993a0b127e421fdf80d7ad2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448037c037a5a3d59071f86fd1ac5f8f499&to_app=hwbrowser&dy_scenario=topicinside&tn=7a1bf10b48bb1849d7f05cb65e411189d3affe788d028691eff18b679806e9b3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Anthropic下一代模型训练至少推迟6周 CEO呼吁加强监管",
-    "summary": "Anthropic首席执行官阿莫代伊披露，公司将下一代AI模型的训练计划从原定的11月延后至明年1月，推迟至少六周，部分前沿模型的发布也将暂缓，直至建立更严格的滥用防护措施。他还呼吁国会强制要求AI开发商在使用最新模型训练下一代版本前等待60至90天，以防止技术自我迭代失控。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/bf/v3/Topic_2819649467a543ab8b88bbe0fbc3230a/d0c957221ef3418997d32a9457fff61a_1_0/hd.webp",
-    "realDate": "2026-12-01 01:32:07"
-  },
-  {
-    "id": "4437cd551aed1af934ee5179881a3429",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yTA8iagfrT&to_app=hwbrowser&dy_scenario=topicinside&tn=aae0b68c2048ab7f59d0b84ea22e7f5b95a1ae8b04962b09e00798100841ec16&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Claude攻克黎曼猜想9天后 中国AI公司再获新突破",
-    "summary": "近日，AI数学公司Axiom在Anthropic数学家借助Claude证明黎曼猜想的基础上，进一步证明了全实数域和CM数域相关的扩展黎曼假设，并找到了证明广义拉马努金-彼得松猜想的新路径，两项成果均采用形式化证明语言Lean完成。Axiom创始人兼CEO是2001年生于广州的洪乐潼，她曾就读于华南师范大学附属中学，后在麻省理工学院攻读数学和物理双学位，2025年放弃斯坦福大学学业创办该公司。",
+    "id": "292b62ab5374733ba2f4b2001d25a38b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yYOgYbC0Tm&to_app=hwbrowser&dy_scenario=topicinside&tn=438615647ba8866c8c473d802e1f4143bb316e65355e5c6b6c1142f29e81bda9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "DeepSeek、Kimi、GLM 跑在了欧美机房",
+    "summary": "截至11月8日，DeepSeek、Kimi、GLM等实验室的九款中国开源模型已在多国服务商机房里运行，其中七款在境外有承诺零数据保留的入口，海外客户可就近调用，数据不必传回中国。",
     "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1054_8/4c/v3/1051054ucms_8yTA8iagfrT/a69d32f4c1f34f48825d2005eb105f9b_1_0/hd.webp",
-    "realDate": "2026-11-30 10:09:34"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/f2aae2dded784973ac6070e005e7afa6_1_0/hd.webp",
+    "realDate": "2026-12-03 14:04:10"
   },
   {
-    "id": "aaca55b44aae9de6e5c5c100924057c5",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282547734&to_app=hwbrowser&dy_scenario=topicinside&tn=dc4147a5aaad2419516fa0eaa0250bea4c7a52075278943d366b170dcefa36ad&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌连发“王炸”模型 DeepMind新帅揭秘",
-    "summary": "谷歌DeepMind新任负责人Koray Kavukcuoglu表示，引领AI前沿是公司“头号要务”，实现AGI仍是终极目标。近期，谷歌在约50天内发布Gemini四个新版本，冲击行业基准测试领先地位。他将模型能力飞跃归功于递归自我改进技术，但强调不会放弃人类监督。他表示，公司对前沿领域“从未有过犹豫”。",
+    "id": "6eb49dbf6b49de8df69353edc2fe78f0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yWuaxqXUze&to_app=hwbrowser&dy_scenario=topicinside&tn=d1a41b2f9fd5a2efebe727db698497183e08314d593fb64cae4303ae42fdb171&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "全球前七唯一中国面孔！神秘“扫地僧”模型终结美系AI半年垄断",
+    "summary": "近日，名为“扫地僧”的神秘团队发布41页技术报告及短片，其推出的网络安全大模型MopMonk-DS-1.0-Preview在漏洞利用榜ExploitGym上拿下211分，总通过率达24.2%。该模型基于轻量级开源DeepSeek V4.1 Flash，在评测中被直接塞进Anthropic原版Claude Code“裸跑”，分数相比原版基座的132分提升近60%，并反超Anthropic的Claude Opus 5的191分，成为全球首个凭借自身权重突破200分线的国产安全大模型。",
+    "author": "新智元",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/ae9d96d24d9243938cd76de40ea1ced3_1_0/hd.webp",
+    "realDate": "2026-12-03 10:15:18"
+  },
+  {
+    "id": "369f3ac2076eaca40e8c618de19b2353",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741036081&to_app=hwbrowser&dy_scenario=topicinside&tn=a1bf6cbcb75593300ad64abdb3e8663a15d87620653bd68f5909a8589fe5590f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "OpenAI与SpaceX达成协议 前者AI模型将接入Grok Build",
+    "summary": "OpenAI与SpaceX达成新协议，将包括Astra在内的模型引入Grok Build。此前OpenAI曾于今年8月计划停止向SpaceX控股的编程工具公司提供模型，原因是担心其未按条款使用技术，同时需确保即将推出的模型Astra按条款使用。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/106641074eb145bf9a5d3462932d035a_1_0/hd.webp",
+    "realDate": "2026-12-03 08:20:11"
+  },
+  {
+    "id": "5489a40f43baf2cb500b1b58695d959c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102356044af5a6df4791c4f646ba199cc311&to_app=hwbrowser&dy_scenario=topicinside&tn=0e52fe1361bcd0a61dde4eafdae1e539303d19289c5d19ee60897f44888df828&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "长鑫斥资9亿 砸向存储之外的芯片",
+    "summary": "长鑫科技的全资子公司长鑫芯越，出资9亿元入股翱捷科技的芯片定制业务板块翱捷创芯，获得增资后20%股权。此次投资标志着长鑫科技将业务触角延伸至内存芯片之外的ASIC领域，该领域随着AI发展正成为重要技术路线。",
+    "author": "观察者网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/016c2d3a9e214768b99ee82c7bfbc481_1_0/hd.webp",
+    "realDate": "2026-12-03 17:26:30"
+  },
+  {
+    "id": "a30c29ddad9535880688c1b6b5b6eca1",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023cdf97b5584ee1c541cff45c245f0113f&to_app=hwbrowser&dy_scenario=topicinside&tn=3446b3a435d20a50b7d38f9798efcfffe1e9e9cdec48f23dc4b9cdb033252e07&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克被曝要买100台EUV 光刻机巨头阿斯麦存疑",
+    "summary": "马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，该合资方近期告知阿斯麦，在2030年前可能需要多达100台极紫外（EUV）光刻机。按每台约4亿美元计算，订单总额或达400亿美元。然而，阿斯麦官方数据显示其2025年全球EUV交付仅48台，2027至2028年供应能力仍难完全满足需求。阿斯麦内部人士称，公司几乎没有将Terafab的潜在订单纳入业绩预测，认为马斯克计划过于激进。",
+    "author": "观察者网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/42/v3/1051023cdf97b5584ee1c541cff45c245f0113f/a03be4b826b14088b49168096c51bd51_1_6/hd.webp",
+    "realDate": "2026-12-03 14:29:21"
+  },
+  {
+    "id": "1e6eb1cfa422c165033d879836dd536d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282551377&to_app=hwbrowser&dy_scenario=topicinside&tn=e52e42313c70eec069c9f958c05dd2ef45e6a8dcd5a7bbc01ad257390d6899d9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI算力需求持续火爆！Meta接近达成两笔数百亿美元大单",
+    "summary": "Meta Platforms正接近签署两笔价值均达数百亿美元的AI算力租赁协议。第一笔协议涉及从黑石集团与谷歌云支持的合资企业Crux AI租用约375兆瓦算力，其总价值预计达数百亿美元。同时，Meta还接近与谷歌云单独敲定一项价值可能达数百亿美元的TPU使用权协议，租赁期限为五年。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/bf/v3/Topic_2819649467a543ab8b88bbe0fbc3230a/0de2bde6e0824ed5a507a1a7d20a91bb_1_0/hd.webp",
-    "realDate": "2026-11-30 10:21:38"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/3a1089334e3d4505a3be9aa79568acfb_1_0/hd.webp",
+    "realDate": "2026-12-03 08:12:36"
+  },
+  {
+    "id": "526fd1f25d40a01054f9cf41f8dfd2ea",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102306b9504ad3324ab6b46ffdf3292ea472&to_app=hwbrowser&dy_scenario=topicinside&tn=3aa60833e88feba451ad7ba4ac183b01931f1630365e079c760fe5c50a0b6571&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "明年订单被曝已排满 中国半导体设备厂迎来上行周期",
+    "summary": "根据野村证券近日发布的纪要，其走访北方华创等六家中国晶圆设备商后判断，中国半导体行业将处于长期繁荣期。报告显示，2026年六家公司新签订单增速普遍超50%。",
+    "author": "观察者网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/fd4385112f7c4cccbb832aca786b8c41_1_0/hd.webp",
+    "realDate": "2026-12-03 19:40:19"
+  },
+  {
+    "id": "9a37f80339424ceb84bd25d9dee2630f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282551762&to_app=hwbrowser&dy_scenario=topicinside&tn=b433253a1cf9abc4f78c76eef88550f4fe2d4547b92df14394c0e70ab2dceaff&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "DRAM连续10个月刷新最高价",
+    "summary": "近日，半导体存储器DRAM价格接连创下新高，用于AI和PC等领域的通用产品持续供应紧张。面向大宗交易，16GB的DDR5型产品10月以每颗约52美元成交，较上月上涨4%，连续10个月刷新历史最高纪录；此外，DDR4、DDR3、DDR2及低功耗产品LPDDR的价格亦同步上涨。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/396ed212a8054401bba50983155d7ce2_1_0/hd.webp",
+    "realDate": "2026-12-03 13:57:14"
+  },
+  {
+    "id": "21cc92d0a197bd227bb3dc256570520e",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512477661740177708669240&to_app=hwbrowser&dy_scenario=topicinside&tn=ba7c4ae5958a2645935a6be063d9e22e78a6aeffdd44c5670586205dbb66601b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "40款App被通报！均存在违法违规收集个人信息问题",
+    "summary": "根据中央网信办、工信部、公安部联合发布的公告，经检测，40款App存在违法违规收集使用个人信息问题，包括《浙江中医院养生茶》等10款未公开收集规则，《学习通》等27款未经用户同意收集信息，《国铁吉讯》等7款未列明向第三方提供信息详情。",
+    "author": "央视新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/81e62f18c84542b4977c6a861fe4d3bc_1_0/hd.webp",
+    "realDate": "2026-12-03 10:40:44"
+  },
+  {
+    "id": "0dc4c7cb18adb52b1f3198020affd2af",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282551409&to_app=hwbrowser&dy_scenario=topicinside&tn=31970817a2f8160ba06c02287356a0cea78e2f562712ee41e0383c0726151ac9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "我国科学家在高温超导领域取得重要突破",
+    "summary": "近日，由南方科技大学、粤港澳大湾区量子科学中心及清华大学组成的联合团队，在无限层铜基氧化物中同时实现电子与空穴掺杂，绘制出双向超导相图，并直接观测到铜氧面关键电子结构，为破解高温超导机理提供了理想平台。该成果已在《自然》杂志发表。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7a/v3/Topic_4f57988a9c7f4631aeffdb3ff197295e/8efdacaf50ab4b288ed9d0a4870b45ac_1_0/hd.webp",
+    "realDate": "2026-12-03 08:41:38"
   }
 ]
