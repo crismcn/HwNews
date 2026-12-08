@@ -1,110 +1,92 @@
 [
   {
-    "id": "d4ac90a81372c879fac9d0f007c2d2bf",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282554002&to_app=hwbrowser&dy_scenario=topicinside&tn=409c4690bd49e323acde5456152794a843f53610ae9ff149b17e613bc6a0060a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "红果清理“重生”“甜宠”“穿越”等分类标签",
-    "summary": "近日，红果短剧App撤下“重生”“穿越”等题材标签分类。用户搜索关键词仍可找到相关剧集，但以这些题材为主的导航入口已取消。该调整发生在广电总局12月1日召开微短剧专项治理推进会后，被视为平台对监管政策的直接反馈。",
+    "id": "ca1c0a4df8ae21f18e5204b4cc7c8f12",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282554250&to_app=hwbrowser&dy_scenario=topicinside&tn=bdfd258136dc3989e07544d10f34d73b22d02fd718810dcf2fac32176ea83473&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "谷歌、OpenAI等多家巨头叫停AI密码学研究",
+    "summary": "美国国家安全局拟出台限制AI密码学研究的新规，考虑要求从业者获安全许可及审查重大发现。谷歌、OpenAI和Anthropic已应要求暂停相关研究。有专家称此举注定失败，因外国公司可自由开展研究。这些公司指出，减缓合法研究无法阻止对手。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/402e1d35e13e40d79eae9b9bcce4de9f_1_0/hd.webp",
-    "realDate": "2026-12-06 13:04:38"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f0/v3/10510282554250/d7bb04c133b342329346b6090a3ea9e2_1_2/hd.webp",
+    "realDate": "2026-12-07 08:12:12"
   },
   {
-    "id": "85c056ed8cca1b5e4c8e30ee1ec9be49",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282554156&to_app=hwbrowser&dy_scenario=topicinside&tn=cf529f2944964dd1320028437e7510383234ddb51817ce86d0c04811b4b5333a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "2万卡交付用于训练！摩尔线程全功能GPU获重要进展",
-    "summary": "12月6日，摩尔线程全功能GPU产品MTT S5000在单体智算集群层面首次实现2万卡交付用于训练，该集群已全部上架、点亮。摩尔线程表示，这是其智算GPU产品截至目前单体集群最大规模批量交付，但新增订单存在不确定性。",
+    "id": "e48034416e806fda2884f64823ceba7b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051044103470651&to_app=hwbrowser&dy_scenario=topicinside&tn=5fd334830f40e1ef3dd223caec156a9203806efb93b87406e8911eca1a16e934&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "中国大模型调用量连续32周霸榜 DeepSeek拿下两项第一",
+    "summary": "近日，大模型API平台OpenRouter数据显示，中国大模型调用量连续32周居首位，但差距收窄。DeepSeek包揽前两名，其V4.1 Flash 1017单款模型调用量超过第二至第十名总和；同时，美国部分模型增长，Anthropic旗下Claude Opus 5.5调用量环比增长40%。",
+    "author": "第一财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/ec66d5cc403b4267a2815ca4f83e70cd_1_0/hd.webp",
+    "realDate": "2026-12-07 12:32:20"
+  },
+  {
+    "id": "3775208f0266f409111b66cf1a705a42",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615417208&to_app=hwbrowser&dy_scenario=topicinside&tn=6f0f5facc5bbe36afd9167ab4386c9b9fc10c6ae28138e26fa18bc9a56736f11&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Claude多个模型出现错误率上升 Anthropic称正在调查",
+    "summary": "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowork等服务；Claude Console、Claude for Government及云平台上的Claude服务目前运行正常。",
+    "author": "界面新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/2d81ce3470864ea19372fae1cc06aba9_1_0/hd.webp",
+    "realDate": "2026-12-07 15:46:31"
+  },
+  {
+    "id": "372ce0fdfee2d2009eb3db3056ea1732",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514489d4b780fe527e1f2bdf1463dab4496c4&to_app=hwbrowser&dy_scenario=topicinside&tn=2ecdd6bb3df52224f22f5c4de891265919eb5d8090d0a6023bd27ecae2075c5c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "花旗称：美国前沿模型月均发布量降至17个 开源权重新增数量下降近四成",
+    "summary": "花旗报告显示，美国前沿实验室模型月均发布量从第三季度20个降至17个；过去90天新增开源权重模型从58个降至36个。同时，B200 GPU租赁价格四周上涨12%。花旗认为，模型供给放缓与算力需求走强形成反差，安全、算力与商业化正成为竞争新门槛。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/58b1c36fb84b4d78af6c945a89f2aae1_1_0/hd.webp",
+    "realDate": "2026-12-07 18:46:57"
+  },
+  {
+    "id": "16e37b590f49af4b466b886ea1bafae6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448297eff0287362e49619de0f85f708f3a&to_app=hwbrowser&dy_scenario=topicinside&tn=596ad4b5da87eda70fae4ecea60437bc7b0188767d46ddc87af1b171ada536b3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克、奥特曼罕见同频：称人类已身处AI奇点 超级智能海啸来了",
+    "summary": "近日，马斯克在播客中直言“我们已经处于奇点之中”，并预言未来5至10年人类可能迎来“普遍史诗收入”。奥特曼则警告递归自我改进正在逼近，称自己已无法对2029年做出有把握的预测。两人对时间感描述高度一致，技术迭代节奏已快到让预测本身失效。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/d41c530ec58e4a84bf485636a95cb6bc_1_0/hd.webp",
+    "realDate": "2026-12-07 19:39:20"
+  },
+  {
+    "id": "0dd7b5da42d152f66ad7c78668ffe3f0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282554452&to_app=hwbrowser&dy_scenario=topicinside&tn=8135fd7ef11399b18c19f7f2f867a836bc7ac784e64221a8eed357d411a1ce2f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "巨额网安成本引爆不满 “华尔街一哥”痛批AI巨头",
+    "summary": "近日，摩根大通首席执行官戴蒙用“从纵火犯手里买灭火器”，形容华尔街对AI安全成本的不满。例如银行被迫向AI厂商付费修补模型自身暴露的安全漏洞。Anthropic此前披露的模型漏洞和美国国家安全局的相关警告，迫使银行业大幅压缩加密系统迁移周期。波士顿咨询测算，紧急改造将带来约250亿美元成本，远超渐进方案的120亿美元。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/154491ae6f6b4e288b2a033e5463a829_1_0/hd.webp",
-    "realDate": "2026-12-06 21:50:19"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/ee73835b70c54273b437ce575dce3d7f_1_0/hd.webp",
+    "realDate": "2026-12-07 11:10:34"
   },
   {
-    "id": "58c982b4324721f3e999d752f6a2d2e6",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774671080&to_app=hwbrowser&dy_scenario=topicinside&tn=0016861ffe0cdfe18e960d4a0b47759dd311b2862f312974ccfcbdc453c0c8b2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "腾讯混元生3D 3.6&Texture模型积分档位官宣调整",
-    "summary": "据报道，12月8日0点起，接口将支持按标准、高清、8K超清三档分辨率分别计费，用户可根据业务场景按需选择。同时，腾讯云对各积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量。本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效，现有权益不受影响。",
-    "author": "每日经济新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/b6db34f3cca34829971be34a6c3abf23_1_0/hd.webp",
-    "realDate": "2026-12-06 13:16:38"
+    "id": "e714f4f8c23e5de02982124cfddf1c83",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051044103470658&to_app=hwbrowser&dy_scenario=topicinside&tn=600c895229af9a3a6636ee20ed2173dc6b1719943428730966696df2cae49aad&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "英特尔称已完成三大HBM厂商认证 9倍光罩封装启动生产",
+    "summary": "英特尔高级副总裁李锡熙近日透露，该公司已完成三家主流存储厂商HBM产品的认证，业内猜测为三星、SK海力士和美光。同时，一款9倍光罩尺寸、约120毫米见方的先进封装产品已启动首批生产，该产品采用超过20颗EMIB-T硅桥。英特尔称其良率符合预期，未发现可靠性瓶颈。",
+    "author": "第一财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/8ad8677c5fb3454c9798ba905356f281_1_0/hd.webp",
+    "realDate": "2026-12-07 12:35:32"
   },
   {
-    "id": "319c9c25f3d02ccfd1ae6aafb97c56fc",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510324911280&to_app=hwbrowser&dy_scenario=topicinside&tn=de002cad4fa56225ae0f62c9b9a39400973e564c390550c38203ac9358ee4f82&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "48小时清除培养皿中的癌细胞 AI立大功",
-    "summary": "近日，谷歌DeepMind发布生物学基础模型CellGemma，可预测细胞受药物、基因编辑等干预后的变化。该模型已开源，能在消费级GPU本地运行。在对照实验中，先用AI挑选的药物对甲状腺癌细胞预处理，再投入CAR-T免疫细胞，48小时后癌细胞几乎被彻底清除。CellGemma负责从百万种选择中选出关键药物，真正清除癌细胞的是CAR-T细胞。这并非临床疗法，但展示了在虚拟细胞中“试药”以筛选最优治疗方案的可能性。",
-    "author": "虎嗅",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/13366786487a4a3f9b7520ff98335a59_1_0/hd.webp",
-    "realDate": "2026-12-06 14:01:41"
+    "id": "ce42a4be30125c4b8588d7004f286b2d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511430249603c733c09fd3bf7e659d3014daa&to_app=hwbrowser&dy_scenario=topicinside&tn=0450734ea271e022bd51aec73a05464bbbcafb66a7eb2cf668131cd117cdf6b0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "三星电子调整功率半导体业务 或放弃进军碳化硅等市场",
+    "summary": "据报道，三星电子已搁置进军碳化硅（SiC）和氮化镓（GaN）市场的计划。负责该业务的化合物半导体解决方案（CSS）团队负责人及核心高管已在人事调整中离任。业务推进受阻与产线战略调整是主因，原定今年下半年试产SiC MOSFET样品的计划未通过质量验证。同时，其8英寸晶圆代工产能正逐步缩减。",
+    "author": "手机中国",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/4475d11d2ad84e81a1cbdd1577435dab_1_0/hd.webp",
+    "realDate": "2026-12-07 15:20:26"
   },
   {
-    "id": "a519d3a0e6dd90c4a058c4dd7a593fda",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LDEVJ0LF0511ABV6&to_app=hwbrowser&dy_scenario=topicinside&tn=af7f657c11253601e746e04a7fe614597cbc0786857df65c7198544d35702ce7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI总裁力挺 Dot主动做出数学新发现",
-    "summary": "近日，编码理论研究者Will Echols的AI agent“Dot”主动做出数学新发现。此前，研究者Drake Stapleton发布A新纪录630后，Dot以该结果为起点，通过搜索将码字数推至633，比Brouwer表中的630多出3个，整个过程在云端运行约12秒。OpenAI总裁Greg Brockman称此为“基础发现”。",
-    "author": "新智元",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/cfaa5aae570b4bb5aa39431e5f2edca2_1_0/hd.webp",
-    "realDate": "2026-12-06 08:14:00"
+    "id": "77261a6bbed836447e2a0facfe8efc85",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282554415&to_app=hwbrowser&dy_scenario=topicinside&tn=227d639d9e49f5a38df0d976d5c6954aa9ac7c3563278ff2e0b81579e0221033&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "忧心英伟达主导地位削弱 SK海力士和台积电拟降低对其依赖",
+    "summary": "台积电和SK海力士正寻求降低对英伟达的依赖，起因是其治理问题引发行业担忧。SK海力士作为最大HBM供应商，今年第三季度总收入15%来自英伟达订单，HBM部门收入占比或高达70%。台积电去年约19%收入来自英伟达，但因其先进封装技术有合作自由度。同时，英伟达涉足HBM设计，并可能与其他供应商合作，加剧SK海力士危机感。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/0e50b5f6e66a468dbcc5e16bc967f95f_1_0/hd.webp",
+    "realDate": "2026-12-07 10:26:57"
   },
   {
-    "id": "94a914223c83571eb6358e936127721f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511046bc78c10a99545cd6fbc86a307c2d2e3&to_app=hwbrowser&dy_scenario=topicinside&tn=d3aa7619154356ba2cbb4bc4bc2644a47e82889e02d51459a7ec841b5f4dd5d2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "17岁Kimi天才少年转投新东家 谷歌四大技术元老坐镇",
-    "summary": "据报道，17岁少年陈广宇在离开Kimi近两个月后宣布，加入由谷歌前首席科学家Jeff Dean创办的AI初创公司Discovery Loop。该公司已完成12亿美元种子轮融资，创始团队包括Jeff Dean及三位谷歌技术元老。陈广宇表示很享受与新同事共事，并透露公司仍处早期阶段。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/d104d992d5884e33a1893bc444d0f09e_1_0/hd.webp",
-    "realDate": "2026-12-06 13:20:15"
-  },
-  {
-    "id": "1f6d434458eecbdbef5b69fe5a215790",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741037580&to_app=hwbrowser&dy_scenario=topicinside&tn=54f6f42512f156b0084c5d8ccb847e329d882b31652828764b4b18c426522618&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "马斯克在线急租现成的英伟达GB300算力 专供Grok推理",
-    "summary": "近日，马斯克透露，SpaceX正紧急寻求可即时租用的算力资源，专供Grok推理任务。他只接受已上线运行的英伟达GB300，不接受未来设备。马斯克指出，大规模、高速互联的算力集群成本走高，而小规模算力块租金正下降。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/b7817d2b69e64e869aa58ca9c50df47e_1_0/hd.webp",
-    "realDate": "2026-12-06 08:05:37"
-  },
-  {
-    "id": "5bfd3180ebaf7932b93b54eb4bb3d665",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510324911276&to_app=hwbrowser&dy_scenario=topicinside&tn=79e85a0594764f13d8ecd14dc0cfdc76263fb883792ef293a2a25ecad56fd2de&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "一度与GPT齐名的公司 差点把2100万个账户的隐私偷偷卖了",
-    "summary": "近日，Character.AI在破产资产拍卖中，迪士尼以2000万美元中标部分知识产权，另一家“Smirks and Pangs Acquisition”以2470万美元现金加欠款中标App平台和AI模型。此前，该公司最初递交的托底方案在法庭上遭42位总检察长联盟反对。公告澄清交易“不是把用户数据卖给数据商”，且不转移18岁以下用户数据。",
-    "author": "虎嗅",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/a4b0a25b8887424dbed09cc53738bcd7_1_0/hd.webp",
-    "realDate": "2026-12-06 13:44:29"
-  },
-  {
-    "id": "564f413e6ae5ea433f1a4b0a52dc0d30",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511046031b8d26668b4a4a41e931ca0aaa5b5&to_app=hwbrowser&dy_scenario=topicinside&tn=dcf3e44ba86daa5383fae58252b1b395a1d316e5cb876af12b57942d9a176bb1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "显卡涨到大家都不买了！全球独显出货大跌近10%",
-    "summary": "根据数据，2026年第三季度全球桌面独立显卡出货量降至1120万张，环比下滑9.9%。传统旺季出现“不增反降”，主要受AI产业需求推高内存等成本、显卡涨价超出消费者承受范围，以及部分玩家提前完成采购等因素影响。英伟达仍以约89%份额占据优势，AMD份额回升至约9%。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/f78acde323004bb7bfc283ac3f323db1_1_0/hd.webp",
-    "realDate": "2026-12-06 23:37:53"
-  },
-  {
-    "id": "751fc70ae8ffb316e23ccc052407013b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510235d653553e3576ddba0c4cdfc15f8c9e6&to_app=hwbrowser&dy_scenario=topicinside&tn=eb20900a316507093d9f3a8afc59e349e097add1a159ab152d1b137f4ea81fd6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "重磅文件发布！“火箭复用”迎来国家标准",
-    "summary": "12月6日，国家航天局发布了《重复使用运载火箭标准体系（1.0版）》和《商业航天公共试验与中试验证平台目录（首批）》，中国航天报指出，两个重磅文件，一个侧重行业标准引领，一个侧重抓公共能力供给，为商业航天高质量、安全发展补上关键两块拼图。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/369e5d5ecf8147dab24963b2a9c66b49_1_0/hd.webp",
-    "realDate": "2026-12-06 20:28:37"
-  },
-  {
-    "id": "735976d7cca688e1a03a97d50cefee5e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051001d1be7e41bd1d31150a5926983e70160b&to_app=hwbrowser&dy_scenario=topicinside&tn=10cc7d39131a5b830be895c02f7c00fe80fbb7ea312e40ef477d3cf10b798d38&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "最高空速近400公里/小时！国产直升机速度纪录刷新",
-    "summary": "在第十六届中国航展上，名为UX2的无人直升机外形科幻，已飞出近400公里/小时的最高空速，创下国产直升机速度纪录。据介绍，它采用刚性共轴双旋翼加尾部推进螺旋桨设计，克服了传统直升机旋翼前行桨叶产生激波、后行桨叶失速等问题，同时提升飞行安全性。UX2属我国自研的三吨级高速共轴技术验证机，配装国产先进涡轴发动机，整体机身更窄更圆润以降低阻力，未来速度有望突破400公里/小时。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1001_8/42/v3/1051001d1be7e41bd1d31150a5926983e70160b/e2fe7d880a644564924a66bf0215c70c_1_0/hd.webp",
-    "realDate": "2026-12-06 12:32:54"
-  },
-  {
-    "id": "ccc52c7f015199479fcc7a6c779c4322",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051253cedacbe777ec789701b36e6e18b74654&to_app=hwbrowser&dy_scenario=topicinside&tn=1b18283dd648ebe148ccb7ed081b4b2161016289d0eb53d5c2ccda9c786bb6b4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "聚焦“人工智能+”脑机接口 国家知识产权局最新发布",
-    "summary": "国家知识产权局发布“人工智能+”脑机接口相关专利申请指引，旨在阐释现行专利法律框架下的审查标准，引导创新主体提升专利申请质量。该指引指出，脑机接口是建立中枢神经系统与外部设备间直接通信的系统，有望在医疗康复、人机交互等领域催生突破性变革，并针对伦理、是否属于疾病诊断方法等五方面法律问题作出回应。",
-    "author": "券商中国",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a0/v3/Topic_32328d69efaa4de8be342a64bc7f5652/58ddd81156314306b390a9dfbbce3bf1_1_0/hd.webp",
-    "realDate": "2026-12-06 15:10:59"
+    "id": "3ab11f8b300f1700f8f3cbeb53dc66b2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051118ae0693288b9cb27144cc954509071a72&to_app=hwbrowser&dy_scenario=topicinside&tn=a63b030d9231fe91f6be3ec5527c98046ba49798ddfeef0e1ad7d322b98a3990&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "离子温度超1亿摄氏度 新奥聚变“玄龙-50U”实验再获新突破",
+    "summary": "新奥聚变“玄龙-50U”球形环装置实验的弦平均离子温度测量值达到9.4keV（大于1亿摄氏度），标志着我国球形环氢硼聚变研究进入亿摄氏度热离子模式运行新阶段。团队攻克了高功率多模式耦合加热等技术难题。该装置于今年9月实现氢硼聚变反应，为全球商业化聚变公司首次。",
+    "author": "上海证券报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/4a/v3/Topic_da158124bc584f86a49212264e050f5b/c5ec1beed73040d79926ce4a9cbfd916_1_0/hd.webp",
+    "realDate": "2026-12-07 13:17:03"
   }
 ]
