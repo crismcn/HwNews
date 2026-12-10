@@ -1,119 +1,101 @@
 [
   {
-    "id": "db71e1d093363a00d123bb48c69c9d7f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774673161&to_app=hwbrowser&dy_scenario=topicinside&tn=0302ecde5bcdc4603facbf64d00458998fe475704013d63647da631b5ba5b06d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "字节回应要求客户“二选一” 阻击阿里新一代视频生成大模型",
-    "summary": "12月8日，阿里巴巴新一代视频生成大模型HappyWan上线，同日市场传出字节跳动要求二十余家平台客户“二选一”，不得首发、主动宣发该模型。对此字节一位Seedance销售经理回应称，API服务统一时间上线，不存在“首发权”及基于此的独家合作，同时表示Seedance 3.0关注度高，但暂无此类合作。据阿里介绍，HappyWan支持单次直出45秒视频，可接入70组全模态参考素材。",
-    "author": "每日经济新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/5e432dffa0634880966b163520baf416_1_0/hd.webp",
-    "realDate": "2026-12-08 21:59:50"
-  },
-  {
-    "id": "8688ecd6e39a50c7a9a93fd3abaa48ab",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774673243&to_app=hwbrowser&dy_scenario=topicinside&tn=5e06c80cb8c5af0fef7e6f0eeab9af8b25923f8607699191d6694a302ebd203d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "颜宁及其团队“顶刊论文被指篡改数据”《自然》期刊回应",
-    "summary": "近日，深圳医学科学院院长颜宁及其团队在《自然》期刊发表的论文遭匿名质疑，称数据被“篡改”或有人为修改痕迹。《自然》回应正按流程调查，将自行评估证据。此前颜宁已公开说明情况，并致信学术委员会请求第三方评估。",
-    "author": "每日经济新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/52d983ae0ce14b868dc754404eeb8cc7_1_0/hd.webp",
-    "realDate": "2026-12-09 00:29:26"
-  },
-  {
-    "id": "a86a2513ca50ea27463ed1fe1b8e14ea",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104ccc62059702f55983b5541a5c7387a1d&to_app=hwbrowser&dy_scenario=topicinside&tn=77c72ff333e913e0acd361681dd8beea6f700b3db1bf06cf7443cd5ca18e7fd8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "MiniMax开源存储黑科技 KV缓存成本直降99.4%",
-    "summary": "国产AI企业MiniMax开源MFlash KV，可将大语言模型的KV Cache转移至SSD，降低对HBM显存依赖。该技术支持加速器直接读写NVMe SSD数据块，并通过异步批量读取减少推理影响。测试中，SSD缓存方案每Token耗时中位数14.2ms，与HBM方案持平。MiniMax估算SSD每GB成本约1.25美元，采用全国产SSD方案整体成本可降低约99.4%。MFlash KV支持英伟达Hopper及华为昇腾950系列，代码已公开。",
+    "id": "64b97b1474661fc505f0d6ff724289c6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511041e4a6e425a1f8546dacda60324975543&to_app=hwbrowser&dy_scenario=topicinside&tn=0cdfac022e0291834a1a5d32e9ed404bfa70be9113817e0929f183c4d9a978d1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "提升195%！阿里千问本地推理速度暴涨",
+    "summary": "阿里通义千问模型Qwen4-35B-A3B经开源推理引擎Magnitude 0.3.20版本优化后，本地运行性能大幅提升。开发者测试显示，RTX 5090下生成速度达每秒710 Tokens，提升约195%；RTX 3060从46升至77 Token/s，增长约67%。该模型采用混合专家架构，总参数量350亿，每次实际激活约30亿参数。",
     "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f1/v3/1051104ccc62059702f55983b5541a5c7387a1d/0613b853d6d345a696dfcf3fe4555a44_1_6/hd.webp",
-    "realDate": "2026-12-08 09:33:53"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/bda3be79a78644ee87c551665dfd4246_1_0/hd.webp",
+    "realDate": "2026-12-09 09:11:12"
   },
   {
-    "id": "46c446692bd74533f88a540409b80b2c",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448e4cf895584ae8ed0893aacd923a1c669&to_app=hwbrowser&dy_scenario=topicinside&tn=71fa85ada97e85eef5520b1672b68309c12d356d497724eef35c9f128c5cc782&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3",
-    "summary": "据介绍，该模型能理解图像中独立对象及其空间关系，支持局部编辑，并保留原有构图与特征。同时，它能更准确地理解不断变化的编辑指令。用户可通过点击、涂画或文字指令选中对象，调整其位置、材质和颜色。Google DeepMind产品经理Bea Alessio表示，新模型旨在提供更精细的创作控制能力。模型已向Adobe、Figma等创意平台推出。",
+    "id": "97272217a8ba8167a804275ef0715dbf",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448da5309fd7b67ab6da370c3b128fa8682&to_app=hwbrowser&dy_scenario=topicinside&tn=fc8ae1abeb9cb21f7feba2175e13891172b9c1a6374d21bb00ecc047a12e29cc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Claude发现太阳系全新大型天体 已藏身16年",
+    "summary": "在AI辅助下，一位博士生仅用不到5小时，便从NASA公开的TESS历史观测数据中识别出一颗直径约700至900公里的海王星外天体，该发现随后获得麻省理工学院团队独立研究佐证。双方在互不知情的情况下“双盲撞车”，合并数据后还将轨道预测精度提升约4倍。这颗运行至轨道最远端时与太阳距离约为冥王星远日点两倍的天体，已藏身16年。",
     "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/153d1aec771c45ba80292f90bdfc892b_1_0/hd.webp",
-    "realDate": "2026-12-09 05:05:11"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/65cb68aa6d134b9484d3e993cd124519_1_0/hd.webp",
+    "realDate": "2026-12-09 19:39:39"
   },
   {
-    "id": "0f2640129281dafdd2c1d5e19ba61b3a",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134650590&to_app=hwbrowser&dy_scenario=topicinside&tn=aa59957ef2f7c7ddc87ecad352d4ad424c981303cd04ac58fdc313928690ff72&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "英伟达、OpenAI、微软将组建联盟 推动智能体跨平台连接",
-    "summary": "近日，英伟达、微软、OpenAI及生产力软件公司Notion宣布组建联盟，旨在帮助用户在不同智能体之间交换数据。公开信指出，当智能体学会人类思考与工作方式后，更换工具时不应丢失已积累的上下文。联盟承诺扩大标准支持，让数据与上下文能在智能体间共享，并随AI演进攻克尚不存在的标准。",
-    "author": "澎湃新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/105102134650590/7cd62656fae748e1bd7f1a918640e6d5_1_0/hd.webp",
-    "realDate": "2026-12-08 10:15:22"
+    "id": "0c6ade2800cb5461c2065713b4bbef42",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LDMR4CN90511DSSR&to_app=hwbrowser&dy_scenario=topicinside&tn=260fd95403becea246e19ee95f41bff11b104b0ece58fbaaddd37fbcff6cb927&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "李飞飞世界模型技术报告公开 宣布开源",
+    "summary": "12月9日，李飞飞团队发布世界模型Atlas技术报告，宣布将于2027年初开源其代码和模型权重。该模型拥有140亿参数，将3D生成与重建统一处理，采用自回归扩散架构，可基于不同数量的输入视图进行场景生成。团队设计了分层生成策略和RICE相机编码机制以提升长序列生成的空间一致性，并支持时间与空间解耦。",
+    "author": "量子位",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/3ab1cb7c5e344982bbca811dc2c1ab64_1_0/hd.webp",
+    "realDate": "2026-12-09 09:30:53"
   },
   {
-    "id": "23944e12f1abe7fb435124a6d2fd9137",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282555985&to_app=hwbrowser&dy_scenario=topicinside&tn=dee267c6dd658225db94e1cbcfa3fc1f039fc91f91a6411ac6b70974aaab9ff7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "蚂蚁整合灵光阿宝 加码个人智能体",
-    "summary": "蚂蚁集团整合旗下灵光与阿宝两大产研团队，成立新的灵光团队，由蔡伟负责，旨在集中资源推进个人智能体产品创新。灵光2.0定位为“能管事的个人AI助理”，上线两周事务托管量超300万项，任务执行量超1100万次，用户规模突破2000万。",
+    "id": "49c5033bb7189c2a98ddf46dbdac1d8c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741038977&to_app=hwbrowser&dy_scenario=topicinside&tn=f03cc1c3132fcf534bb3b02e127734f1f4f937bf952caf7a01dce3acdc56710a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Meta发布Muse Ember 1.1模型：处理商业任务能力提升 成本降低30%",
+    "summary": "据介绍，这是一款专为日常任务设计的AI模型，应用场景包括审查合同、编写代码以及为代理企业开展工作的智能体提供支持。Meta表示，更新后的模型在处理这些商业工作流方面有所改进，能够更轻松地处理较长的输入内容。该模型已在Meta的开发者平台上线，其输入和输出的价格比11月发布的初始版本降低了30%。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/11034da7ac2f415aa647274fedbee15e_1_0/hd.webp",
+    "realDate": "2026-12-09 08:27:37"
+  },
+  {
+    "id": "9ea323949ebe1716912801bad39cf12f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282556698&to_app=hwbrowser&dy_scenario=topicinside&tn=7e72c407753d230cd3aff7631a9b27f1baeda1cde69102335cbd76c7f5e4e378&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克重磅预言：AI奇点已经到来",
+    "summary": "近日，马斯克在接受采访时称，人类已进入AI奇点时代，AI能持续改进自身，未来10至15年全球机器人或达数十亿，AI智能将远超人类总和。他预测，未来5至10年可能迎来“全民极致高收入”，医疗、住房成本将下降，但AI和机器人或彻底改变传统经济模式，甚至可能加剧交通拥堵。马斯克还透露，AI已解决黎曼猜想，并认为超级人工智能是避免美国债务危机的重要出路。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/da675cf9eabe47e9a50b63277d06b814_1_0/hd.webp",
-    "realDate": "2026-12-08 14:20:08"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/afa5f3a98bb344daaf5950cf890fcc61_1_0/hd.webp",
+    "realDate": "2026-12-08 23:47:18"
   },
   {
-    "id": "d8479c31a59d54be6cc3b2ddaab19890",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134650881&to_app=hwbrowser&dy_scenario=topicinside&tn=cfd1ce8a60461f7d11a236bdbd91a5a2c5cc526a728e044c0fe41322a6edc739&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞",
-    "summary": "椭圆曲线密码学是支撑加密货币、银行交易等数字经济的加密标准。知情人士称，Anthropic在10月首次发现该漏洞，OpenAI在11月基本复现。这加剧了美国安全官员对AI可能推翻关键安全措施的担忧。美国国家安全局正考虑对AI辅助密码技术研究实施限制措施，并敦促加快采用新加密标准。目前漏洞严重程度未明，但知情人士称其问题并非理论性。",
-    "author": "澎湃新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/75/v3/105102134650881/284edb222b1e4f808e2f584e754b9cc4_1_5/hd.webp",
-    "realDate": "2026-12-08 10:47:40"
+    "id": "776a30d5fed8ba817d1f4901c71d63ce",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741039142&to_app=hwbrowser&dy_scenario=topicinside&tn=2d87b546c131181326072fee38fb63af31e4fd95df2629347c0ffcd820c22c6c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "华为智能穿戴全球累计出货突破2.5亿台 中国市场连续七年第一",
+    "summary": "12月9日，在华为运动健康沟通会上，华为终端BG智能穿戴与运动健康产品线总裁张炜透露，华为穿戴前三季度全球市场份额第一。在中国市场，已连续七年保持出货量第一。截至目前，华为穿戴全球出货量突破2.5亿台。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/16bbc6472bba46c0bb72b427ca68bf28_1_0/hd.webp",
+    "realDate": "2026-12-09 14:35:29"
   },
   {
-    "id": "2a1484d9c9b187a9526eee3d619c2151",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282555847&to_app=hwbrowser&dy_scenario=topicinside&tn=4cfcff49a9ea01aedda03a0facfa57292dd22befbf10f35f1e75d0e39c128888&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能",
-    "summary": "近日，上海温宇瓦力科技有限公司新增DeepSeek运营主体为股东，这是DeepSeek三个月内在具身智能领域的第三次投资。此前，其已参与宇树科技战略配售及投资“大脑”公司理格万物。同时，MiniMax、月之暗面、智谱等国内基模公司也正以招聘、绑定整机厂方式切入具身智能。",
+    "id": "9942a6245fb14deeea417c923712edaf",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510482e7514918efff999bf833f515271ce7e&to_app=hwbrowser&dy_scenario=topicinside&tn=d67a8c0131f60fd2e8b156f1c2f940f4571f27562a06bab541993bdc21289336&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "近一千亿！三星电子宣布公司史上最大并购案",
+    "summary": "12月9日，三星电子通过美国分公司以144.6亿美元（约965亿元人民币）现金收购美国数据中心冷却设备企业摩丁制造100%股权，创下其公司史上最大并购纪录，金额超过2017年收购哈曼的80亿美元。摩丁制造主营暖通空调设备，最新财年销售额达4.1838万亿韩元。该交易预计在明年第三季度完成。",
+    "author": "北京日报客户端",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/8a8a378a85cd4c7cbc1b934c1f6b358b_1_0/hd.webp",
+    "realDate": "2026-12-09 12:59:37"
+  },
+  {
+    "id": "78727e5ff15d614c9c32d3f7ff1eaddc",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512062ae218e199e6ba11f3c643a6ea3cb3da&to_app=hwbrowser&dy_scenario=topicinside&tn=e46745d5475007a723d4fc74bba477942346840885139855165d20cb1f8a88e8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Anthropic CEO暗推AI法案遭炮轰 被疑针对英伟达",
+    "summary": "近日，Anthropic CEO达里奥·阿莫迪发表长文复盘公司参与美国AI立法过程，引发争议。他提出AI立法五项原则，包括为递归自我改进设速度上限，并披露已将预训练工作推迟至少六周。这份原本用于自我辩护的公开信，非但没有平息舆论质疑，反而引爆一场横跨政策圈、开发者社群、资本市场的激烈论战，关于推动立法的真实动机、与开源竞争、试图抹黑英伟达的各类争议接连不断。",
+    "author": "界面新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/4378aaa3e80b4747b0d2538f181e92d8_1_0/hd.webp",
+    "realDate": "2026-12-09 10:25:56"
+  },
+  {
+    "id": "170171cc2b1e06d53fb04aa1ee0dbe7c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100181e57d1364435eda0149279f1fb5e506&to_app=hwbrowser&dy_scenario=topicinside&tn=f92eea4f9b7f9e8b8e1336d4c904fc8b5cd88d1c5c68a323194ba8566534e420&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "“重大转变”！微软发出最紧迫呼吁",
+    "summary": "近日，微软呼吁，要求管控人工智能发展，并敦促美国两党在明年上半年推进立法，限制发布对社会构成危险的AI功能。微软总裁布拉德·史密斯表示，应将危险的AI能力置于限制之下。微软提出五点提案，包括禁止旨在破解加密技术的AI应用程序，以及要求前沿AI公司禁止让AI模型在缺乏有效人工监管下自主学习改进。分析称，这标志着有关管控AI发展的口风发生重大转变。",
+    "author": "环球网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ae/v3/105100181e57d1364435eda0149279f1fb5e506/c25338ffe8324d0fa34e02aaa817d345_1_3/hd.webp",
+    "realDate": "2026-12-09 12:00:08"
+  },
+  {
+    "id": "513095199907443f69f0434a0f27a868",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105124713706698590218559946&to_app=hwbrowser&dy_scenario=topicinside&tn=13dd3670af83af63402a22b1acb66aa89ca7e288357cb93267a4456893875911&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "强流重离子加速器装置通过国家验收 正式开放运行",
+    "summary": "12月9日，国家重大科技基础设施强流重离子加速器装置通过验收并投入运行。该装置能加速从氢到铀的所有离子，已在试运行阶段取得鉴别稀有核素铪-153、发现短寿命新核素镄-242等成果。其核心技术已应用于医用重离子加速器，未来将面向全球开放，并加大向企业开放力度。",
+    "author": "央视新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/ba5498fd9d2a4b33b8c45947988b4da5_1_0/hd.webp",
+    "realDate": "2026-12-09 14:00:00"
+  },
+  {
+    "id": "0f0efd66e3c094b197e9cd729e3c4753",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282556939&to_app=hwbrowser&dy_scenario=topicinside&tn=902292cc01c9bbb5df92d71445a283ccd3c2a9b8030624206de94a69eec492e3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI存储超级周期生变 华尔街接连预警：价格或提前见顶",
+    "summary": "近日，华尔街接连预警，由AI驱动的存储超级周期或比预期更早结束。11月用于存储卡等的基准NAND闪存均价环比下跌约8%；伯恩斯坦分析师称，存储芯片价格可能在一年内达峰，NAND闪存价格半年后或开始下跌。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/28182523a787481783e2c645e7eb5ef6_1_0/hd.webp",
-    "realDate": "2026-12-08 12:42:11"
-  },
-  {
-    "id": "1140bf45ae8eaaaec03c4b5d7da3ddae",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511437be256aeb4b580789b71ade370c7b2c8&to_app=hwbrowser&dy_scenario=topicinside&tn=916f61997ddc57e381157daf93cb07a3ebd77ef03064ae3c443dbd799b9cae33&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "原淘宝公关总监曹筠武被曝加盟字节跳动",
-    "summary": "原淘宝公关总监曹筠武被曝已于近期加盟字节跳动公关部，向抖音集团公关副总裁李亮汇报，具体职位尚不明确。曹筠武曾先后担任聚美优品公关总监、淘宝公关总监，此前还长期从事新闻工作，曾是2009年度骑士国际新闻奖获奖者。",
-    "author": "手机中国",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/53ddf4ce7d69408c8d223ee5a9284de7_1_0/hd.webp",
-    "realDate": "2026-12-08 11:39:53"
-  },
-  {
-    "id": "15a7f31b5dd14311d838e1f2071bf2f5",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282555849&to_app=hwbrowser&dy_scenario=topicinside&tn=085ef7431a2979cba005ac3a9281274be9b84e1c7d7ba2ee9ffdbf20c92f17d6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "海光信息本月将发布国产高端GPU 超节点性能或对标国际旗舰",
-    "summary": "从接近海光信息的人士处获悉，该公司将于本月推出新一代国产高端GPU深算四号。基于该GPU构建的下一代超节点，其综合性能预计可与国际主流旗舰级超节点产品媲美，具体规格与性能数据有待正式发布时揭晓。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/a743bdb1451f42fd991ab330ce680431_1_0/hd.webp",
-    "realDate": "2026-12-08 12:36:13"
-  },
-  {
-    "id": "0f547bf05072f94dcfcf23783165cae6",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282555751&to_app=hwbrowser&dy_scenario=topicinside&tn=b093f38cb535566417cf39b407006b4067c7456ac14f907b87070399c86699dc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "三星DRAM四季度再涨价20% 较一年前贵近3倍",
-    "summary": "韩国三星电子第四季度对数据中心、消费电子等领域的DRAM产品再次涨价约20%，延续过去几个季度趋势，部分HBM、AI内存及服务器DRAM涨幅超过20%。若以2025年四季度价格为基准，三星DRAM累计涨幅达约274.4%，价格已涨至原来的约3.74倍。涨价导致消费者难以承担内存升级成本，且短期内趋势或持续。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/15/v3/10510282555751/6e0e9f8a807f4421ac20668eb5d1ae0e_1_1/hd.webp",
-    "realDate": "2026-12-08 11:13:30"
-  },
-  {
-    "id": "5cf8d696ca25656d08e65a6a8a59bdf4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282555787&to_app=hwbrowser&dy_scenario=topicinside&tn=887fbb64d98d03b10f86ce882c95b412154a38d38fac73fe82ee16e57c9cc9b6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "300%关税威胁！特朗普施压半导体行业",
-    "summary": "近日，据报道，特朗普在台积电亚利桑那州工厂奠基仪式上表示，在美建厂的公司可能在未来两年面临200%关税，后又暗示税率可能升至300%。美贸易代表办公室点名韩国半导体公司，称其产业政策构成不正当竞争，令三星电子和SK海力士陷入两难。SK海力士已取消在纽约州新建NAND闪存工厂的计划，并暂停Solidigm在美上市；三星则可能调整得州泰勒晶圆厂二期投资规模。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/78/v3/10510282555787/50ab5345de994ca2981cd7a9c5be80de_1_0/hd.webp",
-    "realDate": "2026-12-08 12:09:47"
-  },
-  {
-    "id": "3ac12e73baceba4898749d1bee5af1df",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510230959769fe6a3bbb965818802bd3cdefc&to_app=hwbrowser&dy_scenario=topicinside&tn=216c2e143c7fd1c9e788a948a2000656d3f295229a215fd4c9c84f024a1cec99&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "首提统一理论 人造太阳迎重大突破",
-    "summary": "近日，瑞士等离子体中心团队利用超级计算机模拟，首次提出统一物理理论，解决了44年来可控核聚变领域的关键谜题：即为托卡马克装置注入多少加热功率才能触发高约束模式，并给出了精准计算公式。该成果为ITER等大型项目提供了直接设计判据。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ce/v3/Topic_10db4ef429a5404ab78b574f559a0355/18bfd4bf13454aa0942e9e8b7a4d5c09_1_0/hd.webp",
-    "realDate": "2026-12-08 14:57:54"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/2c8828d53222464281d27f2960d5e3be_1_0/hd.webp",
+    "realDate": "2026-12-09 10:07:56"
   }
 ]
