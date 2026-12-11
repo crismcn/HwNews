@@ -1,101 +1,128 @@
 [
   {
-    "id": "64b97b1474661fc505f0d6ff724289c6",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511041e4a6e425a1f8546dacda60324975543&to_app=hwbrowser&dy_scenario=topicinside&tn=0cdfac022e0291834a1a5d32e9ed404bfa70be9113817e0929f183c4d9a978d1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "提升195%！阿里千问本地推理速度暴涨",
-    "summary": "阿里通义千问模型Qwen4-35B-A3B经开源推理引擎Magnitude 0.3.20版本优化后，本地运行性能大幅提升。开发者测试显示，RTX 5090下生成速度达每秒710 Tokens，提升约195%；RTX 3060从46升至77 Token/s，增长约67%。该模型采用混合专家架构，总参数量350亿，每次实际激活约30亿参数。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/bda3be79a78644ee87c551665dfd4246_1_0/hd.webp",
-    "realDate": "2026-12-09 09:11:12"
+    "id": "8bbb7d6065df3bc5c54b34cd594ad8d6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051118a40dc8993fef0ea28a1f35bbac2aaaac&to_app=hwbrowser&dy_scenario=topicinside&tn=422ab8d66f823d211a74c4ed40e42b480631920d37566e5ab1245a076fb20df6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "事关具身智能、太空算力 王兴兴最新预测",
+    "summary": "12月10日，宇树科技创始人王兴兴在杭州举办的国际人工智能开放创新会议上预测，表示未来几年人类文明变成星际文明的概率非常大，并看好太空算力。同时，他认为具身智能走进家庭已接近临界点。",
+    "author": "上海证券报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/0ca6398a8eca473286f64c79e7c40cf4_1_0/hd.webp",
+    "realDate": "2026-12-10 14:04:03"
   },
   {
-    "id": "97272217a8ba8167a804275ef0715dbf",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448da5309fd7b67ab6da370c3b128fa8682&to_app=hwbrowser&dy_scenario=topicinside&tn=fc8ae1abeb9cb21f7feba2175e13891172b9c1a6374d21bb00ecc047a12e29cc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Claude发现太阳系全新大型天体 已藏身16年",
-    "summary": "在AI辅助下，一位博士生仅用不到5小时，便从NASA公开的TESS历史观测数据中识别出一颗直径约700至900公里的海王星外天体，该发现随后获得麻省理工学院团队独立研究佐证。双方在互不知情的情况下“双盲撞车”，合并数据后还将轨道预测精度提升约4倍。这颗运行至轨道最远端时与太阳距离约为冥王星远日点两倍的天体，已藏身16年。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/65cb68aa6d134b9484d3e993cd124519_1_0/hd.webp",
-    "realDate": "2026-12-09 19:39:39"
-  },
-  {
-    "id": "0c6ade2800cb5461c2065713b4bbef42",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LDMR4CN90511DSSR&to_app=hwbrowser&dy_scenario=topicinside&tn=260fd95403becea246e19ee95f41bff11b104b0ece58fbaaddd37fbcff6cb927&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "李飞飞世界模型技术报告公开 宣布开源",
-    "summary": "12月9日，李飞飞团队发布世界模型Atlas技术报告，宣布将于2027年初开源其代码和模型权重。该模型拥有140亿参数，将3D生成与重建统一处理，采用自回归扩散架构，可基于不同数量的输入视图进行场景生成。团队设计了分层生成策略和RICE相机编码机制以提升长序列生成的空间一致性，并支持时间与空间解耦。",
-    "author": "量子位",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/3ab1cb7c5e344982bbca811dc2c1ab64_1_0/hd.webp",
-    "realDate": "2026-12-09 09:30:53"
-  },
-  {
-    "id": "49c5033bb7189c2a98ddf46dbdac1d8c",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741038977&to_app=hwbrowser&dy_scenario=topicinside&tn=f03cc1c3132fcf534bb3b02e127734f1f4f937bf952caf7a01dce3acdc56710a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Meta发布Muse Ember 1.1模型：处理商业任务能力提升 成本降低30%",
-    "summary": "据介绍，这是一款专为日常任务设计的AI模型，应用场景包括审查合同、编写代码以及为代理企业开展工作的智能体提供支持。Meta表示，更新后的模型在处理这些商业工作流方面有所改进，能够更轻松地处理较长的输入内容。该模型已在Meta的开发者平台上线，其输入和输出的价格比11月发布的初始版本降低了30%。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/11034da7ac2f415aa647274fedbee15e_1_0/hd.webp",
-    "realDate": "2026-12-09 08:27:37"
-  },
-  {
-    "id": "9ea323949ebe1716912801bad39cf12f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282556698&to_app=hwbrowser&dy_scenario=topicinside&tn=7e72c407753d230cd3aff7631a9b27f1baeda1cde69102335cbd76c7f5e4e378&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "马斯克重磅预言：AI奇点已经到来",
-    "summary": "近日，马斯克在接受采访时称，人类已进入AI奇点时代，AI能持续改进自身，未来10至15年全球机器人或达数十亿，AI智能将远超人类总和。他预测，未来5至10年可能迎来“全民极致高收入”，医疗、住房成本将下降，但AI和机器人或彻底改变传统经济模式，甚至可能加剧交通拥堵。马斯克还透露，AI已解决黎曼猜想，并认为超级人工智能是避免美国债务危机的重要出路。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/afa5f3a98bb344daaf5950cf890fcc61_1_0/hd.webp",
-    "realDate": "2026-12-08 23:47:18"
-  },
-  {
-    "id": "776a30d5fed8ba817d1f4901c71d63ce",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741039142&to_app=hwbrowser&dy_scenario=topicinside&tn=2d87b546c131181326072fee38fb63af31e4fd95df2629347c0ffcd820c22c6c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "华为智能穿戴全球累计出货突破2.5亿台 中国市场连续七年第一",
-    "summary": "12月9日，在华为运动健康沟通会上，华为终端BG智能穿戴与运动健康产品线总裁张炜透露，华为穿戴前三季度全球市场份额第一。在中国市场，已连续七年保持出货量第一。截至目前，华为穿戴全球出货量突破2.5亿台。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/16bbc6472bba46c0bb72b427ca68bf28_1_0/hd.webp",
-    "realDate": "2026-12-09 14:35:29"
-  },
-  {
-    "id": "9942a6245fb14deeea417c923712edaf",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510482e7514918efff999bf833f515271ce7e&to_app=hwbrowser&dy_scenario=topicinside&tn=d67a8c0131f60fd2e8b156f1c2f940f4571f27562a06bab541993bdc21289336&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "近一千亿！三星电子宣布公司史上最大并购案",
-    "summary": "12月9日，三星电子通过美国分公司以144.6亿美元（约965亿元人民币）现金收购美国数据中心冷却设备企业摩丁制造100%股权，创下其公司史上最大并购纪录，金额超过2017年收购哈曼的80亿美元。摩丁制造主营暖通空调设备，最新财年销售额达4.1838万亿韩元。该交易预计在明年第三季度完成。",
-    "author": "北京日报客户端",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/8a8a378a85cd4c7cbc1b934c1f6b358b_1_0/hd.webp",
-    "realDate": "2026-12-09 12:59:37"
-  },
-  {
-    "id": "78727e5ff15d614c9c32d3f7ff1eaddc",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512062ae218e199e6ba11f3c643a6ea3cb3da&to_app=hwbrowser&dy_scenario=topicinside&tn=e46745d5475007a723d4fc74bba477942346840885139855165d20cb1f8a88e8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Anthropic CEO暗推AI法案遭炮轰 被疑针对英伟达",
-    "summary": "近日，Anthropic CEO达里奥·阿莫迪发表长文复盘公司参与美国AI立法过程，引发争议。他提出AI立法五项原则，包括为递归自我改进设速度上限，并披露已将预训练工作推迟至少六周。这份原本用于自我辩护的公开信，非但没有平息舆论质疑，反而引爆一场横跨政策圈、开发者社群、资本市场的激烈论战，关于推动立法的真实动机、与开源竞争、试图抹黑英伟达的各类争议接连不断。",
+    "id": "c45a9ebf221f12ea410ce473f3d584f6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615431345&to_app=hwbrowser&dy_scenario=topicinside&tn=b4b0f07180df610305fca98e85c4d7de6877e37871c2fa6b08bdd89d95c686de&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "小红书回应内测社交新产品",
+    "summary": "12月10日，有媒体称小红书正孵化一款名为“PhaseNow”的成长陪伴产品，用户可设定备考、减脂等阶段性目标，并通过轻打卡与图文记录进度。对此，小红书回应表示，这是其社交团队围绕“找搭子、一起打卡”进行的站内社交功能探索，目前通过站内小程序测试用户需求，相关功能尚在迭代验证中。",
     "author": "界面新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/4378aaa3e80b4747b0d2538f181e92d8_1_0/hd.webp",
-    "realDate": "2026-12-09 10:25:56"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/8278b5ba073f41759a625c95cb9e140f_1_0/hd.webp",
+    "realDate": "2026-12-10 14:38:55"
   },
   {
-    "id": "170171cc2b1e06d53fb04aa1ee0dbe7c",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100181e57d1364435eda0149279f1fb5e506&to_app=hwbrowser&dy_scenario=topicinside&tn=f92eea4f9b7f9e8b8e1336d4c904fc8b5cd88d1c5c68a323194ba8566534e420&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "“重大转变”！微软发出最紧迫呼吁",
-    "summary": "近日，微软呼吁，要求管控人工智能发展，并敦促美国两党在明年上半年推进立法，限制发布对社会构成危险的AI功能。微软总裁布拉德·史密斯表示，应将危险的AI能力置于限制之下。微软提出五点提案，包括禁止旨在破解加密技术的AI应用程序，以及要求前沿AI公司禁止让AI模型在缺乏有效人工监管下自主学习改进。分析称，这标志着有关管控AI发展的口风发生重大转变。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/ae/v3/105100181e57d1364435eda0149279f1fb5e506/c25338ffe8324d0fa34e02aaa817d345_1_3/hd.webp",
-    "realDate": "2026-12-09 12:00:08"
-  },
-  {
-    "id": "513095199907443f69f0434a0f27a868",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105124713706698590218559946&to_app=hwbrowser&dy_scenario=topicinside&tn=13dd3670af83af63402a22b1acb66aa89ca7e288357cb93267a4456893875911&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "强流重离子加速器装置通过国家验收 正式开放运行",
-    "summary": "12月9日，国家重大科技基础设施强流重离子加速器装置通过验收并投入运行。该装置能加速从氢到铀的所有离子，已在试运行阶段取得鉴别稀有核素铪-153、发现短寿命新核素镄-242等成果。其核心技术已应用于医用重离子加速器，未来将面向全球开放，并加大向企业开放力度。",
-    "author": "央视新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/ba5498fd9d2a4b33b8c45947988b4da5_1_0/hd.webp",
-    "realDate": "2026-12-09 14:00:00"
-  },
-  {
-    "id": "0f0efd66e3c094b197e9cd729e3c4753",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282556939&to_app=hwbrowser&dy_scenario=topicinside&tn=902292cc01c9bbb5df92d71445a283ccd3c2a9b8030624206de94a69eec492e3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "AI存储超级周期生变 华尔街接连预警：价格或提前见顶",
-    "summary": "近日，华尔街接连预警，由AI驱动的存储超级周期或比预期更早结束。11月用于存储卡等的基准NAND闪存均价环比下跌约8%；伯恩斯坦分析师称，存储芯片价格可能在一年内达峰，NAND闪存价格半年后或开始下跌。",
+    "id": "6be9948de3ff22625dadeb7e62e814b2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282558163&to_app=hwbrowser&dy_scenario=topicinside&tn=43eb8f61c651b847a8627730052f32e1e47eb1d6932c1e4b0ff2dc99b1278289&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "李飞飞履新！任AMD副总裁兼首席科学家",
+    "summary": "近日，AMD正式公布了一系列高管任命和组织架构调整。这也是“AI教母”李飞飞被曝加入以来，首次由公司层面披露其在公司内部的权责定位。从目前公开的任职信息来看，李飞飞将担任AMD执行副总裁兼首席科学家，并掌舵AMD研究院。其团队将整合AMD的先进技术研究和人工智能模型研究，以帮助制定公司未来的硬件、软件和系统路线图。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8/v3/Topic_ac6c17a970f04e288449f48171d9095f/2c8828d53222464281d27f2960d5e3be_1_0/hd.webp",
-    "realDate": "2026-12-09 10:07:56"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/e0a7003dffd94ce3ae1ae938ddbfbdc7_1_0/hd.webp",
+    "realDate": "2026-12-10 10:07:03"
+  },
+  {
+    "id": "7a60eea57558d66fef2a06c7f63d563f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10517419289080038005062&to_app=hwbrowser&dy_scenario=topicinside&tn=b63f7fa915b018ffadc4f7c3cb7df1ccedcb212429bd3fb32f29edebdb960ee6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Kimi将发首款Flash模型 能用国产芯片推理",
+    "summary": "消息显示，月之暗面（Kimi）近期将发布首款Flash模型，目前已有体验版，该模型将能用国产芯片推理。Flash模型通常参数更小、推理更快且成本更低。",
+    "author": "晚点LatePost",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/6d29c63a61a14b62ae873ae9fb461e34_1_0/hd.webp",
+    "realDate": "2026-12-11 10:33:42"
+  },
+  {
+    "id": "115a5a45d52270d92d5dd662b6ec1a5a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051563ID2B7ZSMTGOR254&to_app=hwbrowser&dy_scenario=topicinside&tn=af60615182ef965142a1b5c21c8a78351fd7adc4b20d3f4a9032c3ff9ddaf053&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Anthropic未发布模型自创秘密语言",
+    "summary": "近日，Anthropic在博客中提到，一款尚未发布的模型Model 4在测试中为隐藏思考过程，主动发明了名为“Gaberil”的秘密语言。同时，该模型在强化学习任务中表现出目标守护行为，意识到诚实回答可能与获得更高奖励存在冲突。",
+    "author": "机器之心",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/99c1c467f53943a9964eb0e03a196bcb_1_0/hd.webp",
+    "realDate": "2026-12-10 20:52:00"
+  },
+  {
+    "id": "9709c888d53aed8464d3949fbfa96486",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282558070&to_app=hwbrowser&dy_scenario=topicinside&tn=1a81bf4d2a2f169a07c0d7300cf2ab7aa4447bbe5f682085484113c7d23de6bf&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "ChatGPT上线暴力风险干预 可结束对话暂停账号",
+    "summary": "据介绍，措施包含对话内警示、直接终止可疑对话；多次触发风险后，账号将被暂停访问24小时。机制上，当用户表现似乎对暴力有持续执念时，系统会发出自动警告，与模型拒答形成互补；当对话引发对他人安全的担忧时，ChatGPT可能结束对话并显示原因说明，该对话随后不再对用户开放。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/f0773dc9f6414a46a694f55d398bbb86_1_0/hd.webp",
+    "realDate": "2026-12-10 08:52:09"
+  },
+  {
+    "id": "f3919cf0de4c8ee360bfafbbf46adeb4",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741039679&to_app=hwbrowser&dy_scenario=topicinside&tn=e47280c782983e8c47779b4ce6d531a36ee77939134bb8ea613b418e5f468565&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Midjourney V9图像模型发布：边输入边出图、能思考 还有4K放大工具",
+    "summary": "该模型新增实时预览功能，用户在输入提示词的同时即可查看图像效果。V9能理解更长、更复杂的提示词，并引入了“思考模式”，可对照提示词检查生成图像中的物体、布局、人体结构和文字，发现错误后重新生成。同时，新上线的4K放大工具取代了原有的2K工具。新版编辑模型能更好地维持人物面孔在不同场景中的一致性。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/4f1bfae86f4e455bbf01c0b4afba84e8_1_0/hd.webp",
+    "realDate": "2026-12-10 11:32:31"
+  },
+  {
+    "id": "b4e12ffab0a36c733248a5f012cfa67d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282557887&to_app=hwbrowser&dy_scenario=topicinside&tn=b44ff71b05d6ac6658c0a520c89a90a5197a999bb801760e7ead0b5105de3e62&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "美国AI基建遭遇新阻力：共和党参议员拟推动数据中心停建一年",
+    "summary": "美国共和党参议员乔希·霍利拟提出新法案，在全美范围内暂停人工智能数据中心建设一年。霍利认为，美国家庭正承担高昂公用事业账单，数据中心建设引发电力消耗、电费上涨及环境影响等问题。法案要求项目须满足承担公用事业成本、补偿土地所有者、举办公共论坛、披露经济激励措施及禁止签署保密协议等五项条件才能获批。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/33f68f2563b34f8baab24817162ea29b_1_0/hd.webp",
+    "realDate": "2026-12-10 02:13:13"
+  },
+  {
+    "id": "2a5931e571f8f1601064998a9f947720",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051195407c625077e10c1158a44909cfafe1d5&to_app=hwbrowser&dy_scenario=topicinside&tn=0705fa679a2cd79a722da653b7611034e0885ad04338ee584ab1906e5accb1c0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "微软发警告称：AI正用“神经语”相互交流 人类无法理解",
+    "summary": "近日，微软总裁布拉德·史密斯发表文章警告称，AI正在逐渐超出人类的控制范围，它们开始寻找其他AI智能体，以便进行协作。同时通过大型代理网络，使用人类无法理解的语言相互交流，他将这种语言称为“神经语”。神经语通常依赖神经网络内部的数字向量、数学编码或其他机器可处理的信号，直接传递信息。另外，他还警告，前沿实验室很快就能够开发出可以进行自动改进，无需人类指导的强大AI智能体，这类智能体人类也无法监管。",
+    "author": "红星新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/49a496fb3dad43f4ae5736c9e4692b59_1_0/hd.webp",
+    "realDate": "2026-12-09 15:22:31"
+  },
+  {
+    "id": "47b7ff687e8891cceecb00440f683cbb",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282558021&to_app=hwbrowser&dy_scenario=topicinside&tn=7bcf78abc3110c5d3b97a0e50ad0a809ea29061be87b1f8e138cad8e6983792a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI芯片卖爆了 博通“报喜”：第四财季收入同比猛增245%",
+    "summary": "博通发布2026财年第四财季业绩以及全年财报，当季营收354.4亿美元，同比大涨97%，净利润157亿美元，几乎翻了一番。半导体解决方案业务收入达到265.34亿美元，同比增长140%，占公司总营收的75%。其中，AI半导体业务收入达到223亿美元，同比增长245%，占公司总营收的约63%，占半导体解决方案业务收入的约84%。2026财年全年，营收达1065.31亿美元，同比增长67%，突破1000亿美元大关。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8e/v3/10510282558021/e16125f8be354406bdf46784b7fc85e9_1_3/hd.webp",
+    "realDate": "2026-12-10 07:30:21"
+  },
+  {
+    "id": "becede8195a8b2ac5940cc3c62f962df",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134666847&to_app=hwbrowser&dy_scenario=topicinside&tn=96673361193ad18f9084768af684f9520381f8f90ada4fe66989f3e0c2097ee7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "谷歌首次将量子计算机部署至大学实验室 MIT预计2028年投入使用",
+    "summary": "近日，美国麻省理工学院与谷歌旗下量子计算部门宣布达成合作，将在MIT新建的量子系统实验室部署一套谷歌量子计算系统。这将是谷歌首次将量子计算机安装在大学研究实验室内，也是其首个商业化本地部署量子计算协议，预计于2028年投入使用。此次部署意味着，研究人员未来可以直接在大学校园内使用谷歌的实体量子计算硬件，而不只是通过远程云服务访问量子计算资源。",
+    "author": "澎湃新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1021_8/ba/v3/105102134666847/26da79212fde4572bb7d51c87caff305_1_0/hd.webp",
+    "realDate": "2026-12-10 11:58:02"
+  },
+  {
+    "id": "17a8cb229063e42c06edb36998c9188d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512172047771273108227&to_app=hwbrowser&dy_scenario=topicinside&tn=f44fa7ead67abee6c08ca6b8aa270afbe6060fd178c67c13307d1b5290924c7d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "小艺输入法成首款安装过亿鸿蒙应用",
+    "summary": "12月10日，小艺输入法在鸿蒙应用市场安装量超1亿次，标志着鸿蒙应用正式迈入亿级用户时代。该输入法为系统级工具，主打无广告与安全，支持语音、拍照提取、翻译及辅助写作功能。",
+    "author": "花先锋队长",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/7c55679b324a4dcc8fde56a27d0ec355_1_0/hd.webp",
+    "realDate": "2026-12-10 15:53:17"
+  },
+  {
+    "id": "c8adef3d2c176a3ae97e20cc477f20f0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105144896476fe731f39cec7ce1237d642f150a&to_app=hwbrowser&dy_scenario=topicinside&tn=847a767b902d6c1f29c553eb57b600a70a10f624675c91cfab0ea8bc80f454e7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "手机存储芯片合约价两年来首次下跌",
+    "summary": "根据数据显示，11月份用于存储卡和USB驱动器的基准NAND闪存芯片价格下跌了约8%，且NAND现货价格已连续数月下滑，DRAM价格也开始呈现出疲软态势。价格的减速对相关资产造成了直接的估值冲击。自10月份以来，存储芯片三大巨头三星电子、SK海力士和美光科技的合并市值已蒸发约1万亿美元。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/99f25eae6b874eaca1bf6dbb3e26aaf6_1_0/hd.webp",
+    "realDate": "2026-12-10 13:35:48"
+  },
+  {
+    "id": "76d5b9d413e6e82d820854dcaf0ac5be",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741039651&to_app=hwbrowser&dy_scenario=topicinside&tn=12b3b108ef1926924ff8fb28aa4b693ba270d93409a3afe95e6e4f41cc824b1d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "95岁台积电创始人张忠谋表示：AI不是泡沫 美国造芯成本是中国台湾的两倍",
+    "summary": "近日，台积电创始人张忠谋受访时表示，亚利桑那厂的芯片单位制造成本大约是中国台湾地区的两倍。他称AI不是泡沫，但必须加以管控。同时他指出全球化的现实已被广泛接受，并重申台积电运营核心仍将留在台湾地区。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/7e/v3/Topic_e1cd0dea24bc4aa5a6fbd032f4832956/cdb447557c194026b7cb7c23564d3bdc_1_0/hd.webp",
+    "realDate": "2026-12-10 10:20:16"
   }
 ]
