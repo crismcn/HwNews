@@ -1,83 +1,110 @@
 [
   {
-    "id": "c32d483285c995f10612de468379e61e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282560595&to_app=hwbrowser&dy_scenario=topicinside&tn=8162596410827821e91898ba127c0a5c46abd06e0840ef8e81b4a84f11782107&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "多家大模型厂商和昇腾合作",
-    "summary": "消息显示，除了DeepSeek外，Kimi、MiniMax等多家大模型厂商在围绕算子、推理、训练适配及超节点等层面与昇腾开展类似合作。昇腾表示将加速原生创新，进一步提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方面持续构筑能力，支撑下一代10T级模型预训练。",
+    "id": "21a3d88170e966809bea8fac0faf6be7",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282562548&to_app=hwbrowser&dy_scenario=topicinside&tn=33042dcd588d47430d28bfe5a5442dd2f191787ab2b726af309eafd815412836&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "字节Seed3D 3.0上线：AI 3D生成再提速",
+    "summary": "据介绍，该模型支持最高4K几何与8K纹理分辨率，重点提升了生成过程的可控性。记者实测其“图生3D”等模式可将二维图片快速转为3D资产，但局部细节仍显粗糙。同期，VAST、腾讯混元等厂商也在拓扑结构等环节加快迭代。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/ba2c1e2f7c144e51a96c467aadb07d34_1_0/hd.webp",
-    "realDate": "2026-12-13 09:59:48"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/56f8156a7399477fa369b3f1ed1a402e_1_0/hd.webp",
+    "realDate": "2026-12-15 15:38:22"
   },
   {
-    "id": "736219963c3be8c85282f5d14d16524e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510413780235292736952&to_app=hwbrowser&dy_scenario=topicinside&tn=5e66daefe33076ee772abc281c074dd332da21925f7201d22a6ab074e16276d4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "三星电子会长李在镕长女入职谷歌",
-    "summary": "消息显示，三星电子会长李在镕长女李元珠已入职谷歌，上周在硅谷总部担任数据科学家。2004年出生的她今年从芝加哥大学数据科学专业毕业，曾在高通实习。谷歌是三星最大客户，采购其DRAM、HBM及OLED屏幕等产品。",
-    "author": "北青时事",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/238f2ac260dc4902b8583fe71e2d4e64_1_0/hd.webp",
-    "realDate": "2026-12-13 16:11:06"
+    "id": "ba44c5a78db9488abf010d82ae3d86df",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8ys3m9oD7A8&to_app=hwbrowser&dy_scenario=topicinside&tn=0af3591f927007a9e0e76c9870cf948bcd55b8daaaa0a8673509294cbe7b4efe&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Meta遭英美双重调查",
+    "summary": "12月15日，英国竞争与市场管理局向Meta下发临时指令，要求其在调查期间保留第三方AI智能体接入WhatsApp的权限，该案怀疑其偏袒自研产品Muse。同日，佛罗里达州对Meta发出传票，核查Muse是否违规读取用户短信。此前已有多州联合关注该AI收集信息、牵涉第三方隐私等风险，Meta称会配合调查。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/75/v3/1051054ucms_8ys3m9oD7A8/6810d8ee150f45b6985d44761428b8d1_1_7/hd.webp",
+    "realDate": "2026-12-15 10:31:02"
   },
   {
-    "id": "9b8c9172321086325e8facc08e1b6460",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510535b716324855b34edb1b54d7b7e7060cb&to_app=hwbrowser&dy_scenario=topicinside&tn=f1d5017e4befa2ab0ab7fceac9252f6fd27d170809a2d066b3dcf407595211db&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "GPT-6.3 Astra流量爆表！OpenAI紧急调算力",
-    "summary": "在GPT-6.3 Astra发布后，其用量激增导致默认档和快速档速度变慢。OpenAI紧急调配算力，期间API未受影响，约3小时38分钟后速度恢复。OpenAI称，Plus和Pro用户使用该模型的额度约为上一代的3倍，且发布日当天正值OpenAI成立11周年，额度额外重置一次。",
-    "author": "新智元",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/b8779beb61224724935f5c2f03c03d8c_1_0/hd.webp",
-    "realDate": "2026-12-13 14:41:19"
+    "id": "a4fcdd5690375274aff9b11f2ddfa746",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514487c8915f61af34ad6991beeb645d88554&to_app=hwbrowser&dy_scenario=topicinside&tn=e9a8b74d999ce38510735bff1c905040d094d3583f78f3a726a75120a67b1c76&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "红果上线“果条” 开始向短剧制作方卖流量",
+    "summary": "近日，红果短剧上线了类似“抖+”的站内付费推广工具“果条”。版权方等制作主体可通过付费投流为新剧或爆款剧集增加曝光。此举发生在红果逐步取消面向用户的现金激励之后。QuestMobile数据显示，其9月月活跃用户达4.3亿。新业务旨在向制作方售卖站内推广资源，增加平台收入。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ea9f654f8d174eda884af3be3b363dc8_1_0/hd.webp",
+    "realDate": "2026-12-15 15:10:29"
   },
   {
-    "id": "b4b413961d7dfab99b10b7217ab1b7b0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051053ddffe4104327313ca6a8a2e3447f3e1b&to_app=hwbrowser&dy_scenario=topicinside&tn=80f6adda87e0130e991c17e221e29b1db652e176ec9b066e5b9de2af004b64bf&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "比尔盖茨警告AI降低网络攻击门槛 呼吁设监管机构",
-    "summary": "比尔·盖茨近日警告，AI技术进步正降低网络攻击门槛，预计明年网络攻击活动将明显增加，每周都可能出现安全事件。他已向美国政府提示风险，并呼吁设立专门AI监管机构审查前沿大模型，同时要求模型内置无法移除的安全防护与追踪机制。",
-    "author": "新浪科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/c341fe737c924566b0506b3741721837_1_0/hd.webp",
-    "realDate": "2026-12-13 15:16:19"
+    "id": "ad3ee46dad92e3490254c6d9b15bc17b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448ecbc11fb1ef419b3341d12c474cd68b3&to_app=hwbrowser&dy_scenario=topicinside&tn=086c7b6dbafbd97a9392261fb66dcfbb56e33c30e715390938ee297503dee419&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "MiniMax推出M4高速版：输出速度达原版2至3倍",
+    "summary": "据介绍，该模型输出速度达每秒超200个Token。该版本在保持与原版相同智能水平下，速度提升2至3倍，但API输入、输出及缓存读取价格均为标准版两倍，且目前仅支持按量付费。此举满足了AI编程等应用对实时交互效率的需求。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/36c1de19ca1f454cbb536d89a21d7403_1_0/hd.webp",
+    "realDate": "2026-12-15 07:03:11"
   },
   {
-    "id": "f32a83120356694d48365bc51cd690e8",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511431cf06f8b3a9b2f52923bfd5b51eeaef8&to_app=hwbrowser&dy_scenario=topicinside&tn=89b5d4f2fb0562e91dcb79066a8b134ccb18db0717f8f5503cc83809f79943ae&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI推迟公布首款消费级硬件设备 亮相时间延至2027年",
-    "summary": "消息称，该产品正与苹果前首席设计官乔尼·艾夫合作开发，原计划于2026年首次展示，可能是一款无屏幕的便携式智能音箱，旨在作为家庭场景中的人性化AI伴侣，目前仍处开发阶段。",
-    "author": "手机中国",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/94e8d76be40b4274b7801f86c48b9136_1_0/hd.webp",
-    "realDate": "2026-12-13 12:50:00"
+    "id": "d6149a1c59e30a6a5c7f6fa2efb26481",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448de8e3f087f0314b1f672110808ddff0f&to_app=hwbrowser&dy_scenario=topicinside&tn=a2bc267ee2a04a48ce8da691110542f06bffce0e4a5808af2462951e2a98f660&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "谷歌发布新一代音乐生成模型Lyria 4 打造音乐界的“Nano Banana”",
+    "summary": "该模型支持文本和音频输入，最长音乐生成时长由此前的3分钟提升至5分钟，支持分轨编辑、局部修改、曲风转换及多语言歌词翻译，用户无需重新生成整首歌曲即可完成针对性调整。此次发布距离上一代模型Lyria 3.5问世不足五个月。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/8e0a64767ca04a07a962dee93b61b0c7_1_0/hd.webp",
+    "realDate": "2026-12-16 05:09:56"
   },
   {
-    "id": "cefabf71378c063ce5055ce8ed96f15f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741041153&to_app=hwbrowser&dy_scenario=topicinside&tn=13eeea0af14350f68eeca78906ae85aa6db585c81f6833104a3be44f1f37c32c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "微软承认12月Win11更新存在任务管理器显示问题",
-    "summary": "微软发文承认，部分Windows 11用户安装2026年11月非安全预览版更新及更高版本累积更新后，任务管理器中CPU频率可能显示不正确。微软表示该问题不会影响实际性能，正计划在未来的更新中解决。",
+    "id": "1bfeadcd21460e6891bfee913592e2b0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741041956&to_app=hwbrowser&dy_scenario=topicinside&tn=c5b4ff5fe61a5230da8f3ef7d5206d6f05e5ae01d8ad52e24c157a6fdde6f58a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "欧盟拟立法禁止AI解雇员工 要求重大雇佣决策必须由人类做出",
+    "summary": "据报道，欧盟提交的《高质量就业法案》草案，明确禁止企业使用算法解雇员工。该草案要求，解雇或晋升等重大雇佣决策必须由人类做出。此前，Meta被指控其AI辅助工具在裁员中歧视残障员工，Uber及Ola也因完全自动化关闭司机账户而被荷兰法院裁定违规。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/c69e0da461b54928b3d0ff6a84b49d0a_1_0/hd.webp",
-    "realDate": "2026-12-13 13:46:27"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ed56180517d34a029e09a780e77c3cd9_1_0/hd.webp",
+    "realDate": "2026-12-15 11:36:37"
   },
   {
-    "id": "c9860fc4289deae6fbecfc73c0250a87",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104af1deddef89107a6c6c69e0355a00b7d&to_app=hwbrowser&dy_scenario=topicinside&tn=2def0a9b9f2726caa695da372365a4426ff82b480edf4db2860bdcd61e7986b4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "出货量近乎腰斩！日本相机在中国卖不动了",
-    "summary": "日本相机影像器材工业协会数据显示，2026年10月，全球数码相机出货量同比下降23%，其中中国市场出货量13.81万台，同比暴跌49%。此次统计涉及佳能、索尼、尼康、富士胶片等9家企业，产品涵盖固定镜头相机和可换镜头相机。分析称，中国市场降幅较大，与产品结构和去年同期较高的出货基数有关。",
+    "id": "96b635dd773368fef3b6708b335ec3af",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514481962fe2104fe8a4566ca121532763025&to_app=hwbrowser&dy_scenario=topicinside&tn=7bc4386f3a4d143a433427b6b8e9ff2fa343f7699d7ce142d16721202fac20fc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "德银表示 AI瓶颈或从芯片转向数据中心 2029年起美国容量或跟不上芯片存量",
+    "summary": "德银报告显示，自2029年起，美国数据中心建设或无法跟上AI芯片存量增长，容量缺口到2033年上限可达40吉瓦。该行指出，因数据中心5至8年的建设周期及电力约束，AI瓶颈正从芯片转向基础设施，这解释了部分芯片股远期市盈率偏低的现象。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/52876203563d46e48a5b1c287a6e0008_1_0/hd.webp",
+    "realDate": "2026-12-15 11:51:46"
+  },
+  {
+    "id": "397e36515ac769eddb7b2dea3f4d02b2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134700648&to_app=hwbrowser&dy_scenario=topicinside&tn=848359f1f79eab8c60e5f164c8a3b2aa8b3d09a00ccc1938a2d9088b4078c677&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "甲骨文上财季营收增长38%：云业务大增80%",
+    "summary": "截至2027财年第二财季，甲骨文营收220.89亿美元，同比增38%，其中云业务收入达143亿美元，增幅80%。净利润同比下降19%，自由现金流为负244亿美元。公司预计第三财季云业务收入同比增75%至81%。近年来，甲骨文一度展现出惊人的增长速度。不过，大规模的基础设施建设消耗了甲骨文的现金储备，公司不得不通过举债为扩张融资。目前，甲骨文债务规模已接近1350亿美元。",
+    "author": "澎湃新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/55c6fd8997394add8f6421e3c9b5d801_1_0/hd.webp",
+    "realDate": "2026-12-15 10:08:01"
+  },
+  {
+    "id": "5b32544e2fcbcb6311fc737fbc439b68",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741042095&to_app=hwbrowser&dy_scenario=topicinside&tn=2011e8141968250f05db4f7744f31b6bf7899b6dceba4d7ae483d87cc931b3be&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Q4营收承压 OpenAI借力中国广告商提振收入、冲刺明年IPO",
+    "summary": "据报道，OpenAI已同蓝色光标旗下BlueMedia、飞书深诺、钛动科技三家中国公司合作，由后者代理在海外市场投放ChatGPT广告。其第四季度营收低于内部目标，正将广告业务视为明年IPO前的重要增长点。ChatGPT Ads推出不到200天年化收入运行率已达10亿美元。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/abbe11d6a8ec4f5d8d08f04df36d5c29_1_0/hd.webp",
+    "realDate": "2026-12-15 15:07:01"
+  },
+  {
+    "id": "f202cdd675e482ce5afbd96538005c89",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511041801b4b58431bbf1516ca61df1265cb8&to_app=hwbrowser&dy_scenario=topicinside&tn=be82f394c0f92a1bfae8e6b9357e418e6b94ef8d4da6075d5bd45e96cae7bf07&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克又要挑战新纪录！SpaceX星舰将首次尝试助推器与飞船双回收",
+    "summary": "SpaceX计划最早于12月20日进行星舰第16次试飞，将首次尝试在同一次任务中同时回收超重型助推器和星舰飞船。此前，该公司已三次成功捕获助推器，并在11月13日第15次试飞中首次捕获飞船。此次试飞还拟向低地球轨道部署24颗星链V3卫星，其中3颗将搭载摄像头检查隔热罩。",
     "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/c103c9264b83402f8da577fd0befb3a3_1_0/hd.webp",
-    "realDate": "2026-12-13 20:34:30"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ba98e94f900949a79e384d58b1b34141_1_0/hd.webp",
+    "realDate": "2026-12-15 10:06:47"
   },
   {
-    "id": "9002bb9898d91142a4802cb1bc218dd1",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282560588&to_app=hwbrowser&dy_scenario=topicinside&tn=fb108ab46fc686f0dbb0ee5ad22ef546884b0406f22f93376e300ec008f84fe0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相",
-    "summary": "美国消费技术协会发布CES 2027规划，展会将于明年1月6日至9日在拉斯维加斯举办，物理AI和人形机器人落地应用成为核心主线，机器人展区规模显著扩容；展览面积扩大至26.7万平方米，预计吸引至少4100家企业参展。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/9d/v3/10510282560588/058e85ffd14043ea8db2fb8ef579e646_1_1/hd.webp",
-    "realDate": "2026-12-13 09:08:05"
+    "id": "8296fb524715429b4598cddb04ec57ea",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051001bc815a617135d5ea3f2598f4ab1a6e56&to_app=hwbrowser&dy_scenario=topicinside&tn=fcc811945f544c699b3e483792fb9a8b29f2272708d92cc3d9c123353c6e7268&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "中科曙光发布新一代超节点 国产高端算力再突破",
+    "summary": "12月15日，中科曙光发布搭载新一代国产高端GPU的scaleX系列超节点，并展示新一代训推一体十万卡超集群设计方案。全系列基于开放计算架构，支持训推一体化与灵活部署，旗舰机型实现单柜192卡一级全互连，结合高速网络可实现十万卡级集群扩展，进一步拓宽国产高端算力的应用场景与规模边界。",
+    "author": "环球网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/1456691a3e4a40ba92ed91152e5ccd0c_1_0/hd.webp",
+    "realDate": "2026-12-15 22:52:22"
   },
   {
-    "id": "04ea39077dc22d5239f185fb3cb2cb04",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051169412370f3bd3f510da96fb3c6bd6257c1&to_app=hwbrowser&dy_scenario=topicinside&tn=6e683ed5bba05c2d9add57bc4d087182117144712236b8444b918f12ae9f3dcb&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "三星HBM份额飙涨 与SK海力士差距缩至9个百分点",
-    "summary": "消息显示，今年第三季度SK海力士在全球HBM市场销售额占比44%，排名第一，但同比下滑12个百分点；三星电子市场份额则从23%飙升至35%，两家公司差距从去年同期的33个百分点缩小至9个百分点。",
-    "author": "中新经纬",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/84/v3/Topic_b50bb45fa4744b6bbafa76bd74d8a9fd/7bc25e1a9a374800b9699386e88b5768_1_0/hd.webp",
-    "realDate": "2026-12-13 17:43:51"
+    "id": "f1a6eebdff87d189711d7a24242fa822",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510231e93361bff299be416d67f29da97fc46&to_app=hwbrowser&dy_scenario=topicinside&tn=f7f42821177e63eb83f0a71b884cf9edad02eb4062dee7630cbef57c47522224&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "7742.5米！我国“海牛Ⅲ号”刷新世界纪录",
+    "summary": "近日，由湖南科技大学万步炎教授团队研发的“海牛Ⅲ号”钻机系统，在太平洋海底完成4个试验孔地质钻探，将深海钻探最大作业水深推进至7742.5米，超越日本“地球号”此前保持的7608米纪录，并首次在7733米洋底钻获洋壳硬岩样品。该装备适用水深0至11000米，重5.975吨。",
+    "author": "观察者网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/168ece784be74709972b3937396138b9_1_0/hd.webp",
+    "realDate": "2026-12-15 15:21:05"
   }
 ]
