@@ -1,110 +1,92 @@
 [
   {
-    "id": "a37632d5bda551eeb206a510d2176136",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023814bc8e872d62c53d1f83b517ef525a3&to_app=hwbrowser&dy_scenario=topicinside&tn=dd7b01788d4d5ed39100eaa9493d6ba0759236aa080f40e408252058740ad957&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "三国拟在迈阿密联手应对特朗普",
-    "summary": "知情人士称，巴西、加拿大与墨西哥计划于迈阿密G20峰会期间举行三边会晤，由总统卢拉、总理卡尼和总统辛鲍姆共同宣布建立合作机制，每年就贸易与安全议题协商。此举旨在应对特朗普政府重返白宫后的关税压力及安全困境，三国均未被纳入美国主导的“美洲之盾”联盟，且目前与美国贸易谈判均陷入停滞。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/6582889d64e7414a848ed3210e554d51_1_0/hd.webp",
-    "realDate": "2026-12-15 23:16:21"
-  },
-  {
-    "id": "7e541dcae51c6f38840cabc9afa5ffca",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615451218&to_app=hwbrowser&dy_scenario=topicinside&tn=2678580817e3d27dd07753ae298152ffc1b14d2296f7e273dc8791d8b6c4f4f5&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "俄乌启动冲突以来最大规模战俘交换",
-    "summary": "当地时间12月15日，首批500名俄军与500名乌军在白乌边境“新古塔”检查站完成交换，阿联酋与美国参与斡旋。俄人权专员兰特拉托娃透露，行动将持续至16日，最终获释人数待公布。双方还讨论了失踪军人名单及联合探视安排，新年期间将向所有被俘人员发放包裹。",
-    "author": "界面新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/fb8937ce39e14265999b3eff28172886_1_0/hd.webp",
-    "realDate": "2026-12-15 22:28:31"
-  },
-  {
-    "id": "e602094022f564b584fb6320d7894783",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051053d910bcd8588a300199dfaa22d84a807f&to_app=hwbrowser&dy_scenario=topicinside&tn=283ec6dd934762bb0b1273f1d2647a363b3f97d9af4aaba754c349129271a312&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "美方称印度将购买5000亿美元商品 印方澄清仅为意向",
-    "summary": "当地时间12月14日，美印签署贸易协议，美方降低对印度商品关税，印度则计划采购5000亿美元美国商品。印商工部长戈亚尔次日澄清，该采购仅为意向，不具法律约束力，实际采购取决于商业条款。美贸易代表格里尔称印度承诺五年内购买等值美能源、飞机等产品，双方说法存在差异。",
-    "author": "中国侨网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/41d21a05f46d43d78c6cbbb1e8bd4d1c_1_0/hd.webp",
-    "realDate": "2026-12-15 22:05:37"
-  },
-  {
-    "id": "013f97ddfe54db86bb7a2adc25cfabae",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510349a993f7ccb87486a0ff9307e6310ec11&to_app=hwbrowser&dy_scenario=topicinside&tn=cad93db89f938093f3d83fcaabe1cb84afc6556aed554db73349aa4f21723722&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "普京称愿与乌克兰、美国和欧洲对话",
-    "summary": "当地时间12月14日，俄总统普京在G20视频讲话中表示，俄已准备好与乌克兰、美国和欧洲开展对话，强调除对话外别无选择。他提及按购买力平价计算，俄罗斯GDP稳居世界第四，经济韧性是主权基础，并指出乌现任领导层需确认自身及宪法法院的合法性后才能缔结和平条约。",
+    "id": "12d3600a263f0b5226098306ec952437",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034ed8d430ecdf87b5f450b698001ee30b5&to_app=hwbrowser&dy_scenario=topicinside&tn=50229b6d9673115caed8d684cc860531bca8d209e15453041a08058cb5329634&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "菲律宾全国进入高度戒备状态",
+    "summary": "为确保参议院12月17日对副总统莎拉·杜特尔特弹劾案裁决期间的安全，因预计其支持者可能引发暴乱，菲律宾警方已在全国进入高度戒备状态。该弹劾案源于众议院5月以“持有来源不明资产”为由通过起诉，参议院7月启动审理，莎拉否认指控并称是政治迫害。",
     "author": "参考消息网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/79fd396e80fc4d46aa80ee1f9459cf91_1_0/hd.webp",
-    "realDate": "2026-12-15 20:33:26"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/83/v3/1051034ed8d430ecdf87b5f450b698001ee30b5/6149c25991ca428ba2e96e918b9abe94_1_5/hd.webp",
+    "realDate": "2026-12-16 15:52:59"
   },
   {
-    "id": "d8bc824640521ee83811949166e7819a",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026121575000228&to_app=hwbrowser&dy_scenario=topicinside&tn=bb9c3798ed93136803aeb5d3cea46e4f25ba94a17124247238ec74a9d517a769&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "古巴强烈反对哥伦比亚宣布与古断交",
-    "summary": "当地时间12月15日，古巴外交部发表声明，谴责哥伦比亚政府14日宣布与古断交的决定“毫无根据”，称此举是哥伦比亚全面追随美国战略、将国家主权置于外国强权利益之下。古巴国家主席迪亚斯-卡内尔在社交媒体上表示，该决定屈从于美国孤立古巴的政策。两国1902年建交，1961年、1981年两度断交，1993年恢复全面外交关系。",
-    "author": "新华社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/53d14dc04e8f495c81fc8709438f1fc9_1_0/hd.webp",
-    "realDate": "2026-12-16 03:43:22"
-  },
-  {
-    "id": "5c8468a6d20dbbac0d08c6b3de35eb3e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510486402c12dcccb404e4226bb646959bded&to_app=hwbrowser&dy_scenario=topicinside&tn=69478c8f0467ca9de244e2293f60d542d01647a4a02808a9cb7496dbb19801d1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "荷兰首相在G20峰会直言：国际贸易并非零和博弈",
-    "summary": "当地时间12月14日，荷兰首相耶滕在G20峰会上直言国际贸易非零和博弈，并以此敦促美方删除芯片出口管制法案相关条款。耶滕还指出，荷兰正投资核能与海上风电推进能源转型，以降低长期能源成本并保持产业竞争力。",
-    "author": "北京日报客户端",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1048_8/6d/v3/10510486402c12dcccb404e4226bb646959bded/0311e4c6f8f04150b2e02d6104a5fe17_1_0/hd.webp",
-    "realDate": "2026-12-15 20:50:09"
-  },
-  {
-    "id": "0211ab528f6f0350b6ea613c8517dac7",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102322accd43df15efed41f19d316b20f36a&to_app=hwbrowser&dy_scenario=topicinside&tn=202188eb9fdde5934a26670ded27f8039547fafb5832521a834c48087457a145&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "巴基斯坦防长回应是否引进歼-35",
-    "summary": "近日，巴基斯坦国防部长阿西夫在电视节目中明确表示，该国必将引进中国歼-35隐身战斗机。他提及去年5月印巴军事冲突中巴方老式战机的表现，称新战机加入后将使印度“一片哀号”。近期珠海航展上巴空军参谋长与歼-35同框的照片引发印方担忧，印度媒体指出印度尚无第五代隐身战机，若巴基斯坦率先装备，将改变印巴空中力量对比。歼-35是中国自主研发的中型隐身战斗机。",
+    "id": "519321b2c2ef0037e3fd9dd71c09b45e",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023fa302f51fed955b210eb965fb34d1ded&to_app=hwbrowser&dy_scenario=topicinside&tn=33d7e20df817658fee0298d7570acd258216fe0df061672e891cdf6d7cafef3e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "巴西拒绝联署G20宣言 中方回应",
+    "summary": "12月16日，外交部记者会上，针对巴西因气候等议题未体现及南非未被邀请而拒绝联署G20宣言一事，发言人郭嘉昆回应称，G20是国际经济合作主要平台，中方愿与各方共同促进经济增长与全球治理。巴西外交部声明指峰会宣言未涉及气候变化、能源转型等议题，并重申反对贸易制裁。",
     "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/7dd431ec5d774bf5810b9ee53cf101bc_1_0/hd.webp",
-    "realDate": "2026-12-15 17:28:32"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/044143da37fa40b59bdd82aa03b7e7c1_1_0/hd.webp",
+    "realDate": "2026-12-16 22:48:03"
   },
   {
-    "id": "e4ae09ba9cee072c5285719e6a01d8a1",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026121570003835&to_app=hwbrowser&dy_scenario=topicinside&tn=daf7a42363fdd6710f48f178fae9ef5d0088da6690d1f04870d4de1996e186ac&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "北约四国斥资24亿欧元采购“爱国者”拦截弹",
-    "summary": "当地时间12月15日，德国、荷兰、西班牙与瑞典通过北约支持和采购局签订合同，以24.2亿欧元采购“爱国者”防空系统拦截弹，该批拦截弹将在德国巴伐利亚州生产。德国联邦议院预算委员会已批准采购400枚GEM-T型拦截弹。乌克兰因欧洲库存紧张面临拦截弹短缺，预计2027至2028年接收600枚在德国生产的产品以缓解情况。",
-    "author": "新华社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/b622612f91df49599541b6c8d3422ead_1_0/hd.webp",
-    "realDate": "2026-12-15 20:56:33"
+    "id": "b74bde03e5e0e1d8789b843622e3046c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100156652501a1d4bd3183d61858caf35522&to_app=hwbrowser&dy_scenario=topicinside&tn=3052043b6c1a7251ba469658281711a0aef93f3408068e3fcb7753663eebe184&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "普京公开了一个“大秘密”",
+    "summary": "近日，普京在克里姆林宫为运动员颁奖时首次透露，他曾参与创作俄罗斯国歌《俄罗斯，我们神圣的祖国》歌词，并亲笔写下“过去，现在，未来都一样”。该句歌词出自诗人谢尔盖·米哈尔科夫原作，经导演尼基塔·米哈尔科夫转交讨论后最终确定。",
+    "author": "环球网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/beb15a75cc7444cbae7f0a26773f66c1_1_0/hd.webp",
+    "realDate": "2026-12-16 18:22:36"
   },
   {
-    "id": "ab30ae9dae2beb27b173d6e2acadcc7e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510235754c3a793f25ecf6cff588a6bd11729&to_app=hwbrowser&dy_scenario=topicinside&tn=0e951cd35839f57e83c21cd924392d1d409c72f3510349c7080add69249526c7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "塞尔维亚军工厂厂长否认曾向俄乌出售炸药",
-    "summary": "塞尔维亚“第一火花”军工厂12月12日发生爆炸，造成14人死亡、超1700人受伤。当地时间12月15日，该厂厂长比奥查宁称，炸药已安全装入集装箱，除非雷击或蓄意破坏否则不可能爆炸。他还强调工厂未向俄乌出售炸药，并拒绝了一名与乌克兰签有合同的国外客户订单。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/91196c60cd8e4f03bcb84d36624a8278_1_0/hd.webp",
-    "realDate": "2026-12-15 20:17:16"
+    "id": "f54c33e6e61be62a5f4c9b3377ed0d4c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034358346061f54ea58216a3bc7cf6ecfc6&to_app=hwbrowser&dy_scenario=topicinside&tn=096afa06549c073535031b1948d1d467254473be55e201b358ff9878ff4bc580&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "泽连斯基称“愿为结束俄乌冲突辞职且不再参选” 特朗普回应",
+    "summary": "近日，乌总统泽连斯基称愿通过辞职并不再参选以结束俄乌冲突，但强调需美国提供安全保障。他还证实，美国总统特朗普曾建议其赴莫斯科与普京谈判。针对该言论，特朗普回应称，泽连斯基若真如此想就应下台。",
+    "author": "参考消息网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/9c2585493d8b49e0a70d60ca6c863370_1_0/hd.webp",
+    "realDate": "2026-12-16 15:53:28"
   },
   {
-    "id": "d13b55173e9bfee603120d03bfdc0549",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023a025cbe99b024ece053ef9e10f49328c&to_app=hwbrowser&dy_scenario=topicinside&tn=e0cda9d178b2c7343a94a616943d86828162852029d7c09e19893a86cc75d272&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "实施超50年的超音速民航禁令 美国已立法解除",
-    "summary": "当地时间12月14日，美国众议院通过《超音速航空现代化法案》，拟解除施行逾50年、禁止民用飞机在陆地上空超音速飞行的禁令，前提是音爆对地面影响不超标。法案要求联邦航空管理局两年内制定规则。支持者称，此举有望使纽约至伦敦航班耗时从7小时缩至4小时。环保人士批评超音速飞机油耗更大。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/4ee6f5d7f24a442ab9d9daa1d6aba58a_1_0/hd.webp",
-    "realDate": "2026-12-15 17:38:41"
+    "id": "3405788d8682a95b7bf57cd07085e944",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034da2f9e113ea8d844c9871d5c63a7b483&to_app=hwbrowser&dy_scenario=topicinside&tn=73946d8f04f10717f86d255917289fd64776297ed0a2f9399210e7cd8c3ba4ac&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "欧洲多国情报机构被曝助乌破坏俄军用基建",
+    "summary": "近日，荷兰媒体披露，代号“乐高乐园”的情报协作网络正协助乌克兰破坏俄军用基础设施，该网络源头可追溯至2024年英国牵头启动的“北海六国”防务合作。荷兰军事情报与安全局、国防部网络司令部黑客参与其中，通过传递情报及网络行动支援基辅。报道称，德国联邦情报局计划明年1月起获更多海外行动权限并成立对乌协作小组。",
+    "author": "参考消息网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/5d88e43ff69f4b64ba3d64cfe02fa700_1_0/hd.webp",
+    "realDate": "2026-12-16 18:53:01"
   },
   {
-    "id": "56cc7f435bbfe632956f3638d1211f12",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105124717712743952687781654&to_app=hwbrowser&dy_scenario=topicinside&tn=1d2a5d1d6b490a2dbce32f7196a35a5fa9e9bf5ee8411c18a61c00a035cc34d2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "意大利威尼斯提高游客住宿税 最高涨至每晚9.5欧元",
-    "summary": "当地时间12月15日，意大利威尼斯市议会批准修改住宿税征收规定，将高端住宿设施的住宿税上限由每人每晚5欧元提高至9.5欧元，涨幅达90%。根据新规，威尼斯将根据住宿设施的类型和等级实行差别化收费，并对部分岛屿及陆地区域的季节性住宿设施适当减税。",
+    "id": "3870860bc2e8529a33f3b1f86fa7a249",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512473993592500528479559&to_app=hwbrowser&dy_scenario=topicinside&tn=84a0877fa6ce6bda65f5a50221f229cc0736e813750e1fd9561f3eb2a66e03b7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "乌克兰接收的大部分F-16战机无法执飞",
+    "summary": "由荷兰和丹麦提供的40多架F-16战机的可用率极低。乌总统泽连斯基上月称，因机型老旧，战机常处维护状态。当前可执飞机型不足10架；战机使用强度超预期，加之维修能力与零部件短缺，约20架滞留比利时维修。乌空军未公开具体数据，但已导致乌方不满。",
     "author": "央视新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/0b0a2bc761b94746a52ac6edd75dbdf7_1_0/hd.webp",
-    "realDate": "2026-12-16 03:17:57"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/2138144d80aa42d0add5245ab70c1be3_1_0/hd.webp",
+    "realDate": "2026-12-16 14:10:59"
   },
   {
-    "id": "32f2bdf0e8eac0aed47ae4630da12593",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023e10d8df676d38b6bfd4d66ccfd25286d&to_app=hwbrowser&dy_scenario=topicinside&tn=b702843c75bb88eeb436707c8a5412601dbffb2b5edb3052e6812eab7c9b4b94&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "纽约现持枪劫案 华裔男子拔枪反击致劫匪一死一伤",
-    "summary": "当地时间12月14日，美国纽约皇后区法拉盛傍晚发生持枪抢劫案。一名持有合法持枪证的华裔男子，在艾弗里大道停车场附近遭三名疑似非裔和西裔男子持枪威胁后开枪还击，现场传出六至七声枪响。警方确认，受害者击中一名劫匪胸部致其死亡，并击中另一名劫匪左腿，该伤者预计可康复。第三名嫌疑人逃离现场，警方称调查仍在进行中。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8d/v3/Topic_16b8ab9c2f2740b69e47f72a89982b3b/a6915fb564d145d08c18a30b0297d4ca_1_0/hd.webp",
-    "realDate": "2026-12-15 20:34:35"
+    "id": "7ac0755a7f570b5b2e788392beac6f9c",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026121670004012&to_app=hwbrowser&dy_scenario=topicinside&tn=209553a2929a5c35ea8228924ad880bf6985cd6eff3a545e27767bfc7080a924&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "胡塞武装称沙特空袭也门中部致至少13人死亡",
+    "summary": "当地时间12月16日，胡塞武装卫生部门称，沙特空袭也门伊卜省拜特海达里地区一处贝都因部落帐篷区及穆哈的科威特卫生中心，造成至少13人死亡，含8名儿童；另有14人受伤。一名也门军方消息人士透露，空袭还波及伊卜省数处流离失所家庭。",
+    "author": "新华社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/15ddfe8ec9db4365b6d5b4c0f2a36df1_1_0/hd.webp",
+    "realDate": "2026-12-16 20:50:02"
+  },
+  {
+    "id": "3c2926cf2c64b3c88a18b3092d85e72f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034b1a2db3c71269a1a6b9cccac80bd3d9a&to_app=hwbrowser&dy_scenario=topicinside&tn=187ddd20feb00da0acb76e6d221f10b50a43573d398f7a1877402ffbd96f843d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "俄空袭手段升级令乌“难以招架”",
+    "summary": "俄罗斯下半年对乌克兰的空袭强度与手段显著升级，根据联合国乌克兰人权监测团12月9日的报告，过去半年平民死亡人数同比增加约76%。俄军弹道导弹月产量现已翻倍，“伊斯坎德尔”-M导弹月产超60枚。乌克兰拦截弹道导弹的“爱国者”PAC-3型库存告急，应对低成本喷气式远程攻击无人机（如“天竺葵”系列）也面临困难。",
+    "author": "参考消息网",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/45/v3/1051034b1a2db3c71269a1a6b9cccac80bd3d9a/564ad7c058a244ef999dbe963709d7ca_1_2/hd.webp",
+    "realDate": "2026-12-16 15:54:42"
+  },
+  {
+    "id": "9a4df15d3263df6c5ea3b7929acad770",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026121670002220&to_app=hwbrowser&dy_scenario=topicinside&tn=70ca9799ec99075b94de3545a63e82cf3855e3a8bf733755965f31b7f63ae913&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "泰国为诗丽吉王太后举行葬礼",
+    "summary": "当地时间12月16日，泰国为诗丽吉王太后举行葬礼，泰国王室成员及多国政要出席。官方公告显示，葬礼仪式将持续至19日。当天在曼谷，仪仗队护送其灵柩，国王玛哈·哇集拉隆功等王室成员同行护送。",
+    "author": "新华社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/32ec9c1b8cf9453b8021a144a97a34b8_1_0/hd.webp",
+    "realDate": "2026-12-16 16:06:52"
+  },
+  {
+    "id": "5f73e5bd80d0aad3aeeb8c452eab5069",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026121670003404&to_app=hwbrowser&dy_scenario=topicinside&tn=29bfc69fda5874730780537b48c5b12e4df30898170a310f63528acba3d9fbac&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "日本自卫队霸凌致命事件发酵 在野党欲追责防卫相",
+    "summary": "今年9月，一名25岁陆上自卫队三等陆尉在青森县驻屯地遭多人施暴数日后死亡。事件于本月8日曝光，防卫相小泉进次郎起初拒绝回应，后承认在受害者死亡次日即获报告，但此前被误导为“格斗比赛死亡”。在野党计划追究其责任，17日国会将就此质询。",
+    "author": "新华社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/50/v3/Topic_3e60e54d9b7f45d086d250ca3d5e547a/87425360bf86446f93b93eed10788459_1_0/hd.webp",
+    "realDate": "2026-12-16 20:18:25"
   }
 ]

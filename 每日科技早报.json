@@ -1,110 +1,92 @@
 [
   {
-    "id": "21a3d88170e966809bea8fac0faf6be7",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282562548&to_app=hwbrowser&dy_scenario=topicinside&tn=33042dcd588d47430d28bfe5a5442dd2f191787ab2b726af309eafd815412836&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "字节Seed3D 3.0上线：AI 3D生成再提速",
-    "summary": "据介绍，该模型支持最高4K几何与8K纹理分辨率，重点提升了生成过程的可控性。记者实测其“图生3D”等模式可将二维图片快速转为3D资产，但局部细节仍显粗糙。同期，VAST、腾讯混元等厂商也在拓扑结构等环节加快迭代。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/56f8156a7399477fa369b3f1ed1a402e_1_0/hd.webp",
-    "realDate": "2026-12-15 15:38:22"
+    "id": "db30cc9578fab9e1654eef36060184d5",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774680376&to_app=hwbrowser&dy_scenario=topicinside&tn=4c508126acd685c619dc5402d46d3b5b598070a41080ee29a7bf5bca0f352637&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "英伟达惊天大盗案芯片被追回",
+    "summary": "美国加州警方在安大略市和帕姆代尔两地追回两辆被盗半挂卡车，查获英伟达芯片，总零售价值超2亿美元。这一调查于今年12月9日在安大略市启动，当时该市警方接到一辆卡车被盗的报案。随后，警方又锁定了第二辆涉案车辆，并在洛杉矶县北部的帕姆代尔将其查获。此前8月29日，英伟达一批价值1140万美元的AI芯片在运输途中失联。",
+    "author": "每日经济新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/ca1c848b30ab4a11ae051e237c508bd2_1_0/hd.webp",
+    "realDate": "2026-12-17 00:28:40"
   },
   {
-    "id": "ba44c5a78db9488abf010d82ae3d86df",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8ys3m9oD7A8&to_app=hwbrowser&dy_scenario=topicinside&tn=0af3591f927007a9e0e76c9870cf948bcd55b8daaaa0a8673509294cbe7b4efe&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Meta遭英美双重调查",
-    "summary": "12月15日，英国竞争与市场管理局向Meta下发临时指令，要求其在调查期间保留第三方AI智能体接入WhatsApp的权限，该案怀疑其偏袒自研产品Muse。同日，佛罗里达州对Meta发出传票，核查Muse是否违规读取用户短信。此前已有多州联合关注该AI收集信息、牵涉第三方隐私等风险，Meta称会配合调查。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/75/v3/1051054ucms_8ys3m9oD7A8/6810d8ee150f45b6985d44761428b8d1_1_7/hd.webp",
-    "realDate": "2026-12-15 10:31:02"
+    "id": "8d243cf02a777c1d5efacff53ed686f3",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051165398ce9f7475ff3f5512a17a88776c55d&to_app=hwbrowser&dy_scenario=topicinside&tn=5c5375532437bcc218caa51f364d178884b2e938fa7edf05f8e06bf63e28df8e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "百度回应文心智能体平台将停运",
+    "summary": "12月16日，对于文心智能体平台将停运这一消息，百度方面表示，百度将对文心智能体平台进行业务整合与发展策略升级，将智能体能力与数字人业务深度融合。此次整合标志着百度智能体业务不再局限于单一形态，而是向全场景、多模态方向演进，后续相关产品能力已整合至“百度一镜”，为用户提供全新体验。",
+    "author": "新京报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/d08dff619519410e90e69a1e0736f029_1_0/hd.webp",
+    "realDate": "2026-12-16 18:47:30"
   },
   {
-    "id": "a4fcdd5690375274aff9b11f2ddfa746",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514487c8915f61af34ad6991beeb645d88554&to_app=hwbrowser&dy_scenario=topicinside&tn=e9a8b74d999ce38510735bff1c905040d094d3583f78f3a726a75120a67b1c76&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "红果上线“果条” 开始向短剧制作方卖流量",
-    "summary": "近日，红果短剧上线了类似“抖+”的站内付费推广工具“果条”。版权方等制作主体可通过付费投流为新剧或爆款剧集增加曝光。此举发生在红果逐步取消面向用户的现金激励之后。QuestMobile数据显示，其9月月活跃用户达4.3亿。新业务旨在向制作方售卖站内推广资源，增加平台收入。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ea9f654f8d174eda884af3be3b363dc8_1_0/hd.webp",
-    "realDate": "2026-12-15 15:10:29"
+    "id": "100c4fd393ae0a8e4ba93b836a820802",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LE9CVIL00511ABV6&to_app=hwbrowser&dy_scenario=topicinside&tn=35a8c746715b306bcfd044320c9f02f20319b5fd4938a3711ece87eaf6ef7672&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "MiniMax M4成国产AI新顶流 论文自曝核心机密",
+    "summary": "近日，MiniMax公开论文揭示其M4模型的核心技术，即稀疏注意力架构MSA2。该架构并非仅优化算法，而是从GPU物理特性出发，解决了算力与显存瓶颈，将万亿参数大模型的上下文存储从昂贵的HBM转移至低成本的SSD。M4在多种显卡上展现出高效的训练与推理能力，并在多项评测中达到开源模型最优水平。",
+    "author": "新智元",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/032d145afbf741a197532ed2a21b175f_1_0/hd.webp",
+    "realDate": "2026-12-16 14:28:18"
   },
   {
-    "id": "ad3ee46dad92e3490254c6d9b15bc17b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448ecbc11fb1ef419b3341d12c474cd68b3&to_app=hwbrowser&dy_scenario=topicinside&tn=086c7b6dbafbd97a9392261fb66dcfbb56e33c30e715390938ee297503dee419&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "MiniMax推出M4高速版：输出速度达原版2至3倍",
-    "summary": "据介绍，该模型输出速度达每秒超200个Token。该版本在保持与原版相同智能水平下，速度提升2至3倍，但API输入、输出及缓存读取价格均为标准版两倍，且目前仅支持按量付费。此举满足了AI编程等应用对实时交互效率的需求。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/36c1de19ca1f454cbb536d89a21d7403_1_0/hd.webp",
-    "realDate": "2026-12-15 07:03:11"
-  },
-  {
-    "id": "d6149a1c59e30a6a5c7f6fa2efb26481",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448de8e3f087f0314b1f672110808ddff0f&to_app=hwbrowser&dy_scenario=topicinside&tn=a2bc267ee2a04a48ce8da691110542f06bffce0e4a5808af2462951e2a98f660&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌发布新一代音乐生成模型Lyria 4 打造音乐界的“Nano Banana”",
-    "summary": "该模型支持文本和音频输入，最长音乐生成时长由此前的3分钟提升至5分钟，支持分轨编辑、局部修改、曲风转换及多语言歌词翻译，用户无需重新生成整首歌曲即可完成针对性调整。此次发布距离上一代模型Lyria 3.5问世不足五个月。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/8e0a64767ca04a07a962dee93b61b0c7_1_0/hd.webp",
-    "realDate": "2026-12-16 05:09:56"
-  },
-  {
-    "id": "1bfeadcd21460e6891bfee913592e2b0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741041956&to_app=hwbrowser&dy_scenario=topicinside&tn=c5b4ff5fe61a5230da8f3ef7d5206d6f05e5ae01d8ad52e24c157a6fdde6f58a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "欧盟拟立法禁止AI解雇员工 要求重大雇佣决策必须由人类做出",
-    "summary": "据报道，欧盟提交的《高质量就业法案》草案，明确禁止企业使用算法解雇员工。该草案要求，解雇或晋升等重大雇佣决策必须由人类做出。此前，Meta被指控其AI辅助工具在裁员中歧视残障员工，Uber及Ola也因完全自动化关闭司机账户而被荷兰法院裁定违规。",
+    "id": "adc33ca820cbd23d5a71d52fef4a6a30",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741042573&to_app=hwbrowser&dy_scenario=topicinside&tn=60ba05ff7cd1d8583b350eb93a94b0492eda1f87ad1c58c5c764bbf067785292&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "颠覆编程、数学界之后 《自然》杂志预测AI明年将颠覆理论物理学",
+    "summary": "近日，《自然》杂志邀请神经信息处理系统大会与会者预测了2027年AI发展动向。研究人员认为，AI将落地机器人领域，并有望“第三次掀起变革”，颠覆理论物理学。此外，AI工具或将改变工作方式，并可能出现“递归式自我改进”，即模型自行编写训练代码。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ed56180517d34a029e09a780e77c3cd9_1_0/hd.webp",
-    "realDate": "2026-12-15 11:36:37"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/2e2a8f595857490990cbdd2bfe30b5bd_1_0/hd.webp",
+    "realDate": "2026-12-16 09:56:04"
   },
   {
-    "id": "96b635dd773368fef3b6708b335ec3af",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514481962fe2104fe8a4566ca121532763025&to_app=hwbrowser&dy_scenario=topicinside&tn=7bc4386f3a4d143a433427b6b8e9ff2fa343f7699d7ce142d16721202fac20fc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "德银表示 AI瓶颈或从芯片转向数据中心 2029年起美国容量或跟不上芯片存量",
-    "summary": "德银报告显示，自2029年起，美国数据中心建设或无法跟上AI芯片存量增长，容量缺口到2033年上限可达40吉瓦。该行指出，因数据中心5至8年的建设周期及电力约束，AI瓶颈正从芯片转向基础设施，这解释了部分芯片股远期市盈率偏低的现象。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/52876203563d46e48a5b1c287a6e0008_1_0/hd.webp",
-    "realDate": "2026-12-15 11:51:46"
-  },
-  {
-    "id": "397e36515ac769eddb7b2dea3f4d02b2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134700648&to_app=hwbrowser&dy_scenario=topicinside&tn=848359f1f79eab8c60e5f164c8a3b2aa8b3d09a00ccc1938a2d9088b4078c677&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "甲骨文上财季营收增长38%：云业务大增80%",
-    "summary": "截至2027财年第二财季，甲骨文营收220.89亿美元，同比增38%，其中云业务收入达143亿美元，增幅80%。净利润同比下降19%，自由现金流为负244亿美元。公司预计第三财季云业务收入同比增75%至81%。近年来，甲骨文一度展现出惊人的增长速度。不过，大规模的基础设施建设消耗了甲骨文的现金储备，公司不得不通过举债为扩张融资。目前，甲骨文债务规模已接近1350亿美元。",
+    "id": "440c8b67d2b3cd3e11725d36bdc2c8e6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134708968&to_app=hwbrowser&dy_scenario=topicinside&tn=68dd7863c6c05872ec06a52a80d844759a7600f13d1da774f33b9cd091406367&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "OpenAI提议美国成立联邦AI监管机构 要求强大系统通过安全审查",
+    "summary": "近日，OpenAI建议美国政府设立新的联邦AI监管机构，对最强AI系统设定能力边界、检查研发过程，并要求开发者通过安全审查。该机构需兼顾保护公众与保障技术收益。CEO奥尔特曼此前在G20峰会与多国领导人讨论AI治理。由于特朗普反对严格限制，该提议能否落实仍有不确定性。",
     "author": "澎湃新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/55c6fd8997394add8f6421e3c9b5d801_1_0/hd.webp",
-    "realDate": "2026-12-15 10:08:01"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/11/v3/105102134708968/4bfd8e87146042a5b196b4bf560d4db2_1_2/hd.webp",
+    "realDate": "2026-12-16 09:26:07"
   },
   {
-    "id": "5b32544e2fcbcb6311fc737fbc439b68",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741042095&to_app=hwbrowser&dy_scenario=topicinside&tn=2011e8141968250f05db4f7744f31b6bf7899b6dceba4d7ae483d87cc931b3be&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Q4营收承压 OpenAI借力中国广告商提振收入、冲刺明年IPO",
-    "summary": "据报道，OpenAI已同蓝色光标旗下BlueMedia、飞书深诺、钛动科技三家中国公司合作，由后者代理在海外市场投放ChatGPT广告。其第四季度营收低于内部目标，正将广告业务视为明年IPO前的重要增长点。ChatGPT Ads推出不到200天年化收入运行率已达10亿美元。",
+    "id": "e5b32eb6d43dc562e1f5253b7df9ba01",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282563448&to_app=hwbrowser&dy_scenario=topicinside&tn=0103a8cbd12feeedd93644abbdc232cec8bf5921be6c9074a811bcf77f82da17&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "台积电确定新厂落户得州 预计投资226亿美元新建半导体工厂",
+    "summary": "得州州长艾伯特宣布，台积电将投资226亿美元在布拉索斯县新建一座芯片工厂，州政府提供超2.6亿美元补贴。该项目首期预计创造2099个岗位，工厂计划采用2纳米或更先进工艺，生产AI及高性能计算芯片。此前台积电已在亚利桑那州投资2650亿美元建厂。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/85013c83924d4ff1a15a2a3732651ed0_1_0/hd.webp",
+    "realDate": "2026-12-16 11:31:49"
+  },
+  {
+    "id": "230142dd76d9ac1ca28ed1b541cc1a13",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774679418&to_app=hwbrowser&dy_scenario=topicinside&tn=09f0bfe7e15f3e4839fba9e4f7fc859a143539c8ade018cd6c2eef399d5f43a3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "CES 2027抢先看！中国参展企业数量几乎“追平”美国",
+    "summary": "2027年1月6日至9日，第60届国际消费电子展将于拉斯维加斯举行。据报道，今年中美参展企业数量差额将进一步缩小。根据第三方机构统计数据，截至11月30日，CES 2027中国参展企业数量已超千家，与美国参展企业仅差不到百家。此外，据报道，本次活动机器人相关产品的申报数量同比增长了74%；AI相关产品增长了15%；机器人、AI和数字健康三大领域合计占据了本届创新奖申报总量的四分之一。",
+    "author": "每日经济新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/5165947fa1204fdea9d6db39a0014db3_1_0/hd.webp",
+    "realDate": "2026-12-16 09:32:59"
+  },
+  {
+    "id": "71f52102dccc122a2681b6b8930389b9",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282563535&to_app=hwbrowser&dy_scenario=topicinside&tn=5d3a834768c454192ded15b062a3dddb3b952eaa7d5cf1eee1d4a7f3697bc409&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "长约到期迎涨价窗口！摩根士丹利称：美光HBM售价明年有望翻倍",
+    "summary": "摩根士丹利预计，美光HBM芯片价格或将在明年年初长期合同重谈后上涨约100%。当前HBM报价相对平稳，源于此前低价长约。涨价将使美光在不显著提高出货量情况下实现营收增长。伯恩斯坦则下调了其评级。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/bd5945e4c7ab42a09b3de7ffbe6c4774_1_0/hd.webp",
+    "realDate": "2026-12-16 13:09:42"
+  },
+  {
+    "id": "78ba9963443d4c9468b28c1299db7751",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282563483&to_app=hwbrowser&dy_scenario=topicinside&tn=c3de1530e6317498cb26bdf4017d3a56d11e4f2dc02c7eaef12ba39406df4346&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "15天两连发！力箭一号二次海射成功 首次挑战低倾角轨道",
+    "summary": "12月16日11时21分，中科宇航力箭一号遥十六火箭在山东日照海域成功发射，将中国移动03星和泰景六号卫星送入530公里、倾角55度的轨道。这是该火箭首次挑战低倾角轨道，也是15天内第二次海上机动发射。力箭一号本年度的7次发射全部成功，累计已将124颗卫星送入太空。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/96/v3/Topic_281880263c5b459fa38fa0504fad53a6/7c3bf140749c47f2808ccb7ab39f52bc_1_0/hd.webp",
+    "realDate": "2026-12-16 12:09:07"
+  },
+  {
+    "id": "576b3692293c0f0dff67a5f20437c675",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741042805&to_app=hwbrowser&dy_scenario=topicinside&tn=d63758cefbb1d174e8054463040bdb43b23acb58c20498843c4b7f9bb0a36beb&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "欧洲批准2.6亿欧元预算 拟发展自主载人航天能力、送宇航员上太空",
+    "summary": "近日，欧洲航天局成员国批准从现有预算中划拨2.6亿欧元（约18.75亿元人民币），用于发展自主载人航天能力，包括研制载人航天器。其中1亿欧元用于载人运输飞行器前期研发，1亿欧元用于机器人探月任务，6000万欧元为NASA“阿耳忒弥斯”计划生产服务舱。欧空局称有望到2036年首次实现自主载人飞行，并正研究2031年国际空间站退役后自建轨道前哨站。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/abbe11d6a8ec4f5d8d08f04df36d5c29_1_0/hd.webp",
-    "realDate": "2026-12-15 15:07:01"
-  },
-  {
-    "id": "f202cdd675e482ce5afbd96538005c89",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511041801b4b58431bbf1516ca61df1265cb8&to_app=hwbrowser&dy_scenario=topicinside&tn=be82f394c0f92a1bfae8e6b9357e418e6b94ef8d4da6075d5bd45e96cae7bf07&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "马斯克又要挑战新纪录！SpaceX星舰将首次尝试助推器与飞船双回收",
-    "summary": "SpaceX计划最早于12月20日进行星舰第16次试飞，将首次尝试在同一次任务中同时回收超重型助推器和星舰飞船。此前，该公司已三次成功捕获助推器，并在11月13日第15次试飞中首次捕获飞船。此次试飞还拟向低地球轨道部署24颗星链V3卫星，其中3颗将搭载摄像头检查隔热罩。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/ba98e94f900949a79e384d58b1b34141_1_0/hd.webp",
-    "realDate": "2026-12-15 10:06:47"
-  },
-  {
-    "id": "8296fb524715429b4598cddb04ec57ea",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051001bc815a617135d5ea3f2598f4ab1a6e56&to_app=hwbrowser&dy_scenario=topicinside&tn=fcc811945f544c699b3e483792fb9a8b29f2272708d92cc3d9c123353c6e7268&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "中科曙光发布新一代超节点 国产高端算力再突破",
-    "summary": "12月15日，中科曙光发布搭载新一代国产高端GPU的scaleX系列超节点，并展示新一代训推一体十万卡超集群设计方案。全系列基于开放计算架构，支持训推一体化与灵活部署，旗舰机型实现单柜192卡一级全互连，结合高速网络可实现十万卡级集群扩展，进一步拓宽国产高端算力的应用场景与规模边界。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/1456691a3e4a40ba92ed91152e5ccd0c_1_0/hd.webp",
-    "realDate": "2026-12-15 22:52:22"
-  },
-  {
-    "id": "f1a6eebdff87d189711d7a24242fa822",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510231e93361bff299be416d67f29da97fc46&to_app=hwbrowser&dy_scenario=topicinside&tn=f7f42821177e63eb83f0a71b884cf9edad02eb4062dee7630cbef57c47522224&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "7742.5米！我国“海牛Ⅲ号”刷新世界纪录",
-    "summary": "近日，由湖南科技大学万步炎教授团队研发的“海牛Ⅲ号”钻机系统，在太平洋海底完成4个试验孔地质钻探，将深海钻探最大作业水深推进至7742.5米，超越日本“地球号”此前保持的7608米纪录，并首次在7733米洋底钻获洋壳硬岩样品。该装备适用水深0至11000米，重5.975吨。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/8b/v3/Topic_a276840d08574977b34ae6289a588b68/168ece784be74709972b3937396138b9_1_0/hd.webp",
-    "realDate": "2026-12-15 15:21:05"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1074_8/ce/v3/10510741042805/2a23e7c2b1ea43ca990d2f573bdeb2d0_1_2/hd.webp",
+    "realDate": "2026-12-16 15:10:56"
   }
 ]
