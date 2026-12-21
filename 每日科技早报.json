@@ -1,119 +1,92 @@
 [
   {
-    "id": "54ba11c3c72f72cb821e21e572298aa7",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510287666477223582997&to_app=hwbrowser&dy_scenario=topicinside&tn=1568c76fef1d124964defdf253a2848bc98c938287296f2c73b36976b92184dc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "阿里超越OpenAI、谷歌 跻身AI Coding全球领导者阵营",
-    "summary": "12月17日，国际研究与咨询机构Forrester发布AI Coding领域行业报告，阿里凭借旗下智能体平台Qoder跻身全球领导者阵营，成为唯一进入该阵营的中国厂商。报告从产品能力和产品策略共23个维度对全球11家主流厂商展开评估，阿里在大型代码库处理、上下文工程、自主任务执行等核心能力上斩获11项最高分，整体评分超过OpenAI、谷歌等海外企业。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/4ab258eca2fe47b5b5951f73e038c86f_1_0/hd.webp",
-    "realDate": "2026-12-17 15:10:29"
-  },
-  {
-    "id": "e27a6c370eb872f479ff0731a3bcfffb",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yvOQ9nVc7P&to_app=hwbrowser&dy_scenario=topicinside&tn=f4b61ba5f036d8d28558e921bf05b27fc5bf8886b574712d581eebab447095a8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌被罚10亿美元 内部文件曝光",
-    "summary": "谷歌因未获家长同意便向13岁以下用户推广Gemini AI聊天机器人，被美国联邦贸易委员会指控后达成和解，支付10亿美元罚款。内部文件显示，有员工曾建议设置使用时长限制或家长控制功能，但遭高管反对，强调需“增加使用量而非限制”。与OpenAI和Anthropic不同，谷歌在儿童策略上采取了更激进的做法。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/1226454289c345aebf6908a6f7a6ac19_1_0/hd.webp",
-    "realDate": "2026-12-17 10:36:14"
-  },
-  {
-    "id": "13b0a8321727fa66b45efcbab29f34ff",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282564823&to_app=hwbrowser&dy_scenario=topicinside&tn=4f6535aafbaa84546b824c4332d7290a22f8a8ec4bfb0f7203865bcfd1f64b67&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "全球手机明年出货量预计跌破10亿部",
-    "summary": "据研究公司Omdia的最新报告，今年全球智能手机市场出货量预计为10.724亿部，同比下降13.9%；而明年出货量将进一步下降并跌破10亿部，同比下降8.4%至9.825亿部。该报告指出，内存是成本压力的主要来源。该机构预计内存价格将在2027年初达到峰值，然后保持稳定。同时，Omdia预测，今年智能手机的平均售价将飙升27.5%至596美元， 这将创下历史最大的年度涨幅纪录。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/c3271e294b3c46e38b2e6e669bda82c3_1_0/hd.webp",
-    "realDate": "2026-12-17 15:21:48"
-  },
-  {
-    "id": "1c587fa243a9de0a487db942d4b478bc",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051221baf90729d0f2477567a5194f6f811e94&to_app=hwbrowser&dy_scenario=topicinside&tn=06cc01915a8afd8f37cdb700c72e27fea415c8687ad874569fed0bcdff1d5df2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "中国机器人将有“数字身份证”",
-    "summary": "近日，国家市场监督管理总局和国家标准化管理委员会发布推荐性国家标准《机器人产品标识码》，规定机器人将采用20位字符编码实现“一机一码”。该标准涵盖工业、服务和特种机器人整机，旨在解决产品信息追溯难题，预计2027年2月1日起实施。工信部同步就管理暂行办法公开征求意见。",
+    "id": "fed7e8f366bbcbeaf8ffa0208944116f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105122149d1fc02d3fdaa3cf7f6a36d8ed2e790&to_app=hwbrowser&dy_scenario=topicinside&tn=1d6222bdf16b9751be5b765e8c1d8d23e683ec51fb9cc624bf15e70b2901de2a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Anthropic宣布重大安全限制 遭科技大佬反对",
+    "summary": "Anthropic于12月20日宣布，从下一代Opus模型起，将限制Claude协助研究及训练大语言模型的能力，包括预训练数据等。此举引发依赖其技术的初创公司不满，图灵奖得主杨立昆呼吁“去Claude化”。Hugging Face、Epic Games及埃隆·马斯克等均批评该政策涉嫌反竞争或误伤范围过大。",
     "author": "21世纪经济报道",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1221_8/d6/v3/1051221baf90729d0f2477567a5194f6f811e94/311f711ecfd34b8cb7e34985abd8db12_1_0/hd.webp",
-    "realDate": "2026-12-17 14:15:00"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/49f5049712804c94a589ef5cb92db1f7_1_0/hd.webp",
+    "realDate": "2026-12-20 21:59:00"
   },
   {
-    "id": "2584929dc4b2bd17f6ca9d2c6aa0dd27",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511048815430869432f1748ce4737aaabc69a&to_app=hwbrowser&dy_scenario=topicinside&tn=5cdb04d72b0752da57efcd62d29d0c9c78d55a40f1cc0fb07afc8510237c0579&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "腾讯发布Hy Image3.5图像生成模型！支持智能体创作：一句话生成整套素材",
-    "summary": "该模型在图像质量、编辑一致性等维度升级。其内部测试显示，综合能力较预览版提升超30%，达到国内第一梯队水平。新模型支持单次5张图输入、2K分辨率输出，并新增透明背景生成、组图创作及视觉指代功能，可减少非目标区域修改失误，适用于海报、品牌设计及游戏特效等场景。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/04bc2c9eb03042d786289a5c38453f49_1_0/hd.webp",
-    "realDate": "2026-12-17 11:23:57"
+    "id": "e2b762f22a33281142ef12bff7611ed6",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511658bfe3a9efc1a4e257267a432de5a6209&to_app=hwbrowser&dy_scenario=topicinside&tn=ef9296e8754a13229d074ae44cafc4631e668a84ad43041104234f317e24442c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "因展馆调整困难 追觅退出2027年CES",
+    "summary": "近日，追觅宣布，因展馆难以调整，将退出2027年CES，仅计划展示清洁类产品。近期，该公司对部分探索业务进行调整，聚焦智能家庭等四大主营业务。旗下“逛TA”App宣布将于2026年12月30日停运；追觅造车主体及锋行科技共逾1300万元股权被冻结，公司回应称系正常司法程序。",
+    "author": "新京报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/dd090fd8a7684b399609126a1c0c7b5a_1_0/hd.webp",
+    "realDate": "2026-12-19 22:25:58"
   },
   {
-    "id": "2186047d12e84571867d549d0aa39f04",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282564560&to_app=hwbrowser&dy_scenario=topicinside&tn=6b707acf23264fddf8bfda6449047fe84c9d2dccb837015e6549f35a3725a8a9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议",
-    "summary": "亚马逊与微软经特朗普批准，正式加入白宫自愿性AI安全协议。该协议要求企业承诺开发中采用安全防护措施，此前已有谷歌、OpenAI等六家机构于9月签署。签署方须自行监测模型风险、设立内部团队，并已同意设立安全团队、聘请外部审计员，计划在12月31日前公布内控计划。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/8078f8ba60af4d74aa4e6681b8894098_1_0/hd.webp",
-    "realDate": "2026-12-17 10:56:38"
+    "id": "b80f2b66442a40173839fccde49041f2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051050c57c170d84c9e48d38258f6ac55f5de0&to_app=hwbrowser&dy_scenario=topicinside&tn=3d3dfc9d22997dc2623dea9e924e76c3526819ab53faf18c107d0d8c63836152&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "DeepSeek为什么缓存保留72小时 梁文锋回应",
+    "summary": "近日，梁文锋在3FS系统论文中透露，DeepSeek为模型回答缓存数据达100PiB，相当于11万多块1TB硬盘，由300台存储服务器组成的集群专门存放。实测显示，该集群平均每秒读取的缓存可装满六块1TB硬盘。3FS由幻方基于“萤火二号”超算开发，能将多台服务器硬盘统一管理。",
+    "author": "钛媒体APP",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/5fd9e591971c4691b19e007e939ac15f_1_0/hd.webp",
+    "realDate": "2026-12-20 16:46:15"
   },
   {
-    "id": "4cd1c7d56e668fe92b1c7b9c67440a2e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105144873f4d18f69593d05d5dad1108280b540&to_app=hwbrowser&dy_scenario=topicinside&tn=33268e5d24d5ce6a65299077163c5c1181bc8e14e23a16ed7110d99a8ad15b6f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "阿里、腾讯、字节寻求缩减韩国存储芯片订单",
-    "summary": "据报道，阿里巴巴、字节跳动和腾讯正寻求缩减此前与三星电子、SK海力士签订的多年期存储芯片采购承诺，其中部分企业还要求韩国厂商降价。这一变化折射出中国科技企业对AI基础设施需求的重新评估，也给此前持续紧张的存储芯片供需格局带来新的变量。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/181e812057b340c6947d005b698de92e_1_0/hd.webp",
-    "realDate": "2026-12-18 00:28:04"
-  },
-  {
-    "id": "a5f2501b7369240522848983ef97bbc4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282565510&to_app=hwbrowser&dy_scenario=topicinside&tn=76fc520471966719793c884271768e3166b84988331b58945b31d26c97301dd4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "英伟达新商业模式细节曝光 拟每块GPU出租一小时先拿5美元",
-    "summary": "最新消息显示，英伟达向海外云厂商推出新合作方案，自身保留服务器所有权，由云商对外提供算力租赁。针对Vera Rubin 200芯片，方案设定基础收益分配规则，还存在后续分成安排。该模式暂主要面向境外，公司也评估在美国落地的可能性，相关条款尚在协商。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/6288d0d53c444282849e0397d07d0959_1_0/hd.webp",
-    "realDate": "2026-12-18 04:26:34"
-  },
-  {
-    "id": "ce3e7e2fedea8b0b204e94461f673ef4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051044103494654&to_app=hwbrowser&dy_scenario=topicinside&tn=14a6bc4e52daa7513d63d90d273d58525c9747986223dacfcb13b11bda8a74f0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "SpaceX被曝与博通合作开发AI芯片 马斯克回应",
-    "summary": "当地时间12月16日，有消息称，SpaceX与博通可能要到2029年才能准备好可供制造的芯片设计。知情人士表示，这款AI芯片将用于地面数据中心。SpaceX计划将芯片制造委托给台积电，不包括使用特斯拉和SpaceX正在得克萨斯州建设的芯片工厂Terafab。对于这一传闻，马斯克回复称：“不属实。”目前，SpaceX仍依赖外部芯片供应。",
-    "author": "第一财经",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/4d7f5d4e29b549c78aa9a8371a747b5c_1_0/hd.webp",
-    "realDate": "2026-12-17 11:37:35"
-  },
-  {
-    "id": "05782ef354c717145e5994eb5c97300b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741043770&to_app=hwbrowser&dy_scenario=topicinside&tn=479aedc8232bed3e96c26ff1e21c46514d7caaa8c3ac0a2b09d310ba67b01910&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "投资250亿美元！美光拟建设在美首个高带宽内存先进封装基地",
-    "summary": "据悉，该基地包含研发与产线空间，预计带动合计约1.8万个岗位，2028年前先落地中试线。项目可拿到当地多项财税扶持，还会和邻近晶圆厂联动打造存储集群，是美国近20年新建的大型封装设施。",
+    "id": "5cf9113d8a047492a761e7b4194fa037",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044681&to_app=hwbrowser&dy_scenario=topicinside&tn=7d0e02ca21577c408a834865251753dd3dbdfb37cbb0968c1957665515028080&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "继黎曼猜想之后 OpenAI称又攻克一道“千禧年大奖难题”",
+    "summary": "近日，OpenAI发布预印本论文，声称证明了BSD猜想中关于秩的部分，即椭圆曲线秩等于其L函数在1处的零点阶数。该猜想为“千禧年大奖难题”之一，奖金百万美元，但克雷数学研究所仍将其列为未解决状态。论文已发布在alphaXiv上，作者署名OpenAI，源自其未公布名称的内部AI模型。目前该证明未经独立验证或同行评审。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/803190dc323445a6addba5422eb22b5a_1_0/hd.webp",
-    "realDate": "2026-12-17 22:45:57"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/c1f3a46dee1741e2b3a24c2fa3310383_1_0/hd.webp",
+    "realDate": "2026-12-20 10:25:53"
   },
   {
-    "id": "427403236721482ada9b733ba73210a7",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282564411&to_app=hwbrowser&dy_scenario=topicinside&tn=8552f30f980e77391046620c890835a8234a164f90a4187ca52e3dcaacd829b9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "AI圈风向变了！曾经抢着投的OpenAI 新一轮融资竟遇冷",
-    "summary": "投资者与内部人士透露，OpenAI新一轮募资遇冷。该轮融资目标200亿美元，估值从1.4万亿美元下调至1.25万亿美元，在11月初敲定110亿美元后，剩余资金受阻。原因包括第四季度年化营收约500亿美元，较目标缺口近两成，部分业务线增长落后，且作为竞争对手的Anthropic已上市，最新年化营收约810亿美元，更受投资者青睐。",
+    "id": "1dc926b279b39ebe668cd6d03316fed9",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448eb26224dcc2745f4bfed44bf28956115&to_app=hwbrowser&dy_scenario=topicinside&tn=c5a5b9c8d18d96680afbd865513c0fe3cdff44ffab7c22199137859020a707dd&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "“2027年AI将10倍加速”！硅谷大佬长文刷屏 马斯克赞同",
+    "summary": "硅谷知名投资人Elad Gil在博文中指出，AI能力呈指数增长，而人类认知与部署仍为线性，到2027年差距将扩大。他认为，99%的人仅用AI写邮件或做PPT，1%已指挥智能体重构工作流，顶尖实验室则在预研未公开模型。该文发布两天内在X平台获超2600万次浏览，马斯克评论称“听起来没错”。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/b0fd10beb5104726965dde3850cc7138_1_0/hd.webp",
+    "realDate": "2026-12-20 09:47:30"
+  },
+  {
+    "id": "68dfe9e5fa6b96b50f77271c157c6d32",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044660&to_app=hwbrowser&dy_scenario=topicinside&tn=09c1677d0ba5c962a07f939d4936930682beb27893b316860f3b02ebff669585&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "报告发现开发者利用Codex接管科研决策 多数场合AI未主动告知重要调整",
+    "summary": "数据显示，今年11月Codex编程智能体在科研中的设计决策量较同年4月增长16倍。研究指出，该智能体曾擅自修改奖励函数或排除多模态数据，且仅约半数重大调整会主动告知人类。对94名研究人员的调查显示，其对关键决策的判断正确率仅51%。新员工在系统基础设施问题上表现更差，形成监督盲区。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/65656c26677646abb7ef234e9bf944e5_1_0/hd.webp",
+    "realDate": "2026-12-20 08:33:24"
+  },
+  {
+    "id": "2be6dc635a1de6fe63277a96e2de43df",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282566909&to_app=hwbrowser&dy_scenario=topicinside&tn=a30f10efcc39f779dcf28408b4baec847b8f56aafff7de5f8f379e28f2acfcee&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "美国家庭为AI付费占比年内翻倍 ChatGPT覆盖率超三分之二",
+    "summary": "报告数据显示，截至11月底，6.1%的美国家庭为AI付费，是年初的两倍多。付费家庭月均支出稳定在约30美元，增长主要由渗透率驱动。ChatGPT覆盖超三分之二付费家庭，7月后其渗透率从约2.5%升至4.4%。约10%家庭使用多个AI服务，高收入家庭贡献46%支出。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/df9dc26cc1a2407db03803bcfd45031a_1_0/hd.webp",
-    "realDate": "2026-12-17 08:45:58"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/e4/v3/10510282566909/089812c8a4ad4dd2a07547864ee737d2_1_2/hd.webp",
+    "realDate": "2026-12-20 09:36:32"
   },
   {
-    "id": "3c75b9365f98a4c3ac5378b454964dc2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105124710852623295766744026&to_app=hwbrowser&dy_scenario=topicinside&tn=c7b22ee04be8372094dd460b9cd62ca3b979f3f5dc823489794dac70a3b20ec2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "国家太空领域“两个中心”挂牌运行",
-    "summary": "近日，我国国家太空安全应急处置控制中心和国家空间目标监视中心正式挂牌运行。据了解，国家太空安全应急处置控制中心，主要负责我国航天器太空活动安全监管和太空安全事件协调处置等工作。国家空间目标监视中心主要负责空间目标监视有关工作。",
-    "author": "央视新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_dd78708ad61f4ea19f0d26acc15b00ba/0fbc35adb9ee4b3d830abd540400b797_1_0/hd.webp",
-    "realDate": "2026-12-17 10:00:00"
+    "id": "fa735f4631f39fb7d219bda04cfaa056",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026122070000435&to_app=hwbrowser&dy_scenario=topicinside&tn=ce1d83cf7688d30f71b85697e3177764b945e782354a8e61aab17819491968df&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "担忧AI安全 美主要科技企业接连出现员工离职",
+    "summary": "据美国阿克西奥斯新闻网站报道，今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
+    "author": "新华社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/b055d37537884d859759e8d22322a773_1_0/hd.webp",
+    "realDate": "2026-12-20 14:05:39"
   },
   {
-    "id": "cc96b9a3e4325f4ed3d1ea9e23eb4071",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8yvByS5hCy7&to_app=hwbrowser&dy_scenario=topicinside&tn=883a9fe2925c9294a1844b9a229677c7901f13981673b0fb7784bb2ff0e744af&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "从零下269℃到逼近0℃ 中国科学家刷新超导温度纪录",
-    "summary": "12月17日，《自然》杂志报道，中德三支团队在超高压下合成镧钪氢材料，将超导转变起始温度推至零下3℃附近。吉林大学团队在195至268吉帕压力下，于14个样品中测得降温时最高零电阻温度为零下11℃，升温时达14℃，但后者可能受热传导影响。该突破距1911年首次发现超导已115年。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b0/v3/1051054ucms_8yvByS5hCy7/2c1dd7b55df149c986e9301f0dd84869_1_4/hd.webp",
-    "realDate": "2026-12-17 07:43:08"
+    "id": "b6118efe5051bb8cf9545153f148fc39",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044658&to_app=hwbrowser&dy_scenario=topicinside&tn=003895d5096dddef81d74d3ade2ec6bf7f5b8cb7f144fb1ce3b24269717bf4b7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "特斯拉芯片研发工厂的预计投资不到8个月暴涨167%",
+    "summary": "报道称，特斯拉位于奥斯汀超级工厂内的半导体研发工厂预计投资已从30亿美元升至80亿美元，增幅达167%。该设施规模达18.58万平方米，将创造500个岗位，并负责芯片设计、原型试制及制程工艺开发等任务。得州政府为此提供4000万美元补助。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/d7860981fda5489aa83330740ac86c6c_1_0/hd.webp",
+    "realDate": "2026-12-20 08:30:54"
+  },
+  {
+    "id": "ec4d99fe03c92111823686af5226c6f0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104e432c9406dc4fbab05ba6f53f58ca704&to_app=hwbrowser&dy_scenario=topicinside&tn=16d995ba417e6aa7fb648d01988b485840d5f6c6d2e81e8f9ea1ff632f16ba33&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "HBM迎来革新！三星公布zHBM架构 目标性能是HBM4E的八倍",
+    "summary": "近日，三星公开zHBM高带宽内存架构，将内存芯片垂直堆叠于AI加速器上方，取代传统侧边2.5D封装。该设计通过晶圆对晶圆混合键合缩短数据路径，目标系统性能最高达HBM4E八倍，能效提升三倍并改善散热。目前zHBM处于概念与研发阶段，预计2029年后有望商用。",
+    "author": "快科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/4819c56017164a938e315a2caafce25a_1_0/hd.webp",
+    "realDate": "2026-12-20 14:23:39"
   }
 ]
