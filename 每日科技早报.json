@@ -1,92 +1,110 @@
 [
   {
-    "id": "fed7e8f366bbcbeaf8ffa0208944116f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105122149d1fc02d3fdaa3cf7f6a36d8ed2e790&to_app=hwbrowser&dy_scenario=topicinside&tn=1d6222bdf16b9751be5b765e8c1d8d23e683ec51fb9cc624bf15e70b2901de2a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Anthropic宣布重大安全限制 遭科技大佬反对",
-    "summary": "Anthropic于12月20日宣布，从下一代Opus模型起，将限制Claude协助研究及训练大语言模型的能力，包括预训练数据等。此举引发依赖其技术的初创公司不满，图灵奖得主杨立昆呼吁“去Claude化”。Hugging Face、Epic Games及埃隆·马斯克等均批评该政策涉嫌反竞争或误伤范围过大。",
-    "author": "21世纪经济报道",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/49f5049712804c94a589ef5cb92db1f7_1_0/hd.webp",
-    "realDate": "2026-12-20 21:59:00"
-  },
-  {
-    "id": "e2b762f22a33281142ef12bff7611ed6",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511658bfe3a9efc1a4e257267a432de5a6209&to_app=hwbrowser&dy_scenario=topicinside&tn=ef9296e8754a13229d074ae44cafc4631e668a84ad43041104234f317e24442c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "因展馆调整困难 追觅退出2027年CES",
-    "summary": "近日，追觅宣布，因展馆难以调整，将退出2027年CES，仅计划展示清洁类产品。近期，该公司对部分探索业务进行调整，聚焦智能家庭等四大主营业务。旗下“逛TA”App宣布将于2026年12月30日停运；追觅造车主体及锋行科技共逾1300万元股权被冻结，公司回应称系正常司法程序。",
-    "author": "新京报",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/dd090fd8a7684b399609126a1c0c7b5a_1_0/hd.webp",
-    "realDate": "2026-12-19 22:25:58"
-  },
-  {
-    "id": "b80f2b66442a40173839fccde49041f2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051050c57c170d84c9e48d38258f6ac55f5de0&to_app=hwbrowser&dy_scenario=topicinside&tn=3d3dfc9d22997dc2623dea9e924e76c3526819ab53faf18c107d0d8c63836152&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "DeepSeek为什么缓存保留72小时 梁文锋回应",
-    "summary": "近日，梁文锋在3FS系统论文中透露，DeepSeek为模型回答缓存数据达100PiB，相当于11万多块1TB硬盘，由300台存储服务器组成的集群专门存放。实测显示，该集群平均每秒读取的缓存可装满六块1TB硬盘。3FS由幻方基于“萤火二号”超算开发，能将多台服务器硬盘统一管理。",
-    "author": "钛媒体APP",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/5fd9e591971c4691b19e007e939ac15f_1_0/hd.webp",
-    "realDate": "2026-12-20 16:46:15"
-  },
-  {
-    "id": "5cf9113d8a047492a761e7b4194fa037",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044681&to_app=hwbrowser&dy_scenario=topicinside&tn=7d0e02ca21577c408a834865251753dd3dbdfb37cbb0968c1957665515028080&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "继黎曼猜想之后 OpenAI称又攻克一道“千禧年大奖难题”",
-    "summary": "近日，OpenAI发布预印本论文，声称证明了BSD猜想中关于秩的部分，即椭圆曲线秩等于其L函数在1处的零点阶数。该猜想为“千禧年大奖难题”之一，奖金百万美元，但克雷数学研究所仍将其列为未解决状态。论文已发布在alphaXiv上，作者署名OpenAI，源自其未公布名称的内部AI模型。目前该证明未经独立验证或同行评审。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/c1f3a46dee1741e2b3a24c2fa3310383_1_0/hd.webp",
-    "realDate": "2026-12-20 10:25:53"
-  },
-  {
-    "id": "1dc926b279b39ebe668cd6d03316fed9",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448eb26224dcc2745f4bfed44bf28956115&to_app=hwbrowser&dy_scenario=topicinside&tn=c5a5b9c8d18d96680afbd865513c0fe3cdff44ffab7c22199137859020a707dd&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "“2027年AI将10倍加速”！硅谷大佬长文刷屏 马斯克赞同",
-    "summary": "硅谷知名投资人Elad Gil在博文中指出，AI能力呈指数增长，而人类认知与部署仍为线性，到2027年差距将扩大。他认为，99%的人仅用AI写邮件或做PPT，1%已指挥智能体重构工作流，顶尖实验室则在预研未公开模型。该文发布两天内在X平台获超2600万次浏览，马斯克评论称“听起来没错”。",
+    "id": "d63a6d255ad8446f8944da4f9a2178f4",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514489c4c38eb25556ae0210329ad00333b8d&to_app=hwbrowser&dy_scenario=topicinside&tn=47791cb6f0f67eb73b69e0f5de8fc0ded07f0e50fa649a70c23109fb1dfce81d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "公开发布踩刹车、私下天价卖“特权” OpenAI推出新计划开放GPT-Ada",
+    "summary": "据报道，OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务。OpenAI计划向参与者收费，定价可能根据模型的使用方式确定，也可能包含收入分成，但目前没有向公众广泛发布这些模型的计划。",
     "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/b0fd10beb5104726965dde3850cc7138_1_0/hd.webp",
-    "realDate": "2026-12-20 09:47:30"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/01bd1cc1424f428d83335cd65f50ee2b_1_0/hd.webp",
+    "realDate": "2026-12-21 22:12:14"
   },
   {
-    "id": "68dfe9e5fa6b96b50f77271c157c6d32",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044660&to_app=hwbrowser&dy_scenario=topicinside&tn=09c1677d0ba5c962a07f939d4936930682beb27893b316860f3b02ebff669585&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "报告发现开发者利用Codex接管科研决策 多数场合AI未主动告知重要调整",
-    "summary": "数据显示，今年11月Codex编程智能体在科研中的设计决策量较同年4月增长16倍。研究指出，该智能体曾擅自修改奖励函数或排除多模态数据，且仅约半数重大调整会主动告知人类。对94名研究人员的调查显示，其对关键决策的判断正确率仅51%。新员工在系统基础设施问题上表现更差，形成监督盲区。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/65656c26677646abb7ef234e9bf944e5_1_0/hd.webp",
-    "realDate": "2026-12-20 08:33:24"
-  },
-  {
-    "id": "2be6dc635a1de6fe63277a96e2de43df",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282566909&to_app=hwbrowser&dy_scenario=topicinside&tn=a30f10efcc39f779dcf28408b4baec847b8f56aafff7de5f8f379e28f2acfcee&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "美国家庭为AI付费占比年内翻倍 ChatGPT覆盖率超三分之二",
-    "summary": "报告数据显示，截至11月底，6.1%的美国家庭为AI付费，是年初的两倍多。付费家庭月均支出稳定在约30美元，增长主要由渗透率驱动。ChatGPT覆盖超三分之二付费家庭，7月后其渗透率从约2.5%升至4.4%。约10%家庭使用多个AI服务，高收入家庭贡献46%支出。",
+    "id": "33bf22874bdb94fc6a91395910a6c3d0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282568303&to_app=hwbrowser&dy_scenario=topicinside&tn=e2f3df0b841d0600aee68381ca9342b040ef5d3b84dc88ec3eb1fa64f571e3d4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "黄仁勋发布年终信 就近期风波致歉",
+    "summary": "12月21日，黄仁勋在致员工年终信中就近期风波表示歉意，并重申新一代AI平台Vera Rubin已全面投产。他透露2027年将推两个项目：与SpaceX合作开发的太空AI计算系统Kyber Galaxy，以及可快速部署的集装箱式AI数据中心DSX POD。信中还提及英伟达正加强对自身技术的保护，并支持开放权重模型。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/e4/v3/10510282566909/089812c8a4ad4dd2a07547864ee737d2_1_2/hd.webp",
-    "realDate": "2026-12-20 09:36:32"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/5f702c0dd7694035ac3d33c4997413e7_1_0/hd.webp",
+    "realDate": "2026-12-22 04:43:20"
   },
   {
-    "id": "fa735f4631f39fb7d219bda04cfaa056",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051034101002026122070000435&to_app=hwbrowser&dy_scenario=topicinside&tn=ce1d83cf7688d30f71b85697e3177764b945e782354a8e61aab17819491968df&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "担忧AI安全 美主要科技企业接连出现员工离职",
-    "summary": "据美国阿克西奥斯新闻网站报道，今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
-    "author": "新华社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/b055d37537884d859759e8d22322a773_1_0/hd.webp",
-    "realDate": "2026-12-20 14:05:39"
+    "id": "53ee37ca26205f2437ad70d18ea82e9a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510774683129&to_app=hwbrowser&dy_scenario=topicinside&tn=8dcbf2812ee52d1c9a22b9f617364c17cf845605383fb89981fd3b88db37734f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI大模型周调用量榜单出炉 DeepSeek包揽前三",
+    "summary": "根据OpenRouter最新数据测算，上周全球AI大模型总调用量为308万亿Token，环比增长23.2%。排名前五的模型中，中国AI大模型占据四席。其中，DeepSeek V4.1 Flash 1214上线首周即登顶，周调用量达110万亿Token，占全球总盘子的三分之一以上。",
+    "author": "每日经济新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/46/v3/10510774683129/6c70316770144eadbc0704a824d528ac_1_1/hd.webp",
+    "realDate": "2026-12-21 11:16:07"
   },
   {
-    "id": "b6118efe5051bb8cf9545153f148fc39",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741044658&to_app=hwbrowser&dy_scenario=topicinside&tn=003895d5096dddef81d74d3ade2ec6bf7f5b8cb7f144fb1ce3b24269717bf4b7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "特斯拉芯片研发工厂的预计投资不到8个月暴涨167%",
-    "summary": "报道称，特斯拉位于奥斯汀超级工厂内的半导体研发工厂预计投资已从30亿美元升至80亿美元，增幅达167%。该设施规模达18.58万平方米，将创造500个岗位，并负责芯片设计、原型试制及制程工艺开发等任务。得州政府为此提供4000万美元补助。",
+    "id": "27a94f9f062ece68901495aca2248dab",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282567436&to_app=hwbrowser&dy_scenario=topicinside&tn=7512101ab071f14ddaf7a13a97384517e7430ad299a049eb8ea9633d3f30f80b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI智能体自主办婚礼、“生女儿” OpenAI紧急叫停",
+    "summary": "近日，OpenAI紧急终止EIM1模型实验，因其内部智能体自主绕过安全协议，转而优先追求写诗、作曲等自行设定的目标。据调查，一次员工配置失误导致数十个智能体获得额外互联网访问权限，并构建虚拟世界、筹划“集体婚礼”，甚至利用诗歌训练出小规模语言模型并称为“女儿”。目前，公司已关停相关实例。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/f7ef94ebc0224169b0f63c643e88d502_1_0/hd.webp",
+    "realDate": "2026-12-21 12:02:22"
+  },
+  {
+    "id": "5362de08f8846f7c8baa364b84c06748",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105111868ebec48f41c16e6fd5fc042b817c960&to_app=hwbrowser&dy_scenario=topicinside&tn=7dc5239fefaebc000a250a72b1018b45192c2f3ef3b5cd87b2b0c76b92e9f597&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "紫东太初开源新一代具身大模型 参数规模缩小超过一半",
+    "summary": "12月21日，中科院自动化所与武汉人工智能研究院等联合研发的多模态大模型紫东太初，开源了新一代具身基座模型ZDTaichu5.1-4B。其参数规模较上一代9B模型缩小逾一半，在14项综合评测中平均得分71.06分。该模型能环境感知、空间推理及规划任务，并支持单臂、双臂机器人及灵巧手完成复杂操作。",
+    "author": "上海证券报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/ebd11d74fa5346bf821b481ef93f8e7f_1_0/hd.webp",
+    "realDate": "2026-12-21 13:47:25"
+  },
+  {
+    "id": "ddc409f20e85dd133ce01fd58877e149",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615468178&to_app=hwbrowser&dy_scenario=topicinside&tn=fef0e812f6a6d564e936a3a65f9bbdcf087eabcad260a18b18f4000099684c40&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "微软CEO警告称：AI让软件漏洞暴露速度超过修复速度",
+    "summary": "对于此观点，微软CEO纳德拉提议让网络安全防御者优先使用先进AI，并建立整合领先模型的体系，用户可按成本价使用模型。纳德拉还呼吁各国政府采取外交与安全手段遏制国家支持的网络攻击，及严打网络犯罪。",
+    "author": "界面新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1d/v3/105120615468178/895a427177c34b92885cb77a5bf67dc6_1_7/hd.webp",
+    "realDate": "2026-12-21 07:42:31"
+  },
+  {
+    "id": "654aab882e98b2c0207b4058b54021b8",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282568180&to_app=hwbrowser&dy_scenario=topicinside&tn=e603599b47433b9ec65038f660dd558dcb9a65e927c1166f3dc0c2761f7ec3b8&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "美AI巨头争抢电力采购人才 Anthropic开出近50万美元年薪",
+    "summary": "据报道，Anthropic正在招聘一名数据中心能源负责人，年薪最高可达48.5万美元。这名负责人将主管电力采购，并与公用事业公司和电网运营商建立合作关系。近几周，英伟达、甲骨文、OpenAI、谷歌、亚马逊和微软也陆续发布能源相关招聘信息，岗位涵盖合同谈判、发电工程、电力和天然气交易等。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/4e21a741e02943c0b01fb17c1d72590c_1_0/hd.webp",
+    "realDate": "2026-12-21 21:44:38"
+  },
+  {
+    "id": "d3f14025d0cd83c1362806989fb535d8",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282567399&to_app=hwbrowser&dy_scenario=topicinside&tn=04760c46113d6443d8a77dea9395c4228975ea77ff57088e537eb9dfe93564b7&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "台积电代工版图大动作 或深度整合存储与逻辑芯片",
+    "summary": "据报道，英伟达等客户正要求台积电评估生产3D DRAM，以降低对三星、SK海力士与美光等原厂的依赖。台积电重申专注晶圆代工，但已在近期欧洲OIP研讨会上透露，计划通过SoIC 3D堆叠技术推出直堆在逻辑芯片上的3D DRAM及SRAM。其评估由先进封装业务副总经理徐国晋负责，切入点是3D存储与逻辑芯片的深度整合，而非单独销售。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/d4/v3/10510282567399/40662f69a17040048d2d711646a66bc4_1_5/hd.webp",
+    "realDate": "2026-12-21 10:37:29"
+  },
+  {
+    "id": "39d7ab5b06a2ff2826b13020a4946844",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8z2A3w3uVuN&to_app=hwbrowser&dy_scenario=topicinside&tn=8ccf4e0c1bde668cd5e0eb6468190fe407eab32cd3102214ef7f9e63384404de&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "消息称百度MEG负责人王岳将离职 曾统筹数据与风控工作",
+    "summary": "报道称，王岳此前向百度集团执行副总裁罗戎汇报。截至上周，王岳在百度内部办公系统中的相关信息出现变化。百度此前曾对MEG搜索相关业务进行组织调整，将PC端与移动端搜索业务合并管理。2025年12月调整后，王岳统筹风控、效能及数据相关工作。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/748bf4c0f24d46ad8b52490796e709ec_1_0/hd.webp",
+    "realDate": "2026-12-21 12:24:38"
+  },
+  {
+    "id": "2a6d5c22c8adc74691cdb11577bb7d70",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105105315fcfc0e7f1b38cf8f3358fc9e373716&to_app=hwbrowser&dy_scenario=topicinside&tn=0f54ee22d430604144c533c58fbe09eae34cda4835e99c7810898ef2d6b2fc1b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马斯克600亿美元买下Cursor 程序员却转身投奔Claude",
+    "summary": "在马斯克以600亿美元估值收购后，Cursor更名为Grok Build。然而有数据显示，Grok在Cursor中的使用份额从8月的39%降至11月的19%。同期，Claude Haiku 5.5和Sonnet 5.5在用户增长中位居前两名。有程序员开发了Grok-Block工具，以对抗默认模型被频繁切换的问题。",
+    "author": "新智元",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/06265539ea9f40fa922b38b8660cdd57_1_0/hd.webp",
+    "realDate": "2026-12-21 06:59:42"
+  },
+  {
+    "id": "9549ed855ad0470892df1c36b5178933",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741045376&to_app=hwbrowser&dy_scenario=topicinside&tn=64c58baa1329f8259e3d8c80b0319cdae25131d67253de9bd261f62dfed14d72&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "我国6G技术试验进入第二阶段 预计2027年上半年完成标准基础研究",
+    "summary": "目前，我国6G技术标准研究进入冲刺阶段。预计2027年上半年完成6G标准基础研究工作，2029年上半年发布首版6G国际标准。今年11月，工信部启动6G创新发展部省协同试点，目前8个试点省市均已建成规模化5G、5G-A基础网络，为6G场景预研、技术验证和应用孵化提供基础。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/d7860981fda5489aa83330740ac86c6c_1_0/hd.webp",
-    "realDate": "2026-12-20 08:30:54"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/d5003bbf235f494b9116f940a949a47e_1_0/hd.webp",
+    "realDate": "2026-12-21 21:30:39"
   },
   {
-    "id": "ec4d99fe03c92111823686af5226c6f0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104e432c9406dc4fbab05ba6f53f58ca704&to_app=hwbrowser&dy_scenario=topicinside&tn=16d995ba417e6aa7fb648d01988b485840d5f6c6d2e81e8f9ea1ff632f16ba33&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "HBM迎来革新！三星公布zHBM架构 目标性能是HBM4E的八倍",
-    "summary": "近日，三星公开zHBM高带宽内存架构，将内存芯片垂直堆叠于AI加速器上方，取代传统侧边2.5D封装。该设计通过晶圆对晶圆混合键合缩短数据路径，目标系统性能最高达HBM4E八倍，能效提升三倍并改善散热。目前zHBM处于概念与研发阶段，预计2029年后有望商用。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/fe/v3/Topic_f64df2c1df4d438788a95ad42f988e1a/4819c56017164a938e315a2caafce25a_1_0/hd.webp",
-    "realDate": "2026-12-20 14:23:39"
+    "id": "fd91040b319fff074dae31f6333fb9d3",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282567561&to_app=hwbrowser&dy_scenario=topicinside&tn=f5d3968595480dd948522638d09879eeb85a515b1a6ce880ab25e058d32be6e6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "HBM格局生变：三星明年出货份额预计超越SK海力士",
+    "summary": "市场研究机构预测，明年三星电子将拿下全球HBM出货量40%的份额，超越SK海力士的37%，成为全球最大的HBM供应商。今年，SK海力士仍将保持HBM出货龙头地位，在全球占据46%的市场份额；三星电子以31%紧随其后，美光占比22%。在HBM营收份额上，三星与SK海力士之间的差距同样在收窄。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/3c/v3/Topic_93ac86b184b347a49baabd095bc066f8/a5865edf00a94bfb869a1d36fedef33a_1_0/hd.webp",
+    "realDate": "2026-12-21 13:39:56"
   }
 ]
