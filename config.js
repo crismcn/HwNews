@@ -4,4 +4,4 @@ export const APIDICT = {
 }
 
 export const _URL_ =
-  'https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=103666Topic_2a2c00d2211e40f28c5098462d96117c&to_app=hwbrowser&dy_scenario=topicinside&tn=3593e7841c410456b6676276a52593048f8d8fb2e88bf31da053c467a0fff2c7&channel=-1&ctype=topic&cpid=666&r=CN&pageType=44&share_to=link'
+  'https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=103666Topic_4ad6403d3c0a4b418e8f61e621366d1e&to_app=hwbrowser&dy_scenario=topicinside&tn=ed2a42062f3d14579759f86a2a70c32164f30a5644bd5818acc3562f08ffc8c4&channel=-1&ctype=topic&cpid=666&r=CN&pageType=44&share_to=link'
