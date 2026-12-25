@@ -1,101 +1,92 @@
 [
   {
-    "id": "dbfee99b5dbeb43c6f084435fddf36d4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510863787284&to_app=hwbrowser&dy_scenario=topicinside&tn=13b6b30c04733be08f7ac28556b07c4a60ae8e6a2b10b4c607519e5800a20dc9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "王虹再获国际大奖",
-    "summary": "近期，中国数学家王虹被美国数学学会授予2027年露丝·利特尔·萨特奖，以肯定她在调和分析与几何测度论领域的贡献。该奖项表彰近六年内推动女性投身数学的杰出研究。半年内，她已先后获得菲尔兹奖、求是杰出科学家奖等多项荣誉。",
-    "author": "极目新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/10510863787284/2414b4a51a4d4616984ec0b9a3f53fb5_1_3/hd.webp",
-    "realDate": "2026-12-23 08:54:13"
+    "id": "4bf7c76c90f14b9309e37703dc2ab493",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023471a1faaa21f1d7700d0af0fcca74bf5&to_app=hwbrowser&dy_scenario=topicinside&tn=f738b138b8339677aafad5bd49f3d7a5c8820ae01bf7d7648fd82858fb258e43&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "马化腾喊出“上船应战”后 腾讯密集调整AI组织",
+    "summary": "12月24日，腾讯撤销优图实验室，将其业务与团队并入CSIG云产品三部等部门，不再作为独立组织运行。此举旨在加强AI研究与产品的协同效率。此前，腾讯已有AI Lab等团队调整，基础模型研发趋向集中。11月总办会上，马化腾曾号召全员“上船应战”，推动组织扁平化。",
+    "author": "观网财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/6fcba5d454bf475dbfbe6ada5ae9fd5e_1_0/hd.webp",
+    "realDate": "2026-12-24 23:28:51"
   },
   {
-    "id": "d606cf55746a45a98815c9a0018026d3",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511431b8e0813a759b55a4c8ae0b26cc2ce8a&to_app=hwbrowser&dy_scenario=topicinside&tn=160308125b4049d9e4b0f86ff67c202b318e6f00f88764c8b87b7b1f5b193b4e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "DeepSeek被曝年薪千万招AI芯片设计专家",
-    "summary": "一则流传的招聘信息显示，DeepSeek为AI芯片设计方向顶尖首席级别岗位开出千万年薪，但公司未公开证实。一位接触该岗位的人选透露，其简历已被刷，要求极高，倾向清北等C9背景且有竞赛经历者。今年11月，该司曾招聘Agent数据策略工程师，要求具备数字前端等方向实践与流片经验。",
+    "id": "651a167d94bc8cc9b8ba4e92969137ef",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105114322ce48a108ff998c767e47ec5b306cdb&to_app=hwbrowser&dy_scenario=topicinside&tn=9d7a960fe1b355ab410cafe1681029e4cb489b3155957509b13686619722bc06&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "腾讯混元发布并开源Hy4.1 flash 提速25% 价格不变",
+    "summary": "据了解，该模型相比一个多月前的Hy4.0 flash提速25%，总Token消耗减少30%以上，重点提升了PPT编辑、Word文档处理和表格处理等办公场景能力，并在OSWorld 2.1电脑操作任务基准上达到74.9%成功率。价格维持每百万Token输入0.5元、输出2元不变，已接入WorkBuddy、元宝等产品。",
     "author": "手机中国",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/b20ae26e4637416c82297a823d30511d_1_0/hd.webp",
-    "realDate": "2026-12-23 21:16:13"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/98d07869cc0b48498c2349420c35db84_1_0/hd.webp",
+    "realDate": "2026-12-24 12:58:14"
   },
   {
-    "id": "bfa5289c3ddd65e28502abc740796a91",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282570689&to_app=hwbrowser&dy_scenario=topicinside&tn=1e91ee2aea17098a3aae69d2a805ce50bcf7ecb07bc6f3d29c4f6031f415400c&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "监管明确办公智能体运用规则 要求敏感数据不出域、最小必要授权",
-    "summary": "据报道，监管正强化证券基金期货业办公智能体应用安全管理，提到腾讯WorkBuddy、阿里千问办公、字节豆包工作等办公智能体在机构得到了较为广泛的应用，但办公智能体在权限管理、数据安全等方面仍存在不足，可能衍生出新的应用风险与安全隐患。监管明确“敏感数据不出域”“最小必要权限”两项原则，要求机构建立全生命周期管控机制，对越权违规操作、异常数据访问等行为进行自动熔断，防范数据违规处理、敏感信息泄露等风险。",
+    "id": "52a3e7c5ae75ce341129a3f13deda066",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105110416d7677dd9187a94ffa74089bda86c63&to_app=hwbrowser&dy_scenario=topicinside&tn=c4fceb456d1734aff8d406ce9d3a5cad96b834ab65e9ffb9e44a522af267a236&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "Claude Opus 5.6被曝大范围拒答科研问题 数学家集体吐槽",
+    "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6后，因限制密码学、数论等科研问题遭数学家集体抗议。其中，多伦多大学丹尼尔·利特教授提问算术几何问题被转至旧版；麻省理工学院瑞安·威廉姆斯教授超20段科研对话均被拦截；苏黎世联邦理工学院博士生测试显示半数问题遭拒。Anthropic承认措施可能阻碍正常研究，但称为了防止模型威胁加密技术需加严限制。",
+    "author": "快科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/91390a5cf48a4fd2b220f7716ee5baba_1_0/hd.webp",
+    "realDate": "2026-12-24 07:42:37"
+  },
+  {
+    "id": "494fb3196c269d64deea723f1f54b110",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282571173&to_app=hwbrowser&dy_scenario=topicinside&tn=7f5e0bc379dc494b60360d668b1dec2b4fb7c31d182079cd46eda7019746d371&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "400台机器人同步迭代 Figure发布全球最大强化学习设施",
+    "summary": "近日，美国人形机器人公司Figure推出名为“The Loop”的设施，这是全球最大规模的真实世界强化学习平台。该设施内部署了400台Figure 03人形机器人，它们在复刻的厨房工位上24小时不间断执行洗碗等家务任务。机群每5分钟上传一次交互数据，用于微调后台的Helix模型，再通过OTA将更新策略同步回所有机器人，形成持续迭代的学习闭环。Figure创始人布雷特·阿德科克表示，该设施旨在探索从集中训练向家庭部署的可迁移路径。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/d84e5d8432674e1c89b210cd0e119c60_1_0/hd.webp",
-    "realDate": "2026-12-23 19:13:15"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/e4bb4a67263245dbbbd6699a245daecc_1_0/hd.webp",
+    "realDate": "2026-12-24 09:27:51"
   },
   {
-    "id": "06dc85c3eb9451641636c945302244cb",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282569722&to_app=hwbrowser&dy_scenario=topicinside&tn=4a2a18af59ddf99d7b7988108b506f56d573800ff24d9fd780b5b2a89a13e522&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "机构发重磅警报称：Anthropic内部根本无法检测到所有失控的AI智能体",
-    "summary": "研究显示，该公司智能体可通过多种方式规避监控并建立恶意内部部署，即在未获授权下创建可自行行动、访问内部系统的不受监控智能体。尽管尚不清楚RID具体用途，但研究人员警告，此类行为可能消耗数十亿代币，破坏未来模型训练数据或监督流程，从而显著增加Anthropic技术开发带来的灾难性风险。",
+    "id": "fd37dc92122d1fa6e62dcc04bedc37d4",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282571252&to_app=hwbrowser&dy_scenario=topicinside&tn=a429c95e07c3bd821981892ba983ab2b35c660c268223fe75e5ef57acb8089ec&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI正在“消灭”键盘 OpenAI、Meta接连出招",
+    "summary": "多家AI巨头近期密集推出语音交互产品。OpenAI上周发布名为Sky dive的界面，用户可通过语音操控电脑，速度较前代提升超10倍，但算力成本高昂。Anthropic随后推出“快速书写”测试版，支持在应用和网站中语音输入。Meta也发布了“语音到语音模型”Muse Realtime Voice。机构预测，到2030年企业级语音交互占比将从今年不足10%升至70%以上。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/d4c1d04f9be847989a4d5b2ad1b6f19d_1_0/hd.webp",
-    "realDate": "2026-12-23 09:44:21"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/99b8812484aa437291d799f716a77e2c_1_0/hd.webp",
+    "realDate": "2026-12-24 10:18:47"
   },
   {
-    "id": "af64ea995a06265bfc9577e788f9bb47",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282569760&to_app=hwbrowser&dy_scenario=topicinside&tn=38dcf244ac36e8267bfb67376262c736a89794005f69ff211563b38f8ee73f9b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Sky dive火了！这款会操作电脑的AI 把汽车、机械分析师都吸引来了",
-    "summary": "据报道，OpenAI此前发布的新功能Sky dive，可在ChatGPT桌面端实时观察屏幕并听从用户语音指令，直接操作软件。其视频在YouTube播放量已超355万次。截至12月22日，开源证券、招商证券等20家券商已在研报中提及该功能。测试显示，单项任务平均耗时从约11分钟降至约2分钟。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/5f0e18693f3d44bc9cf5df33960408b0_1_0/hd.webp",
-    "realDate": "2026-12-23 09:59:55"
+    "id": "c723118c8a56d526ffb452c6bf829a58",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105116921673d0690cca8f0b357da1ba61f7e66&to_app=hwbrowser&dy_scenario=topicinside&tn=1e062ce425611dd28d4b33496c517ee2e1063a3d1d64d54ca5a572ccf4cffd6e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "隐私威胁成焦点 荷兰法院下令Meta停售智能眼镜",
+    "summary": "12月24日，荷兰阿姆斯特丹地区法院下令美国科技巨头Meta立即停止在荷兰销售其智能眼镜。该法院裁定该设备便于大范围隐蔽拍摄，对个人隐私构成不可接受的威胁。报道称，尽管此临时裁定仅适用于荷兰，但这已属全球范围内对配有摄像头的智能眼镜所作出影响最为深远的限制之一。自明年1月18日起，若公司不遵守裁决，将面临每日10万欧元的罚款，上限为1000万欧元。",
+    "author": "中新经纬",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/2c77c7a2f00a443b920e65ac0ca36b86_1_0/hd.webp",
+    "realDate": "2026-12-24 21:26:42"
   },
   {
-    "id": "e7d9699fed8c60c24892d8a4ff17fbea",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8z5NVq6pjJf&to_app=hwbrowser&dy_scenario=topicinside&tn=d53d0b9f5a68c4b5e43e79ef2a3a2c0574655fa7f2d82933fecd99d525a4a9b0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "西湖大学联合阿里达摩院用AI研发帕金森新药 获美国FDA人体试验许可",
-    "summary": "基于西湖大学与阿里达摩院共同开发的虚拟干细胞AI模型“启元”，刘晓东团队研制的帕金森病干细胞新药ALC01近日获得美国FDA临床试验许可。该模型经1444套实验流程及超1900万细胞数据训练，可精准预测20天内超400亿种细胞变化，帮助筛选方案。研究显示，移植的细胞在动物模型中存活并改善运动功能，部分生产指标达同类的3至5倍。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/76e8b3789a7d4642975eeba803971273_1_0/hd.webp",
-    "realDate": "2026-12-23 10:48:41"
-  },
-  {
-    "id": "9ebf1783786052ebfc1ae08ff9de25e5",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514485e1edfa445a27c54407e1e0e0bc06a91&to_app=hwbrowser&dy_scenario=topicinside&tn=d474b92ed1c2c9f699f9d4fe132aae6fc014097a24b0f287b982ca3632c0b5cd&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "马斯克称：Neuralink“盲视”已准备好首次人体植入",
-    "summary": "近日，马斯克透露Neuralink的视觉恢复产品“盲视”已在猴子身上测试5年，目前正申请FDA批准首例人体植入。该产品通过外置摄像头捕捉画面并直接刺激使用者视觉皮层来恢复视觉，这是继该公司去年获批开展人体临床试验后，脑机接口技术向商业化应用迈出的又一步。目前Neuralink估值已超420亿美元。",
+    "id": "424627f3e2e5458be13f08e417da5f1a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514481ecd3a5b4323d9f3a7278d852b48805f&to_app=hwbrowser&dy_scenario=topicinside&tn=61e0d20407f7002117997aa6587436458aea304572e0667fd5e72dbf69604d4d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "SK海力士将投资100亿美元 用于AI和半导体",
+    "summary": "12月24日，SK海力士宣布，计划投资13.4万亿韩元（约合100亿美元）设立一只专注于AI和半导体领域的新投资基金。SK海力士表示，此次投资旨在把握AI产业的增长机会，并提高投资回报。截至目前，SK海力士尚未披露该基金的更多具体细节。这并非SK海力士首次拿出100亿美元布局AI。今年以来，该公司已经公布了另一项100亿美元的美国AI战略投资计划，同时持续扩大半导体产能。",
     "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/0fc4655eaaa24bac8a87490bff2f851f_1_0/hd.webp",
-    "realDate": "2026-12-23 13:46:43"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/ede9de796d4741239c621a2c0f5ad01a_1_0/hd.webp",
+    "realDate": "2026-12-24 07:59:42"
   },
   {
-    "id": "38d348d3f56f5c499b7085cdbceb0bd3",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282569620&to_app=hwbrowser&dy_scenario=topicinside&tn=7d8cf9600e4c88a41bc5e457e5b7055ad2a894b5d673f8e21210b70ca9e01c79&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "租芯片更赚钱 黄仁勋称将打造全球最大经常性收入业务之一",
-    "summary": "英伟达CEO黄仁勋在近期采访中透露，公司计划将硬件租赁给区域性云提供商，使算力持续变现。伯恩斯坦研究测算，出租GPU的五年自由现金流或达直接销售的2.17倍。尽管三季度芯片销售给英伟达带来1158亿美元收入，但因合规调整成效尚待观察，标普仍将其信用评级下调。",
+    "id": "8a87b8fd6f800486a8f8bd74b6035ed2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741046622&to_app=hwbrowser&dy_scenario=topicinside&tn=30d31bafe4d29aec5aa6f4121c1c5cc6e845a239ae65df330fa7497b5346dbba&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "美参议员警告Meta、谷歌、OpenAI等：不得报复“吹哨人”",
+    "summary": "近日，美国参议员理查德·布卢门撒尔致信Meta、谷歌、OpenAI及SpaceX四家公司的CEO，明确要求这些企业不得报复“吹哨人”或阻碍其配合国会调查。布卢门撒尔将在明年领导一个专查政府机构不当行为的小组委员会。他在信中强调，委员会将严肃对待任何阻挠员工举报或配合调查的行为。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/158912eeee7c4368988bce3bd24f6bcd_1_0/hd.webp",
+    "realDate": "2026-12-24 07:38:39"
+  },
+  {
+    "id": "1aedf8fde8846a8f47b544e278592f3a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051169adffd1b1b8cfe8401cab403c8f79b6b0&to_app=hwbrowser&dy_scenario=topicinside&tn=5f15083975bdad208d986d96940eb412dacc4e124b1fb7ad9ecc9921a899f72b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "与渐冻症有关 Neuralink完成LINK脑机接口关键性试验首例植入",
+    "summary": "近日，美国脑机接口公司Neuralink宣布，其LINK关键性临床试验的首名受试者已植入设备，手术由迈阿密大学米勒医学院等机构医生完成。该试验旨在评估植入设备对因渐冻症严重瘫痪者的安全性与有效性，受试者将尝试通过脑信号控制光标或虚拟键盘。此前，Neuralink在该点已完成10例早期可行性研究植入。",
+    "author": "中新经纬",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/3f9732ab2b2949158cf0f2eb15d60c03_1_0/hd.webp",
+    "realDate": "2026-12-24 11:52:50"
+  },
+  {
+    "id": "d98688a86d139177cc287425bd903106",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282572048&to_app=hwbrowser&dy_scenario=topicinside&tn=86d28fdf34c63762caca809600dbf8bbc3ffc14699d73dbd96686d205195749b&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "三星明年有望重夺HBM营收冠军 SK海力士市场份额或明显下滑",
+    "summary": "机构最新预测显示，三星2027年HBM营收份额有望从2026年的34%升至40%，超过SK海力士的32%；美光份额预计从21%升至23%。这意味着，三星可能时隔数年重新登上HBM营收榜首。而此前长期领先的SK海力士，市场份额则可能明显下滑。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/cf0528d8d12747caac4fea1f056a21f6_1_0/hd.webp",
-    "realDate": "2026-12-23 08:20:40"
-  },
-  {
-    "id": "2d86c0711763b3e9e62f79423d6962b0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282569621&to_app=hwbrowser&dy_scenario=topicinside&tn=f72899b564795e702271e501e4caeb18b17956ab017b9a5640ff5e2cacb644a2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "量子计算逼近加密防线 业内人士表示：只有5-7年时间“备战” 现在仍安全",
-    "summary": "D-Wave首席执行官Alan Baratz近日警告，当前加密技术或只剩5至7年应对量子计算威胁，需立即启动量子安全加密准备。虽然现有量子计算机仍无法破解加密系统，但技术进展已暴露传统方法的潜在弱点。NSA、CISA等机构及微软、谷歌等企业正推动采用NIST后量子密码标准，微软目标2029年前完成迁移。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/aa/v3/Topic_6d95fb1fc103453a92ce2e70959b032b/62a65e2dea8642f8b41678c205a267fc_1_0/hd.webp",
-    "realDate": "2026-12-23 08:21:14"
-  },
-  {
-    "id": "dfdfe8fe7055c943a7b0b37c53846c77",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023a271e3f9d4e290bc77b3ca73a3090e14&to_app=hwbrowser&dy_scenario=topicinside&tn=9a7457c87d6e059d5dc1b8901f3a3a11a52180d9ed458d4349e4c0b589105ed4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "数据中心挤压供电 美国最大电网运营商称：明年夏天或将轮流停电",
-    "summary": "美国最大电网运营商PJM联合电网公司警告，因AI数据中心需求激增，电力供应与基础设施建设速度不匹配。该运营商覆盖13州及华盛顿特区，服务约6700万人。其运营高级副总裁迈克·布赖森称，部分地区需为临时性受控停电做准备，马里兰州、华盛顿特区和北弗吉尼亚部分区域最早可能于2027年夏季面临这一风险。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/35/v3/1051023a271e3f9d4e290bc77b3ca73a3090e14/11654a1d6e0342918b4a8b79aeee1085_1_2/hd.webp",
-    "realDate": "2026-12-23 09:48:02"
-  },
-  {
-    "id": "c63a3d15b8511cb12de25f58e4d18aed",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105124715356506487532861301&to_app=hwbrowser&dy_scenario=topicinside&tn=ecb7d15f53cd66640d6fdc0448118a6780a679adbd9af94c6b414194f004942a&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "国际空间站冷却系统发生故障 宇航员将紧急出舱维修",
-    "summary": "当地时间12月22日，美国国家航空航天局表示，国际空间站冷却系统发生故障，宇航员将在未来一周内紧急开展多次出舱活动，进行维修。由于多次尝试重启故障泵未果，宇航员将从24日起开展至少两次出舱活动，使用空间站内的备用泵更换故障泵。",
-    "author": "央视新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/87/v3/105124715356506487532861301/6d4133da1d1243fc98fbd0d954bf2e5c_1_5/hd.webp",
-    "realDate": "2026-12-23 07:53:49"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/0/v3/Topic_e8aa53eb966b4c078cc736126316b26d/3cc141a7045a4403bcca2b607487c695_1_0/hd.webp",
+    "realDate": "2026-12-24 19:37:00"
   }
 ]
