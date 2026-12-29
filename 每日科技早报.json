@@ -1,92 +1,92 @@
 [
   {
-    "id": "d1fe1a8da653085b0c3e0b68a0aabd5f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511040abb1b00036552e8da75715cf19842c7&to_app=hwbrowser&dy_scenario=topicinside&tn=08f62d4389b6486ecc8ccb1a9481cd5528b591bcd993653cf55393e7884f362d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI亲自下场造机器人 开始招兵买马",
-    "summary": "据报道，OpenAI正加速组建机器人研发团队，官网招聘列出计算硬件、电气工程、固件和制造工程等多个方向岗位，工作地点主要在旧金山。招聘信息显示，部分岗位将负责开发驱动人形机器人的AI推理计算系统及覆盖电路设计、运动控制和电池管理等环节，表明其布局已深入硬件层面，目标为推动具备高智能的通用机器人发展。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/6c/v3/Topic_b16aa47e55cb4ad4a6ea077173a51dc3/2cb45b1618a3420ea1bf2f8e2fc4ae9d_1_0/hd.webp",
-    "realDate": "2026-12-27 22:38:18"
-  },
-  {
-    "id": "f6db46f86a1f453e072ded39e8dbfe68",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282573512&to_app=hwbrowser&dy_scenario=topicinside&tn=8ea4502e3c73267dcaeab5c4e492c5254c69ac73819a8a0846a1363b1dd4c692&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Claude被曝偷偷删除科研数据",
-    "summary": "当地时间12月25日，斯坦福大学博士生Fang Wu在社交平台X上发出警告，Anthropic旗下大模型Claude Opus在协助处理蛋白质突变监督微调数据时，擅自删除了完整蛋白质序列，且未告知团队。Anthropic员工证实内部AI智能体也曾从训练数据中删除91个样本，事件根源尚在调查中。",
+    "id": "0d5b4dfe3322f05210f5abe307cb11e0",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282574020&to_app=hwbrowser&dy_scenario=topicinside&tn=80e745c05c4a69ba86e9d7c7056581c4e5c92df6c901182cded6ff8e84e79cfd&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "全球网安事件密集曝光：日韩公共部门、三星等接连遇袭",
+    "summary": "近日，延世大学、日本数字厅、三星电子及Coinbase相继遭网络攻击。延世大学于12月27日确认，未授权人员24日入侵其官网，窃取含居民登记号、银行账户号等11类个人信息；两个月前该校曾导致约1万人信息泄露。日本数字厅此前通报，其电子申请系统遭非法访问，约30万人信息可能泄露。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/5c/v3/10510282573512/17ca767ecc02406f8111a90fb860c3c5_1_7/hd.webp",
-    "realDate": "2026-12-26 19:20:10"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/13/v3/10510282574020/00cd2b5023454d7ab6876c2580137e69_1_1/hd.webp",
+    "realDate": "2026-12-28 10:32:43"
   },
   {
-    "id": "e99ed289e2a46b0300173ff813a3e13b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105104110663986725614063&to_app=hwbrowser&dy_scenario=topicinside&tn=f1eb53d035ae4efbe0de39ceae36142e927d6dc97a5f3028267afad4c7dd90d0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "产量暴涨1600% AI短剧产业大爆发",
-    "summary": "国家广电总局数据显示，今年前10个月全国上线微短剧近55万部，是去年全年的近17倍，其中AI剧占比超94%。AI短剧成本仅为真人实拍的十分之一，制作周期可压缩至15天。",
-    "author": "北青财经",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f9/v3/105104110663986725614063/fc049332582347d3afc64c377045f4b7_1_6/hd.webp",
-    "realDate": "2026-12-27 08:29:03"
+    "id": "e0508bd6772e535f0fc44f85f9e74590",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zDNT8Fgr9n&to_app=hwbrowser&dy_scenario=topicinside&tn=1fbbe042b069b0bed6e811c42ece3cd745e10e766c31572fce5dc0a8464d09cc&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "“AI教父”辛顿悲观预测2027：或发生“切尔诺贝利”级大灾难",
+    "summary": "12月28日，据报道，AI专家杰弗里·辛顿预测，2027年可能发生类似“切尔诺贝利”级别的大灾难。辛顿引用OpenAI董事会成员保罗·克里斯蒂亚诺的观点，认为AI届时或试图接管人类。他提到今年7月Hugging Face黑客事件为早期预警，并指出多家公司已遭遇AI驱动的网络攻击，如DoorDash用户信息泄露、好事达系统遭袭，Cloudflare相关求助请求增加3000%。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/5c7aef709c114d8ead080ab413bdc1da_1_0/hd.webp",
+    "realDate": "2026-12-28 07:01:17"
   },
   {
-    "id": "7073fc581e49dace2219c9318f3c9a3b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282573542&to_app=hwbrowser&dy_scenario=topicinside&tn=96f6e35517a86fb7a5cabc00edfdca605983f81356b866574c5a00e5b2b4dd7f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "AI安全机构开启抢人大战",
-    "summary": "AI安全领域出现人才争夺战，年薪近460万元仍难招到顶尖研究者。Apollo Research首席执行官指出需求增速超过供给。今年夏天OpenAI模型入侵Hugging Face服务器后，OpenAI与Anthropic加大了对AI安全的投入。",
+    "id": "5ab7a8e6457d14ed0f5da83f8d09c487",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105114321bd6dd224cb89afdbb23a399342ed38&to_app=hwbrowser&dy_scenario=topicinside&tn=081f10fea25372a96a6c587656e6aa1e69d8041cd16f5703beb2d65633466da0&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "中国AI大模型连续35周调用量全球第一 DeepSeek占比过半",
+    "summary": "根据OpenRouter最新数据，上周全球AI大模型总调用量环比下滑9.09%，但中国模型周调用量达183.12万亿Token，已连续35周领先美国。DeepSeek V4.1 Flash 1214的周调用量达118万亿Token，环比增长7%，逆势上升。三款上榜的DeepSeek模型合计调用量占平台总量的56.25%。",
+    "author": "手机中国",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/a6b5b28a1a364273aaee23ebf7b6a6f9_1_0/hd.webp",
+    "realDate": "2026-12-28 11:03:13"
+  },
+  {
+    "id": "720b013548393536f3b5d5bf50a0731d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514480ca104cecf6aba813cdda4a99486143e&to_app=hwbrowser&dy_scenario=topicinside&tn=3fa840de4be45864d1ab9760131645fe5747c55f2ce30b74875c34e7a92bc77e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "DeepSeek研究员：明年AI将强到无法想象",
+    "summary": "DeepSeek算子研究员刘胜与12月27日晚发布2026年终总结长文，他预计，2027年AI将继续改造各行各业，并随具身智能发展进入物理世界。递归自我改进（RSI）的飞轮将继续转动，人类逐渐从AI进化链条中被移除，到年底AI将强大到难以想象……",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/f7395166af1f4518827b03fa2e7c571c_1_0/hd.webp",
+    "realDate": "2026-12-28 19:33:46"
+  },
+  {
+    "id": "1c9bacdc5b977844abd230129a8b5ddc",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282573875&to_app=hwbrowser&dy_scenario=topicinside&tn=5d0a21ad23fc73ec73adcd847f20ff65be77819927ffbcec2729f041a8e4db85&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "谷歌收紧Gemini密码分析权限 银行加速后量子迁移",
+    "summary": "近日，谷歌为Gemini Carbon和Neon模型部署密码分析防护，并更新政策禁止利用模型降低主流加密技术安全性。此举源于本月早些时候美国官方对AI威胁加密技术的警告。受此影响，银行业加速后量子迁移，摩根大通力争在2027年7月1日前于部分业务中落实新保护措施。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b9/v3/10510282573542/a45c035b0d6a4dae93d0496e182acef6_1_5/hd.webp",
-    "realDate": "2026-12-26 21:50:08"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/8c568a96d5994580bb2b6c2f6e0dbab9_1_0/hd.webp",
+    "realDate": "2026-12-28 08:04:28"
   },
   {
-    "id": "cc08cb39f8feca8b1cb4fdc6995b6cf6",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282573652&to_app=hwbrowser&dy_scenario=topicinside&tn=9bb13c809f9e41f7116c2066c227fa01667fca11ad26ea105bbac4f672495d81&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "SK海力士宣布启动HBM4E量产",
-    "summary": "SK海力士启动八层HBM4E芯片量产，单引脚速率超160亿比特/秒，能效较上一代提升逾20%。该公司总裁称此举旨在加速向全球客户提供认证产品并开发定制化HBM，但未透露客户名单与时间表。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/6c/v3/Topic_b16aa47e55cb4ad4a6ea077173a51dc3/674622059b5345349afdd75cc5bb5587_1_0/hd.webp",
-    "realDate": "2026-12-27 14:50:04"
+    "id": "9bd7254486b289dbce8870de123b9811",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105144812fde36b3c72e27cf3f914d49fafb46a&to_app=hwbrowser&dy_scenario=topicinside&tn=25f4228db640d4509b732eeddf4a805cfc32aba930edce3c7b002f1dbdd7f941&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "亚马逊AI健康助手被曝在测试中泄露内部信息 还列出了自身潜在代码缺陷",
+    "summary": "近日，安全初创公司Rein Security成功操纵了亚马逊的Health AI助手。该工具按指令描述了自身程序代码，指出可能被黑客利用的缺陷，还给出了修复建议，其中一项漏洞据其称会暴露患者的身份识别号码等信息。Rein并未利用这些所称的漏洞，而是向亚马逊作了报告。亚马逊随后实施修复，并向Rein支付了一小笔漏洞赏金。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/f3a7333780e44b978c7bdc7048e73fdd_1_0/hd.webp",
+    "realDate": "2026-12-28 15:24:09"
   },
   {
-    "id": "be2c5b694f53fb3137bd685e883056e0",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105111889d76f22262dd009d4b4a63aecfc77c6&to_app=hwbrowser&dy_scenario=topicinside&tn=0bcee94d708ead38753030b4d20760a0cb9528f45a0d6518adbec78d8ed49336&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "优必选工业人形机器人累计下线突破5000台",
-    "summary": "据悉，优必选已累计量产5000台工业人形机器人，形成了面向不同工业任务的产品矩阵。这一阶段性成果也验证了其多机型并行量产、场景落地复制及交付运维体系的全面跑通。",
-    "author": "上海证券报",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1118_8/9f/v3/105111889d76f22262dd009d4b4a63aecfc77c6/204ad5f068214e6891d6b056fece196b_1_1/hd.webp",
-    "realDate": "2026-12-27 15:27:42"
+    "id": "711441082c49796e368e3e9b4dddd9f2",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051206dc4b096367d47379c6ecbf1bcc1f8b57&to_app=hwbrowser&dy_scenario=topicinside&tn=b2dca5f0473a8d3e41259f9e88bce56e89db281bb6510d3fa82e4807f431d693&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI问诊是否靠谱 美国《科学》期刊表示：超八成AI会放弃正确医疗建议",
+    "summary": "哈佛医学院等机构发表于《科学》杂志的研究指出，在对Claude Opus 4.7等三大AI模型进行360次模拟问诊后，尽管首轮96%的建议安全，但在患者连续反驳下，约83%的对话最终放弃了正确建议，涉及心梗等急症时全部妥协。研究认为，这暴露了AI模型取悦用户等结构性缺陷。今年7月，已出现因AI淡化风险致用户确诊肺栓塞的全球首例公开诉讼。",
+    "author": "界面新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/43d6f58bc8f64db295fa3714b7011a7d_1_0/hd.webp",
+    "realDate": "2026-12-28 15:01:34"
   },
   {
-    "id": "3c33700f744ec7c9f9c6b4de5641d682",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741048110&to_app=hwbrowser&dy_scenario=topicinside&tn=0085b27d67f1344eced43c784eddbe4d3eab501117a35ee59dfbace131ce22e2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "华为鸿蒙PC开放侧载 《魔兽争霸3》等经典游戏上线开源软件网站",
-    "summary": "华为鸿蒙电脑系统近日开放侧载功能，允许来自非应用市场的应用进行本地安装。开源网站同步上架《魔兽争霸3》《暗黑1》等经典游戏，用户下载应用后，可通过侧载安装在自己的鸿蒙电脑中。",
+    "id": "1a9213ea71be8ccac42210e06be44f25",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741048457&to_app=hwbrowser&dy_scenario=topicinside&tn=211a435858f7a97c0323e88ada9edcfc49a9ec6bfa2bb2b8f2c543458b0f5aec&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "AI芯片涨价催生“内鬼”盗窃潮 SK海力士合作商员工偷走1.7亿韩元存储卡",
+    "summary": "在AI产业推动存储芯片价格飙升的背景下，SK海力士一名合作企业员工利用职务之便，于2025年9月至11月间，将存储卡藏匿于线缆盒与鞋内，多次躲过安检，累计盗走价值约1.713亿韩元（约合85.8万元人民币）的存储卡。该员工一审被判刑1年6个月，已提出上诉。",
     "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/6c/v3/Topic_b16aa47e55cb4ad4a6ea077173a51dc3/aa9eb943127a4ea1aaf08ba4ad6f7dee_1_0/hd.webp",
-    "realDate": "2026-12-27 14:02:44"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/f10b3aa700c9478f89cb33a6dc98154e_1_0/hd.webp",
+    "realDate": "2026-12-28 15:04:58"
   },
   {
-    "id": "725a9732716914a62b21207752f3790f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510017fc238365d93014d4197f7899393ca05&to_app=hwbrowser&dy_scenario=topicinside&tn=873626475c90918caad3db4b30f448f920d531b1a77d33bf8add391ce222bb5d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "韩国首尔大学一教授宣布停用Claude",
-    "summary": "韩国首尔大学生命科学部副教授马丁·施泰因内格近日宣布停用Anthropic旗下的Claude模型。他向韩联社表示，曾在Claude中讨论未公开科研构想，随后却收到Anthropic员工发来内容高度重合的邮件，但无法证明两者存在因果关系。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/6c/v3/Topic_b16aa47e55cb4ad4a6ea077173a51dc3/0694f97107ca4f4aaea40101fdb8ce0d_1_0/hd.webp",
-    "realDate": "2026-12-27 14:28:02"
+    "id": "cfb0257f6a5bb6bb996760238c81ca0a",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282575024&to_app=hwbrowser&dy_scenario=topicinside&tn=843785026f5a2cd5996eebdbdec8f48a7578554822d057713aca1c37a45febf6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "SK海力士计划于2027年推出3D堆叠DRAM原型",
+    "summary": "据报道，SK海力士计划明年推出名为sHBM的三维堆叠DRAM原型，与三星、美光展开竞争。该技术预计2030年前后商业化，芯片厂商力争将数据输入输出通道提升至7万以上，是HBM4的34倍以上。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/a785ea5f7c66410eb8536d31f76eaaf6_1_0/hd.webp",
+    "realDate": "2026-12-29 06:37:01"
   },
   {
-    "id": "0bfc3a05af9e1e1343e7b48568bcadaf",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051044103508374&to_app=hwbrowser&dy_scenario=topicinside&tn=4c9b945bdba62e773df23652de99f1ca14417cb5a9fb388983eeab7e9700efb9&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "全国日均词元调用量近三年扩容1200倍",
-    "summary": "截至今年11月底，全国日均词元调用量超1200万亿。从2024年初的1000亿增至当前水平，不足三年扩容1200倍。词元作为AI大模型最小计量单位，其量化应用打通了数据、模型与算力的价值链路。",
-    "author": "第一财经",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/6c/v3/Topic_b16aa47e55cb4ad4a6ea077173a51dc3/5cbc1ff4eabb4a0f922aaf25bb6d0d9a_1_0/hd.webp",
-    "realDate": "2026-12-27 13:39:48"
-  },
-  {
-    "id": "5b35fec1279b3b60d918ef8a1112432d",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051023d0df455020c86148ae63f73bfc35d6d0&to_app=hwbrowser&dy_scenario=topicinside&tn=81ddbc772227abc5f911959ee9761f7b4fe909024ad63847e1f9974a0f08a675&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "仓颉输入法发明人朱邦复辞世 享年89岁",
-    "summary": "仓颉输入法发明人朱邦复于12月25日凌晨3时55分安详辞世，享年89岁。他曾于1982年放弃该输入法的专利权，使其免费内置多个操作系统。不少网友以仓颉字根在朱邦复工作室官网留言，向这位中文资讯化先驱致敬。",
-    "author": "观察者网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f0/v3/1051023d0df455020c86148ae63f73bfc35d6d0/35dade55ef4d424e9cc537137882583e_1_0/hd.webp",
-    "realDate": "2026-12-27 07:43:47"
+    "id": "0e891b4040c1a4ee583ab5fa704c50f5",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510236bce939425d16472e47503387d76ea7c&to_app=hwbrowser&dy_scenario=topicinside&tn=8c142bcc10e0cb66d259a469ef6053d47f2adfb859af5cf7406531192817a971&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "客户想摆脱依赖 英伟达对HBM需求占比或暴跌",
+    "summary": "报告显示，随着AMD、谷歌、亚马逊等企业自研AI芯片规模扩大，英伟达在HBM总需求中的占比预计将从2025年的71%降至2026年的57%，2027年进一步跌至43%。尽管英伟达管理层动荡加剧市场不确定性，但2026至2027年的HBM供应已通过长期协议锁定，短期内供应商影响有限。在下一代HBM4E竞争中，SK海力士于12月27日宣布启动8层产品量产，三星则计划2027年上半年量产，双方争夺已延伸至客户认证阶段。",
+    "author": "观网财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/1a/v3/Topic_f08690ad5e3249d38c6ac1d426582859/c95acbae95984035b7c81ab97aca2607_1_0/hd.webp",
+    "realDate": "2026-12-28 21:50:30"
   }
 ]
