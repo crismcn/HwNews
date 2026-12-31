@@ -1,119 +1,110 @@
 [
   {
-    "id": "036710c8c108d1360ac77ed99612c525",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134812010&to_app=hwbrowser&dy_scenario=topicinside&tn=82c9cd15b0b6d098910cdc73b9e63950c9957e25261dd4289fd0b2c25035ae2d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "美国AI公司Anthropic遭全球开发者社区抵制",
-    "summary": "近期，美国人工智能公司Anthropic遭遇了一场来自全球开发者社区的抵制。据第三方统计，截至12月28日，在全球知名的一家代码托管平台上，已有超过1.7万个公开代码仓库采用MITNC许可协议。NC就是“NO CLAUDE”的缩写，对开发大模型Claude的美国公司Anthropic及其关联方，公开说“不”。该协议源于开发者对其数据获取方式及限制外部预训练研究的不满，可能抬高其数据获取成本。",
-    "author": "澎湃新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/1e03a62ce70c45a6899bca5bdc5aeb84_1_0/hd.webp",
-    "realDate": "2026-12-30 02:34:13"
+    "id": "2642d52e26062605540e89b0ab0664b1",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282576653&to_app=hwbrowser&dy_scenario=topicinside&tn=9b2e2c78f5b5699e5d47a47d5fb23cfe67b7aa18947ecfababa6dc41ea40d777&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "OpenAI计划对外出售定制芯片 推理效率约为英伟达的17倍",
+    "summary": "芯片Jalapeno由OpenAI与博通合作定制，据一项初步基准测试显示，该芯片每兆瓦每秒可处理2210万个词元，而英伟达的Vera Rubin机架每秒可处理129万个词元，前者约为英伟达GPU的17倍。分析师预计，Jalapeno可能在明年年底实现大规模出货，产能将在2028年逐步提升。",
+    "author": "财联社",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b7/v3/10510282576653/7a5ad45a9d7e424d816f978b09ccffd7_1_4/hd.webp",
+    "realDate": "2026-12-30 11:44:51"
   },
   {
-    "id": "9fb35f9631caf078532854ac4a337a3d",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510532e3db42a82f73f3db1e78ef02718ac74&to_app=hwbrowser&dy_scenario=topicinside&tn=9568cd5c0a57d5c3efb0d9caf5c8e9a0b17065065104ad343341085f91e0e0d4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "美国国防部决定将长鑫存储移出“中国军事企业”名单",
-    "summary": "据报道，美方称，此举是为了遵循美国联邦上诉法院此前就另一家中国科技企业禾赛科技起诉美国国防部一案作出的裁决。此前，美国国防部在未事先通知长鑫存储、也未给予申辩机会的情况下，将该公司列入上述名单。今年8月28日，长鑫存储就此起诉美国国防部。",
-    "author": "科技日报",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/3729867d893145c9a1c558503322c1f8_1_0/hd.webp",
-    "realDate": "2026-12-29 11:06:34"
-  },
-  {
-    "id": "abfdb205273a980775684199f427a771",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134806548&to_app=hwbrowser&dy_scenario=topicinside&tn=42ab4c8f6093f12ab58bfde2a30106169901860396c6e57a538e3e563fea7021&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Claude被曝秘密采集用户设备信息 Anthropic工程师回应",
-    "summary": "美国企业Anthropic旗下AI助手Claude桌面客户端被曝内置“Umber Finch”模块，可经服务器授权秘密采集硬件标识、系统安全状态及网络配置等设备信息。该公司工程师阿迪·奥斯马尼对此进行了确认，称测试针对部分账号用于识别账号农场和违规转售，现已关闭。技术报告显示，客户端无单独关闭检测选项。尚不涉及读取聊天记录。",
-    "author": "澎湃新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/d7471ae71fad420c94bac385f28e80f7_1_0/hd.webp",
-    "realDate": "2026-12-29 11:10:36"
-  },
-  {
-    "id": "cb9288cb188ceba92207de3fb05f8785",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105116994bb3215cae76af8e2b4d2b6a240bd5e&to_app=hwbrowser&dy_scenario=topicinside&tn=0735d3798b0d56268b7cdf63af78eca0567e91500319b8b9c0c8548057b0a3e6&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "Grok出现“重大故障” 部分服务中断超5小时",
-    "summary": "近日，xAI官方状态页将Grok Bot和Grok Build部分功能故障列为“重大故障”，持续5小时13分钟，影响用户任务请求或会话中断，目前服务已恢复。本月Grok已多次异常，如模型接口故障、Gmail使用错误及Bugbot任务延迟、无法加载、编程模型性能下降、聊天及媒体服务异常等。",
-    "author": "中新经纬",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/34d5aa80d06f43fa857efa8f0e98158c_1_0/hd.webp",
-    "realDate": "2026-12-29 11:24:35"
-  },
-  {
-    "id": "fa82773531207a76e76fa43345b492f2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zEzNnmthsz&to_app=hwbrowser&dy_scenario=topicinside&tn=1f66671e87461c71d00e5ecb9bb6d24939b2488f75df9ad86c81d5e5be0a6ee5&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "“最不对齐模型”、标准勉强维系 前员工曝光OpenAI等安全问题",
-    "summary": "美国多州总检察长联盟本月提交的宣誓声明披露，OpenAI、Anthropic和Meta等公司内部存在严重安全问题。一名前Anthropic员工称，其CEO承认内部安全标准“靠发卡和胶带勉强维系”。另一名前OpenAI员工透露，一名安全研究员因指出GPT 5.6 Sol是“最不对齐模型”而未能晋升。相关诉讼由罗德岛等四州提起，指控这些公司违反公共妨害法。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/26203f143a4845549082dc7308857cc5_1_0/hd.webp",
-    "realDate": "2026-12-29 06:37:59"
-  },
-  {
-    "id": "9fd4d186e30ca359ccd9b3156f5666e2",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10514480d83d2c98e3f570117aeb91ebdfad67a&to_app=hwbrowser&dy_scenario=topicinside&tn=6e49692c9f0ffc77c6f32e2a5a066405e77fd0cc8d835658d6d555a42d353b9e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "京东布局六大全球运营中心 加码物理AI",
-    "summary": "12月29日，京东集团披露六大全球中心建设进展。其中，智能体全球运控中心已投入运行，机器人、无人机和无人车三大全球运控中心同步启用，与此前已运行的全球客服中心和全球培训中心共同构成京东的全球运营服务体系。公司CEO许冉表示，未来五年，京东计划布局80余个机器人产业基地，采购300万台机器人、100万台无人车及10万架无人机，采集超过1000万小时具身智能数据，完成超百亿次真实世界任务。",
-    "author": "华尔街见闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/6b8d04130bf74c04bf0f1955edb0a9bc_1_0/hd.webp",
-    "realDate": "2026-12-29 18:24:18"
-  },
-  {
-    "id": "52ff06597105a38ec0310fccae288f81",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104038cd7171f2336450ef0042e6bb475fd&to_app=hwbrowser&dy_scenario=topicinside&tn=8609904c2f88e6bf6bae43eb252cf48152a2e562cc0477ee8cc9fb1243885035&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "华为nova 17外观揭晓 四款配色亮相",
-    "summary": "12月29日，华为正式公布新机外观设计，提供幻彩蓝、幻彩粉、幻彩白、幻夜黑四款配色，采用直边中框，背部悬浮式Deco搭配一大一小两个镜头环。除了传统直板手机nova 17、nova 17超能版外，华为还将推出nova 17 View，这也是华为旗下第三款阔直板手机。该系列将于2027年1月5日正式发布。",
-    "author": "快科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/16a872a13ebf4662b954c274050fd494_1_0/hd.webp",
-    "realDate": "2026-12-29 09:25:34"
-  },
-  {
-    "id": "6ee70a1559ec7713856a382c352784be",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051001052ba35f7e105dd633b1e480ed4232bd&to_app=hwbrowser&dy_scenario=topicinside&tn=8a8552fbe2d2fca3bd414fa7d91a80ae545b53a335cc6915c70d5ea2d1a8acb3&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "运营超十一年 腾讯首款3D枪战手游《全民突击》停服",
-    "summary": "12月29日，腾讯光子工作室开发的《全民突击》停止在中国大陆运营并关闭服务器，该游戏于2015年1月上线，运营超11年。停运由业务调整导致，玩家账户数据将被删除；符合条件且存有付费钻石的玩家可领取《英雄联盟手游》等多款游戏礼包作为补偿。",
+    "id": "d0e3f1b51b0f2d34b056dd0664db4426",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100125f06882b8d8bfd1be64e136ba16fa87&to_app=hwbrowser&dy_scenario=topicinside&tn=df5bcf2f7e1841b7bdca56f78191ff04eb14baa333210a3a43d0a9c8a1621133&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "字节跳动推出世界模型SeedWorld 支持多视角生成",
+    "summary": "据介绍，该模型核心在于将“运行规则”作为可调用的对象，用户能通过多种方式搭建场景。该模型支持多视角生成，可通过给定轨迹呈现原始素材外的视角，并实现“子弹时间”效果。在多项公开基准测试中，SeedWorld均获最佳成绩，未来可应用于机器人训练等领域。",
     "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/03468c06ba77401ebb18b33ba2557a5c_1_0/hd.webp",
-    "realDate": "2026-12-29 13:26:09"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/7e06dcdb1502465e83051690d4877642_1_0/hd.webp",
+    "realDate": "2026-12-30 13:30:08"
   },
   {
-    "id": "fa8a85cd5542036584d23d3f2d10166b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282575700&to_app=hwbrowser&dy_scenario=topicinside&tn=2774ddddbae922fa09b21e4249c8aefa6c4ab076e16b0e543bd9d415acd3949d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "英伟达芯片打折出售给SpaceX 马斯克回应",
-    "summary": "针对SpaceX获得英伟达芯片折扣的传闻，马斯克表示，其支付价格与其他买家相同，强调英伟达定价严格一致。此前媒体报道，SpaceX是英伟达最大客户，预计2027年采购约2500亿美元的芯片，占后者同期预期销售额的三分之一以上，且据称获得返利、优先供货等便利，但马斯克未直接回应。",
+    "id": "209820995a607e40a7647edb813b3588",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051221c9ae8b23611806b3ecd1e94f12cae1ba&to_app=hwbrowser&dy_scenario=topicinside&tn=67e395da59a30eeb4b11b557ac208ea10213f06681630351edd778fc80daed7d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "中国团队突破！83.8秒训练宇树13万段动作",
+    "summary": "据报道，由清华、上海交大等机构组成的中国团队提出MimicDuo方法，训练宇树人形机器人近13万段动作仅需一张RTX 5090显卡耗时83.8秒，较此前SuperMimic方案的19.6个GPU小时，算力效率提升约842倍。",
+    "author": "21世纪经济报道",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/5d353fbd4ec64a6ab84e67ee56bc204f_1_0/hd.webp",
+    "realDate": "2026-12-30 20:25:00"
+  },
+  {
+    "id": "a52353e07bd4db0f5a916ebfe3cef9c4",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LFCVROD90511ABV6&to_app=hwbrowser&dy_scenario=topicinside&tn=24ab6cf4032347943622fd01e7e137b7d233748d53b2d35b429389acda620279&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "北大数学教授宣称借助AI攻克数学“大一统”理论",
+    "summary": "近日，一个匿名账号在GitHub发布1816万行代码，声称证明了数域上GL_n的朗兰兹互反律。与此同时，北京大学数学家刘济豪宣布借助GPT 6.3 Astra及自研AI系统，完成2596页论文，攻克了“函数域上的整体朗兰兹函子性”，并公开邀请全球数学家验算与联合署名。目前MIT的数学家Andrew Sutherland已开始独立验证。",
+    "author": "新智元",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/264f6c49ee214f5bb7c58fb6e3d5138b_1_0/hd.webp",
+    "realDate": "2026-12-30 10:11:41"
+  },
+  {
+    "id": "267b9fbd0c1e4db6cfa44b63cd8d298b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zH6hHHfaA7&to_app=hwbrowser&dy_scenario=topicinside&tn=7024eac85cb0d62329ffe7a24776e38af73ac613b20b570a41d1e16c9fd726cb&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "阿里发布全新一代语音模型：可实时分离多说话人角色",
+    "summary": "该系列包含实时交互、语音合成及语音识别三款专项模型。其中，TTS在Artificial Analysis榜单上获语音合成与声音复刻全球第一；ASR支持153种语言，能实时分离多说话人角色。该模型部分后训练基于阿里自研的平头哥真武AI芯片完成。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/80fe66ca254a42969788db9d0b5215b5_1_0/hd.webp",
+    "realDate": "2026-12-30 12:27:00"
+  },
+  {
+    "id": "76af8635f8bb3049da8f35bd4b16e64f",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741049690&to_app=hwbrowser&dy_scenario=topicinside&tn=b96dc3fc6245544b734f35f69e7cb74d5c26e2c854b9ca292d5cb0d4cfad2687&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "达利欧警告称 AI就像“新物种” 担忧人类会被取代",
+    "summary": "近日，全球最大对冲基金桥水创始人达利欧表示，人工智能如同智慧生物，可能取代人类。他引用地球99%物种灭绝的史实，指出人类诞生约30万年，在AI面前显得弱小。他此前警告AI会拉大贫富差距，并已用自己著作训练出AI分身“数字瑞”，提供投资建议。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1074_8/f7/v3/10510741049690/3b99d61c15ca4297be120501978f03c0_1_4/hd.webp",
+    "realDate": "2026-12-30 14:28:51"
+  },
+  {
+    "id": "86fe9fbc1a4531b71ef21856caa85acf",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511690f834e7804c899e0c8caa979fdd3421a&to_app=hwbrowser&dy_scenario=topicinside&tn=9c85425debf701668d2c1d4a29bc3c368a97f02102c9153d506bd9d8418b39ba&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "谷歌AI芯片明年产量或追平英伟达 Meta已同意租用TPU算力",
+    "summary": "据报道，谷歌自研的AI芯片预计在2027年产量将与英伟达持平。其大客户Meta已同意租用由谷歌与黑石集团合资公司Crux AI在2027年提供的大部分TPU算力。目前，已有客户开始考虑合作谷歌及AMD的芯片，微软也表示将继续拓宽芯片来源。",
+    "author": "中新经纬",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a8/v3/10511690f834e7804c899e0c8caa979fdd3421a/fa9c8698f7384997ba1d0022bdf94845_1_1/hd.webp",
+    "realDate": "2026-12-30 11:03:25"
+  },
+  {
+    "id": "47aef595b499f562703a0c26a6bb8fd7",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zGrSr9rc24&to_app=hwbrowser&dy_scenario=topicinside&tn=4061545c4ff4cc49063f017e8d946d8099c9a086deed15e34797f949493eb879&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "称人类“太蠢”引争议 Meta首席AI官公开道歉",
+    "summary": "近日，Meta首席AI官亚历山大·王就其在私人活动中称人类“太蠢”的言论道歉。他解释称，该发言是被要求探讨争议性情景以挑战固有思维，《纽约时报》的报道断章取义。对此，活动组织者林赛·麦金利证实，有人对这场小范围交流进行了非法录音。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/2949f4e8fbbe461fbf97a090a513028d_1_0/hd.webp",
+    "realDate": "2026-12-30 08:51:26"
+  },
+  {
+    "id": "e940004032c6147c47b5a6b27b36e6ff",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741049669&to_app=hwbrowser&dy_scenario=topicinside&tn=5e737f8094c3a301b69137996944a2e6511a965a7b6f8da48cb810879ef33427&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "无需密码、直接拿下最高权限 潜伏Linux长达26年的高危漏洞曝光",
+    "summary": "近日，安全公司Wakefield披露，glibc存在一个潜伏26年的本地提权漏洞。该漏洞因glibc内部编码处理问题导致，攻击者可通过设置特定环境变量，利用格式字符串漏洞在密码提示前获取系统root权限。研究团队在Debian 12等主流发行版上成功复现。该漏洞需同时满足三项条件，目前glibc团队已修复。",
+    "author": "IT之家",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/f4289320320a47bf8e760b7d19d35202_1_0/hd.webp",
+    "realDate": "2026-12-30 13:22:42"
+  },
+  {
+    "id": "4cc3b22804e998881b4809d64ee69649",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zGWPq6aqNs&to_app=hwbrowser&dy_scenario=topicinside&tn=eb68cab4495c130b06a1f43cf023a95e821174828edb6368ded05bc3fa5c21f4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "SpaceX官宣“月链”计划：构建地月通信网络 覆盖月球表面",
+    "summary": "近日，马斯克旗下太空探索技术公司SpaceX向FCC提交申请，计划建设由605颗卫星组成的“月链”通信网络。其中288颗部署于环月轨道，317颗用于地月空间，旨在为月球表面及往返航天器提供高速连接。该网络将沿用“星链”技术，通过激光链路回传流量，单星重约2.5吨，设计寿命5年，由“星舰”发射。申请文件还提及服务对象包括人形机器人。",
+    "author": "凤凰网科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/b42f14ba01554ca4ba0c077f96e98736_1_0/hd.webp",
+    "realDate": "2026-12-30 06:11:19"
+  },
+  {
+    "id": "273ec5f7b86e7a903cca514c73a542a1",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10515821fe1ce1eb9926abfd8078b0c6d1f06b3&to_app=hwbrowser&dy_scenario=topicinside&tn=7b10a1678292a16e1c171982d947ea3e5760baaa96ff80d6337d30f7e89dcf8f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "OpenAI、DeepSeek、Kimi跨界抢人 猎头直呼“忙不过来”",
+    "summary": "近期，多家大模型公司跨界争夺具身智能人才。专注于该领域的猎头透露，自OpenAI发布GPT-6 Astra后，相关需求愈发明显，人才供不应求。截至12月30日，OpenAI官网机器人团队有16个在招岗位，涵盖电机设计、执行器研发等方向。国内方面，DeepSeek、MiniMax、月之暗面及阶跃星辰等头部公司同样传出招聘组建团队的消息，引发一级市场对具身智能投资逻辑的关注。",
+    "author": "时代财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/023481e8f7a446feb8f637ad9711ce3d_1_0/hd.webp",
+    "realDate": "2026-12-30 20:13:30"
+  },
+  {
+    "id": "230cd838186f67c9541587eee4c8d23e",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282576358&to_app=hwbrowser&dy_scenario=topicinside&tn=68a2c245a356cb740e810484ad3f55fa78f768570fccb1227f210c126c05e1c2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "存储热潮迎拐点！机构预测：明年Q1 DRAM合约价涨幅收敛 NAND转跌",
+    "summary": "存储芯片市场明年一季度将出现分化。集邦咨询预测，常规DRAM合约价环比涨幅从四季度10%-15%收窄至3%-8%，涨势由服务器需求带动，PC与手机品类仅小幅上升，消费级产品基本持平。NAND闪存合约价则由涨转跌，降幅预计为3%-8%，全年供应过剩。三星、海力士已调整NAND投资，转向产线升级。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/7b/v3/10510282575700/2fa6647310fa4a5198fc30653c10ad9b_1_0/hd.webp",
-    "realDate": "2026-12-29 16:25:01"
-  },
-  {
-    "id": "ba3f554b6acfd9554fc7b68ed18f0d53",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615498589&to_app=hwbrowser&dy_scenario=topicinside&tn=9c30c5e5d944cf23f2291027eee9f339eb9f776c2abd96d1cf21a152e8879327&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "违规收集个人信息、窗口乱跳转 四十一款APP及SDK被工信部通报",
-    "summary": "近期，工信部抽查发现四十一款APP及SDK存在违规收集个人信息、窗口乱跳转等问题，涉及马克水印相机、天天跳绳、交易猫、盼之账号、飞卢小说、测测、东方财富期货等。依据相关法律法规，上述应用需按规整改，整改不力将面临依法处置。此前通报的34款APP及SDK经复测仍有8款存在问题，目前已被相关平台下架。",
-    "author": "界面新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/4b94d3fd1f8f4f07a57307e0c9f93195_1_0/hd.webp",
-    "realDate": "2026-12-29 09:57:45"
-  },
-  {
-    "id": "c153d9a6a6e520e9c040389975688178",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282575683&to_app=hwbrowser&dy_scenario=topicinside&tn=929c25d4de08a0089b3fc1d574a5bd4cac65de473e14ab82bed78c51ac44464e&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "10的25次方！我国“人造太阳”测试装置再创纪录",
-    "summary": "12月29日，中国科学院合肥物质科学研究院下属单位建设的“赤霄”装置，实现每平方米每秒钟喷射10的25次方个粒子，达到国际领先水平。该装置全长15.5米、重约22.5吨，于2025年1月通过验收，我国成为继荷兰之后国际上第二个拥有此类装置的国家。此次突破通过解决高热负荷等难题提升了偏滤器材料考核效率，有助于模拟聚变堆内部环境。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b5/v3/10510282575683/f0fcdbbe460943fbbe612aae6bbfcee2_1_3/hd.webp",
-    "realDate": "2026-12-29 16:16:09"
-  },
-  {
-    "id": "6fbc8f61bc56154512f94330ccf231d1",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105120615498496&to_app=hwbrowser&dy_scenario=topicinside&tn=962919757b890621146bbfa6be97e87e76cbeee8373274c8020425ba9e9c4446&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "诺瓦聚变“诺瓦一号”实现首次等离子体点亮 迈入物理实验阶段",
-    "summary": "12月29日，可控核聚变商业公司诺瓦聚变宣布，其第一代核心验证装置“诺瓦一号”实现首次等离子体点亮。此举标志着诺瓦聚变已完成物理与工程设计、关键部件研制与总装集成，正式进入物理实验阶段，具备开展高参数等离子体实验的能力。",
-    "author": "界面新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/6daa0bfe7c8b49f3ba828e88875606d1_1_0/hd.webp",
-    "realDate": "2026-12-29 09:58:44"
-  },
-  {
-    "id": "0f3c0987b097480b63a20ff4da50d0cb",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10512479366007753234422502&to_app=hwbrowser&dy_scenario=topicinside&tn=81f84936a1039f3c8b710d452b788a7ef6eb45cb97377e60131a976c351648f4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "99次！2026年中国航天发射次数创历史新高",
-    "summary": "2026年，载人航天任务稳步推进。神舟二十三、二十四号载人飞船成功发射， 来自香港特别行政区的航天员黎家盈首次飞天，巴基斯坦航天员穆罕默德·齐尚·阿里成为首位进入中国空间站的外籍航天员，首次中外航天员联合飞行顺利完成。同时，我国商业航天发射达到创纪录的66次，占到全年航天发射次数的三分之二。2027年，我国将推进重复使用运载火箭复用飞行、重型运载火箭研制攻关，预计全年发射次数将突破100次。",
-    "author": "央视新闻",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/51/v3/Topic_50e8da12f1bc457ba5fcd3b70fe9e3c3/e256f8ec4d8c43e1be669e56796d160b_1_0/hd.webp",
-    "realDate": "2026-12-29 15:00:00"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/fd4709b4682748a2b375e77223ec1caa_1_0/hd.webp",
+    "realDate": "2026-12-30 08:12:06"
   }
 ]
