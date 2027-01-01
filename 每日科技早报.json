@@ -1,110 +1,101 @@
 [
   {
-    "id": "2642d52e26062605540e89b0ab0664b1",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282576653&to_app=hwbrowser&dy_scenario=topicinside&tn=9b2e2c78f5b5699e5d47a47d5fb23cfe67b7aa18947ecfababa6dc41ea40d777&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI计划对外出售定制芯片 推理效率约为英伟达的17倍",
-    "summary": "芯片Jalapeno由OpenAI与博通合作定制，据一项初步基准测试显示，该芯片每兆瓦每秒可处理2210万个词元，而英伟达的Vera Rubin机架每秒可处理129万个词元，前者约为英伟达GPU的17倍。分析师预计，Jalapeno可能在明年年底实现大规模出货，产能将在2028年逐步提升。",
+    "id": "89b2e58d60682a4305acf9c3e6c1b7b7",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051048534b4ccc11d6f0cb7bf523da54ccc5fc&to_app=hwbrowser&dy_scenario=topicinside&tn=e1c7a20a0d9d1c063a5ea962420baea15fb3146fdd3031b58ca90eeccea90416&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "2027年值得关注的十大科技动向",
+    "summary": "2027年的科技发展将从概念探索转向真实场景验证。AI正加速进入基础科学、材料和药物研发，同时也将考验人类对智能系统的理解与控制能力；算力需求正持续重塑全球存储、终端和汽车产业链；生命医学、深空探测和核聚变等领域也有望迎来关键进展。我们为你梳理了未来一年中值得关注的十大科技动向。",
+    "author": "北京日报客户端",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/72f702b0ab0c4768bd5922d3b0e70062_1_0/hd.webp",
+    "realDate": "2026-12-18 12:33:39"
+  },
+  {
+    "id": "57482cef95d2ab26036667273aeefe55",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105102134729940&to_app=hwbrowser&dy_scenario=topicinside&tn=6e9fa9e8bda535446885642fd9fce7dd9f1ac3c015bd6de358de318241b92bf1&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向一：从数学难题到新药研发 AI开始挑战理论物理",
+    "summary": "今年有研究人员称，AI模型已攻克包括黎曼猜想在内的一些数学难题，引发学术界广泛讨论。2027年，AI有望在理论物理学领域取得类似突破。借助AI设计的材料和药物也可能开始走向实际应用。目前，一项临床试验正在评估一种由AI设计、用于治疗特发性肺纤维化的候选药物。",
+    "author": "澎湃新闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/e1bf5f80da214810b771f645f7accfa9_1_0/hd.webp",
+    "realDate": "2026-12-18 13:43:44"
+  },
+  {
+    "id": "0d66c8fda79e74d6b7e322cd22e8d69b",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051104ab4722d40526788f7bf41670e9d91a6d&to_app=hwbrowser&dy_scenario=topicinside&tn=d02fba88fcd17ae7a63c2533f16ae09858a3046087a1540fc436567e4121ea6d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向二：内存还在涨 便宜手机更难买",
+    "summary": "过去一年，云厂商加大服务器内存及HBM采购，挤压消费级存储产能，使手机、PC与智能汽车的硬件成本承压，低端产品供给进一步收缩。分析称，当消费者再逛手机店时，旗舰机可能有好几个版本可选，千元机反倒没几款可挑。机构预计，2027年全球智能手机和PC出货量仍将下滑，行业竞争将由规模扩张转向高端化、AI化和供应链效率竞争。",
+    "author": "快科技",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/3ecdc858630143c58ce7cf96635f58ca_1_0/hd.webp",
+    "realDate": "2026-12-30 17:46:23"
+  },
+  {
+    "id": "7590a87612ee5c51eb029ef0a83d9ecf",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051448dba39eb7433579ce387c267fbbd605e6&to_app=hwbrowser&dy_scenario=topicinside&tn=22f7f2790033c4f8bb4160aef244ba588c79da4ed3533cb756bafd29fe4b07fe&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向三：网安正成为绕不开的“AI税”",
+    "summary": "每一代更强的AI模型发布，都在抬高企业维持现有安全架构的代价。若风险得不到控制，网安可能成为AI发展的新瓶颈，削弱其提升经济生产率的潜力。AI让攻击变得廉价，让防御变得昂贵。网安开支长期呈上涨趋势，但可能受到AI总支出规模的制约。网安专业厂商有望两头获益：一方面守住主流防御技术栈，另一方面参与新的收入来源，包括让商业模式更多转向按token计费。",
+    "author": "华尔街见闻",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/0087d92111b448e98db36ca0a1296c19_1_0/hd.webp",
+    "realDate": "2026-12-31 11:16:24"
+  },
+  {
+    "id": "0b21db7c258ee55ac633b269584a64a8",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051165d6da4994aeab133265cdaee926d35bfb&to_app=hwbrowser&dy_scenario=topicinside&tn=9d93b69ec48b90c74a28581fb950178684425671a6e44404de1629d1538d03e5&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向四：人形机器人将放量 国产替代空间大",
+    "summary": "预测认为，人形机器人产业化提速将带动关节编码器需求放量，工业母机、半导体设备国产替代持续深入。在竞争格局上，磁、光、电感三条技术路线并存。高端市场上，国产替代空间大，具备高精度、规模化产能和成本控制能力的企业将获得更多份额。同时，行业竞争正从单一硬件比拼转向硬件、算法和快速迭代服务相结合的综合能力竞争，精度、可靠性和批量交付仍是核心壁垒，算法、测试标定、现场应用等复合型人才更紧缺。",
+    "author": "新京报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/f0b0407edc5d424db77a662bacbe777b_1_0/hd.webp",
+    "realDate": "2026-12-31 14:24:09"
+  },
+  {
+    "id": "d90446fb3b8458fdc801754a845e76e8",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051287ff059cc151fce6d092a184d9b8091f61&to_app=hwbrowser&dy_scenario=topicinside&tn=da31f8387d6784df86aaf02f10c76034a863689bf5274f951291abd57a16ea39&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向五：癌症疫苗、体内基因编辑迎来审批关键期",
+    "summary": "在医学领域，美国食品和药物管理局可能将决定是否批准多种有望带来重大突破的新疗法，比如全球首款信使核糖核酸个性化癌症疫苗和首种利用CRISPR-Cas9基因编辑技术在人体内直接编辑基因的疗法。前者由美国莫德纳等公司开发，旨在预防黑色素瘤患者术后复发。后者可用于治疗一种遗传性血管性水肿。",
+    "author": "新黄河",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/e94b54904d954732b764cf6696e5b777_1_0/hd.webp",
+    "realDate": "2026-12-18 13:21:20"
+  },
+  {
+    "id": "ee7d03ebd8f37cf080e026dc6b554103",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282577940&to_app=hwbrowser&dy_scenario=topicinside&tn=7e39f2bffc962b4d60aacaee0cef180dec1b76f4409c4b1418467635be719948&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向六：国产算力将进入兑现窗口",
+    "summary": "当前，大模型的参数竞赛正把算力基础设施推向一个新的量级。随着十万亿参数成为下一代基模的竞争门槛，未来数据中心集群也将迈向十万卡建设。展望2027年，推理侧国产芯片将进入更大规模的批量部署，训练侧则迎来真正的验证窗口。算力不再只是“堆卡”，而是规模、功率、时延、绿电与运营效率的综合账本。",
     "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b7/v3/10510282576653/7a5ad45a9d7e424d816f978b09ccffd7_1_4/hd.webp",
-    "realDate": "2026-12-30 11:44:51"
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1028_8/37/v3/10510282577940/6b223255bb7d44c29b54487eb7362b74_1_2/hd.webp",
+    "realDate": "2026-12-31 09:16:18"
   },
   {
-    "id": "d0e3f1b51b0f2d34b056dd0664db4426",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=105100125f06882b8d8bfd1be64e136ba16fa87&to_app=hwbrowser&dy_scenario=topicinside&tn=df5bcf2f7e1841b7bdca56f78191ff04eb14baa333210a3a43d0a9c8a1621133&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "字节跳动推出世界模型SeedWorld 支持多视角生成",
-    "summary": "据介绍，该模型核心在于将“运行规则”作为可调用的对象，用户能通过多种方式搭建场景。该模型支持多视角生成，可通过给定轨迹呈现原始素材外的视角，并实现“子弹时间”效果。在多项公开基准测试中，SeedWorld均获最佳成绩，未来可应用于机器人训练等领域。",
-    "author": "环球网",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/7e06dcdb1502465e83051690d4877642_1_0/hd.webp",
-    "realDate": "2026-12-30 13:30:08"
+    "id": "5f7f07edd81d4cc9d7d159666806209d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051846ARTI1798681906172591&to_app=hwbrowser&dy_scenario=topicinside&tn=a0744afe99cb660731e12d6397a66dc22f313abef7c99d826697a21e688fa0ec&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向七：具身智能加快从研发走向应用",
+    "summary": "随着视觉-语言-动作模型、世界模型与多模态感知及控制技术协同发展，具身智能将逐步突破特定任务与预设环境的限制，向跨场景泛化、长程任务规划与自主操作方向演进。通用大模型开始通过机器人操作智能体编写控制程序、调用动作技能，并依据执行反馈调整策略。2027年的主线是数据与仿真基础设施建设、封闭场景验证与商业模式打磨。",
+    "author": "央视财经",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/120069e05f784dcab7057769e4573188_1_0/hd.webp",
+    "realDate": "2026-12-31 09:56:00"
   },
   {
-    "id": "209820995a607e40a7647edb813b3588",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051221c9ae8b23611806b3ecd1e94f12cae1ba&to_app=hwbrowser&dy_scenario=topicinside&tn=67e395da59a30eeb4b11b557ac208ea10213f06681630351edd778fc80daed7d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "中国团队突破！83.8秒训练宇树13万段动作",
-    "summary": "据报道，由清华、上海交大等机构组成的中国团队提出MimicDuo方法，训练宇树人形机器人近13万段动作仅需一张RTX 5090显卡耗时83.8秒，较此前SuperMimic方案的19.6个GPU小时，算力效率提升约842倍。",
-    "author": "21世纪经济报道",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/5d353fbd4ec64a6ab84e67ee56bc204f_1_0/hd.webp",
-    "realDate": "2026-12-30 20:25:00"
+    "id": "480d1f4efa76dab1f8d034ee22ecb3cd",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510884587547860a409fa34eee010ebcc16eb&to_app=hwbrowser&dy_scenario=topicinside&tn=1944807e0febce64933fb8ed28629d42a5364b6dbf0203de6a4dcde15d66cd49&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向八：从实验装置到发电站 核聚变进入商业化冲刺期",
+    "summary": "2027年可能成为核聚变商业化的关键一年。美国联邦核聚变系统公司计划启动其原型聚变反应堆SPARC，以验证核聚变反应产生的能量能否超过加热和维持等离子体所需的能量，为该公司设计核聚变发电站提供参考。",
+    "author": "齐鲁壹点",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/3d41cd5ba3b24c1d8848141ce2f3396c_1_0/hd.webp",
+    "realDate": "2026-12-18 12:26:20"
   },
   {
-    "id": "a52353e07bd4db0f5a916ebfe3cef9c4",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051057d_LFCVROD90511ABV6&to_app=hwbrowser&dy_scenario=topicinside&tn=24ab6cf4032347943622fd01e7e137b7d233748d53b2d35b429389acda620279&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "北大数学教授宣称借助AI攻克数学“大一统”理论",
-    "summary": "近日，一个匿名账号在GitHub发布1816万行代码，声称证明了数域上GL_n的朗兰兹互反律。与此同时，北京大学数学家刘济豪宣布借助GPT 6.3 Astra及自研AI系统，完成2596页论文，攻克了“函数域上的整体朗兰兹函子性”，并公开邀请全球数学家验算与联合署名。目前MIT的数学家Andrew Sutherland已开始独立验证。",
-    "author": "新智元",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/264f6c49ee214f5bb7c58fb6e3d5138b_1_0/hd.webp",
-    "realDate": "2026-12-30 10:11:41"
+    "id": "44f261859a4471fd1cd1f38367e8b478",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511770de4237ccb0b094b3c7d97f9cceeb06c&to_app=hwbrowser&dy_scenario=topicinside&tn=7fa3cec406a691e363f80239a7bc62e7b9e092c1929757cd5e259ded299f696d&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向九：多艘航天器奔月 探索宇宙起源",
+    "summary": "2027年，多个航天器计划飞往月球。其中，美国的一台射电望远镜将尝试在月球背面捕捉在地球上无法探测到的宇宙低频无线电波，有望帮助科学家了解宇宙中首批恒星出现时的情景。",
+    "author": "潇湘晨报",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/b016e4f661364cfdb8efc9fb1b22b1d8_1_0/hd.webp",
+    "realDate": "2026-12-18 13:51:11"
   },
   {
-    "id": "267b9fbd0c1e4db6cfa44b63cd8d298b",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zH6hHHfaA7&to_app=hwbrowser&dy_scenario=topicinside&tn=7024eac85cb0d62329ffe7a24776e38af73ac613b20b570a41d1e16c9fd726cb&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "阿里发布全新一代语音模型：可实时分离多说话人角色",
-    "summary": "该系列包含实时交互、语音合成及语音识别三款专项模型。其中，TTS在Artificial Analysis榜单上获语音合成与声音复刻全球第一；ASR支持153种语言，能实时分离多说话人角色。该模型部分后训练基于阿里自研的平头哥真武AI芯片完成。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/80fe66ca254a42969788db9d0b5215b5_1_0/hd.webp",
-    "realDate": "2026-12-30 12:27:00"
-  },
-  {
-    "id": "76af8635f8bb3049da8f35bd4b16e64f",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741049690&to_app=hwbrowser&dy_scenario=topicinside&tn=b96dc3fc6245544b734f35f69e7cb74d5c26e2c854b9ca292d5cb0d4cfad2687&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "达利欧警告称 AI就像“新物种” 担忧人类会被取代",
-    "summary": "近日，全球最大对冲基金桥水创始人达利欧表示，人工智能如同智慧生物，可能取代人类。他引用地球99%物种灭绝的史实，指出人类诞生约30万年，在AI面前显得弱小。他此前警告AI会拉大贫富差距，并已用自己著作训练出AI分身“数字瑞”，提供投资建议。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_1074_8/f7/v3/10510741049690/3b99d61c15ca4297be120501978f03c0_1_4/hd.webp",
-    "realDate": "2026-12-30 14:28:51"
-  },
-  {
-    "id": "86fe9fbc1a4531b71ef21856caa85acf",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511690f834e7804c899e0c8caa979fdd3421a&to_app=hwbrowser&dy_scenario=topicinside&tn=9c85425debf701668d2c1d4a29bc3c368a97f02102c9153d506bd9d8418b39ba&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "谷歌AI芯片明年产量或追平英伟达 Meta已同意租用TPU算力",
-    "summary": "据报道，谷歌自研的AI芯片预计在2027年产量将与英伟达持平。其大客户Meta已同意租用由谷歌与黑石集团合资公司Crux AI在2027年提供的大部分TPU算力。目前，已有客户开始考虑合作谷歌及AMD的芯片，微软也表示将继续拓宽芯片来源。",
-    "author": "中新经纬",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/a8/v3/10511690f834e7804c899e0c8caa979fdd3421a/fa9c8698f7384997ba1d0022bdf94845_1_1/hd.webp",
-    "realDate": "2026-12-30 11:03:25"
-  },
-  {
-    "id": "47aef595b499f562703a0c26a6bb8fd7",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zGrSr9rc24&to_app=hwbrowser&dy_scenario=topicinside&tn=4061545c4ff4cc49063f017e8d946d8099c9a086deed15e34797f949493eb879&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "称人类“太蠢”引争议 Meta首席AI官公开道歉",
-    "summary": "近日，Meta首席AI官亚历山大·王就其在私人活动中称人类“太蠢”的言论道歉。他解释称，该发言是被要求探讨争议性情景以挑战固有思维，《纽约时报》的报道断章取义。对此，活动组织者林赛·麦金利证实，有人对这场小范围交流进行了非法录音。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/2949f4e8fbbe461fbf97a090a513028d_1_0/hd.webp",
-    "realDate": "2026-12-30 08:51:26"
-  },
-  {
-    "id": "e940004032c6147c47b5a6b27b36e6ff",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510741049669&to_app=hwbrowser&dy_scenario=topicinside&tn=5e737f8094c3a301b69137996944a2e6511a965a7b6f8da48cb810879ef33427&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "无需密码、直接拿下最高权限 潜伏Linux长达26年的高危漏洞曝光",
-    "summary": "近日，安全公司Wakefield披露，glibc存在一个潜伏26年的本地提权漏洞。该漏洞因glibc内部编码处理问题导致，攻击者可通过设置特定环境变量，利用格式字符串漏洞在密码提示前获取系统root权限。研究团队在Debian 12等主流发行版上成功复现。该漏洞需同时满足三项条件，目前glibc团队已修复。",
-    "author": "IT之家",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/f4289320320a47bf8e760b7d19d35202_1_0/hd.webp",
-    "realDate": "2026-12-30 13:22:42"
-  },
-  {
-    "id": "4cc3b22804e998881b4809d64ee69649",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=1051054ucms_8zGWPq6aqNs&to_app=hwbrowser&dy_scenario=topicinside&tn=eb68cab4495c130b06a1f43cf023a95e821174828edb6368ded05bc3fa5c21f4&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "SpaceX官宣“月链”计划：构建地月通信网络 覆盖月球表面",
-    "summary": "近日，马斯克旗下太空探索技术公司SpaceX向FCC提交申请，计划建设由605颗卫星组成的“月链”通信网络。其中288颗部署于环月轨道，317颗用于地月空间，旨在为月球表面及往返航天器提供高速连接。该网络将沿用“星链”技术，通过激光链路回传流量，单星重约2.5吨，设计寿命5年，由“星舰”发射。申请文件还提及服务对象包括人形机器人。",
-    "author": "凤凰网科技",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/b42f14ba01554ca4ba0c077f96e98736_1_0/hd.webp",
-    "realDate": "2026-12-30 06:11:19"
-  },
-  {
-    "id": "273ec5f7b86e7a903cca514c73a542a1",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10515821fe1ce1eb9926abfd8078b0c6d1f06b3&to_app=hwbrowser&dy_scenario=topicinside&tn=7b10a1678292a16e1c171982d947ea3e5760baaa96ff80d6337d30f7e89dcf8f&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "OpenAI、DeepSeek、Kimi跨界抢人 猎头直呼“忙不过来”",
-    "summary": "近期，多家大模型公司跨界争夺具身智能人才。专注于该领域的猎头透露，自OpenAI发布GPT-6 Astra后，相关需求愈发明显，人才供不应求。截至12月30日，OpenAI官网机器人团队有16个在招岗位，涵盖电机设计、执行器研发等方向。国内方面，DeepSeek、MiniMax、月之暗面及阶跃星辰等头部公司同样传出招聘组建团队的消息，引发一级市场对具身智能投资逻辑的关注。",
-    "author": "时代财经",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/023481e8f7a446feb8f637ad9711ce3d_1_0/hd.webp",
-    "realDate": "2026-12-30 20:13:30"
-  },
-  {
-    "id": "230cd838186f67c9541587eee4c8d23e",
-    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10510282576358&to_app=hwbrowser&dy_scenario=topicinside&tn=68a2c245a356cb740e810484ad3f55fa78f768570fccb1227f210c126c05e1c2&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
-    "title": "存储热潮迎拐点！机构预测：明年Q1 DRAM合约价涨幅收敛 NAND转跌",
-    "summary": "存储芯片市场明年一季度将出现分化。集邦咨询预测，常规DRAM合约价环比涨幅从四季度10%-15%收窄至3%-8%，涨势由服务器需求带动，PC与手机品类仅小幅上升，消费级产品基本持平。NAND闪存合约价则由涨转跌，降幅预计为3%-8%，全年供应过剩。三星、海力士已调整NAND投资，转向产线升级。",
-    "author": "财联社",
-    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/f3/v3/Topic_387a6dd2c26c4bb7b39c4a93c3deb9b1/fd4709b4682748a2b375e77223ec1caa_1_0/hd.webp",
-    "realDate": "2026-12-30 08:12:06"
+    "id": "6e998e19da184d78bc4975c7cea88f0d",
+    "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10511439840fc419e7a265505793c96f52a4920&to_app=hwbrowser&dy_scenario=topicinside&tn=edfa22e4b760471f6b2f85bed9ffb94c472f08d3d5bf59c46256dfb9f7e06310&channel=-1&ctype=news&cpid=666&r=CN&pageType=26",
+    "title": "动向十：AI数据中心转向“Token产出”",
+    "summary": "随着Agentic AI逐步融入企业生产流程，中国AI数据中心市场正经历从“资源建设逻辑”向“生产运营逻辑”的转变。数据中心的价值不再只取决于能提供多少电力和空间，更取决于能支撑怎样的算力架构，以及最终能转化为多少有效AI产出。同时，国产超节点加速发展将推动设施架构多元化，预计到2031年，大型企业将把50%的AI基础设施投资从定制化集成项目转向标准化、预集成的AI工厂平台。",
+    "author": "手机中国",
+    "image": "https://contentcenter-drcn.dbankcdn.cn/img/pub_1/Browser_bigCard_8888_8/b8/v3/Topic_80656250286e4781aaef5df1c619144d/c797da5a4a2a4b78bdb25e886414a8d2_1_0/hd.webp",
+    "realDate": "2026-12-23 12:45:09"
   }
 ]
